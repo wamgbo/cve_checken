@@ -30,7 +30,7 @@ jobs:
       - name: Fetch latest CVEs from NVD
         env:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
-          
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: python scripts/fetch_cve.py
 
       - name: Commit and push updated CVE data

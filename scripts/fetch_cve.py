@@ -74,6 +74,30 @@ def fetch_nvd_cves(days: int = 2, max_items: int = 20, api_key: str | None = Non
     return items
 
 
+def build_discord_payloads(cves: list[dict]) -> list[dict]:
+    # Discord 一則訊息最多 10 個 embed，且所有 embed 文字加總 ≤ 6000 字，描述截短，全文點標題看 NVD
+    embeds = [{
+        "title": c["id"],
+        "url": f"https://nvd.nist.gov/vuln/detail/{c['id']}",
+        "description": c["description"][:400],
+        "fields": [
+            {"name": "Severity", "value": c["severity"], "inline": True},
+            {"name": "Published", "value": c["published"], "inline": True},
+        ],
+    } for c in cves]
+    return [{"embeds": embeds[i:i + 10]} for i in range(0, len(embeds), 10)]
+
+
+def notify_discord(cves: list[dict], webhook_url: str) -> None:
+    for payload in build_discord_payloads(cves):
+        try:
+            requests.post(webhook_url, json=payload, timeout=30).raise_for_status()
+        except requests.RequestException as e:
+            # 通知失敗不擋資料更新，只留紀錄
+            print(f"Discord notify failed: {e}")
+            return
+
+
 def main() -> None:
     api_key = os.getenv("NVD_API_KEY")
     seen_ids = load_seen_ids()
@@ -96,6 +120,9 @@ def main() -> None:
             seen_ids.add(c["id"])
         save_seen_ids(seen_ids)
         print(f"Found {len(new_cves)} new CVEs.")
+        webhook_url = os.getenv("DISCORD_WEBHOOK_URL")
+        if webhook_url:
+            notify_discord(new_cves, webhook_url)
     else:
         print("No new CVEs found.")
 
