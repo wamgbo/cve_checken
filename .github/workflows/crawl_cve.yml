@@ -22,10 +22,15 @@ jobs:
 
       - name: Install dependencies
         run: pip install requests
-
+      - name: Check workspace files
+        run: |
+          pwd
+          ls -la
+          ls -la scripts/ || echo "scripts directory not found"
       - name: Fetch latest CVEs from NVD
         env:
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}
+          
         run: python scripts/fetch_cve.py
 
       - name: Commit and push updated CVE data
