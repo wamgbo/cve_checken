@@ -1,0 +1,126 @@
+{
+  "updated_at": "2026-12-02T08:23:17.661700+00:00",
+  "count": 20,
+  "cves": [
+    {
+      "id": "CVE-2025-0983",
+      "published": "2026-11-30T09:17:16.713",
+      "severity": "N/A",
+      "description": "A stored cross-site scripting (XSS) vulnerability was discovered in BMC versions earlier than R14. In a successful exploit, an authenticated attacker could potentially inject scripts that are stored on the server."
+    },
+    {
+      "id": "CVE-2025-27757",
+      "published": "2026-11-30T09:17:17.713",
+      "severity": "N/A",
+      "description": "A reflected cross-site scripting (XSS) vulnerability was discovered in Nokia BMC versions earlier than R14. Unvalidated input from an HTTP request could potentially be sent back to the response page without proper validation."
+    },
+    {
+      "id": "CVE-2026-124264",
+      "published": "2026-11-30T09:17:18.323",
+      "severity": "MEDIUM (5.3)",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in silverplugins217 Dynamic Text Field For Contact Form 7 dynamic-text-field-for-contact-form-7 allows Code Injection.This issue affects Dynamic Text Field For Contact Form 7: from n/a through 1.0."
+    },
+    {
+      "id": "CVE-2026-127071",
+      "published": "2026-11-30T09:17:18.507",
+      "severity": "HIGH (8.1)",
+      "description": "The affected products contain a use-after-free vulnerability in the WebSocket handling of the web server component. An unauthenticated remote attacker can send specially crafted WebSocket frames to trigger access to a previously released connection object. Successful exploitation may result in remote code execution if the attacker has previously obtained sufficient information about the memory layout of the runtime process on the targeted device."
+    },
+    {
+      "id": "CVE-2026-127072",
+      "published": "2026-11-30T09:17:18.740",
+      "severity": "HIGH (7.5)",
+      "description": "The affected products perform insufficient validation of length values when processing WebVisu HTTP or WebSocket requests, resulting in an integer underflow. An unauthenticated remote attacker can exploit this flaw to trigger an out-of-bounds read to disclose process memory contents on the affected device."
+    },
+    {
+      "id": "CVE-2026-127146",
+      "published": "2026-11-30T09:17:18.950",
+      "severity": "MEDIUM (4.3)",
+      "description": "The CmpAppBP component of the CODESYS Control runtime system does not sufficiently verify authorization for some debug operations. An authenticated, low-privileged remote attacker can exploit this vulnerability to modify the persistence of debug breakpoints set by a legitimate user, resulting in a limited loss of integrity in the affected CODESYS Control runtime system based PLCs."
+    },
+    {
+      "id": "CVE-2026-127147",
+      "published": "2026-11-30T09:17:19.197",
+      "severity": "MEDIUM (6.5)",
+      "description": "The CmpSettings component of the CODESYS Control runtime system performs improper length checking when handling online service requests, resulting in an integer underflow. An authenticated, low-privileged remote attacker can exploit this vulnerability by sending a specially crafted request, causing a denial-of-service condition in the affected products."
+    },
+    {
+      "id": "CVE-2026-127148",
+      "published": "2026-11-30T09:17:19.433",
+      "severity": "CRITICAL (9.8)",
+      "description": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product."
+    },
+    {
+      "id": "CVE-2026-127149",
+      "published": "2026-11-30T09:17:19.673",
+      "severity": "HIGH (7.1)",
+      "description": "The CmpRedundancy component of the CODESYS Control runtime system does not sufficiently verify authorization for redundancy-related operations. An authenticated, low-privileged remote attacker can exploit this flaw to modify the redundancy-specific configuration or cause the affected CODESYS Control runtime system based PLCs to stop controlling the process."
+    },
+    {
+      "id": "CVE-2026-127150",
+      "published": "2026-11-30T09:17:19.920",
+      "severity": "MEDIUM (5.5)",
+      "description": "The CmpOpenSSL component of the CODESYS Control runtime system does not sufficiently check file names for path traversal when processing component-specific online service requests. An authenticated, high-privileged remote attacker can exploit this vulnerability to trigger read access checks on arbitrary files outside the intended directory. Successful exploitation may disclose whether selected files exist on the system and result in a denial-of-service condition."
+    },
+    {
+      "id": "CVE-2026-127167",
+      "published": "2026-11-30T09:17:20.183",
+      "severity": "HIGH (7.2)",
+      "description": "The CmpLinuxRTDiag component of the CODESYS Control runtime system for Linux performs improper length checking when handling PLC shell requests. By sending a specially crafted request, an authenticated, high-privileged remote attacker can exploit this flaw, which may result in arbitrary code execution on the affected Linux device."
+    },
+    {
+      "id": "CVE-2026-127168",
+      "published": "2026-11-30T09:17:20.370",
+      "severity": "MEDIUM (4.3)",
+      "description": "The SysModule component of the CODESYS Control runtime system for Linux writes limited internal system information to a log file, allowing an authenticated, low-privileged remote attacker to read this information."
+    },
+    {
+      "id": "CVE-2026-127169",
+      "published": "2026-11-30T09:17:20.553",
+      "severity": "HIGH (7.5)",
+      "description": "The affected products do not properly handle certain return values generated during TCP connection processing. An unauthenticated remote attacker can send specially crafted TCP connection requests that cause the affected service to stop listening for new connections, resulting in a denial-of-service condition."
+    },
+    {
+      "id": "CVE-2026-127170",
+      "published": "2026-11-30T09:17:20.717",
+      "severity": "HIGH (7.5)",
+      "description": "The affected products contain a memory leak in the packet processing of the network stack. An unauthenticated remote attacker can send specially crafted UDP packets to exhaust available packet buffers. Successful exploitation results in a denial-of-service condition in which the affected device no longer processes any network traffic."
+    },
+    {
+      "id": "CVE-2026-129004",
+      "published": "2026-11-30T09:17:20.863",
+      "severity": "MEDIUM (4.3)",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in iHomefinder, Inc. Optima Express optima-express allows Cross Site Request Forgery.This issue affects Optima Express: from n/a through 9.0.2."
+    },
+    {
+      "id": "CVE-2026-129005",
+      "published": "2026-11-30T09:17:21.027",
+      "severity": "MEDIUM (5.3)",
+      "description": "Insertion of Sensitive Information Into Debugging Code vulnerability in iHomefinder, Inc. Optima Express optima-express allows Retrieve Embedded Sensitive Data.This issue affects Optima Express: from n/a through 9.0.2."
+    },
+    {
+      "id": "CVE-2026-135011",
+      "published": "2026-11-30T09:17:21.327",
+      "severity": "MEDIUM (5.3)",
+      "description": "Missing Authorization vulnerability in LA-Studio LA-Studio Element Kit for Elementor lastudio-element-kit allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects LA-Studio Element Kit for Elementor: from n/a through 1.6.3."
+    },
+    {
+      "id": "CVE-2026-136009",
+      "published": "2026-11-30T09:17:21.490",
+      "severity": "MEDIUM (4.3)",
+      "description": "Missing Authorization vulnerability in Bold Grid weForms weforms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects weForms: from n/a through 1.6.29."
+    },
+    {
+      "id": "CVE-2026-136010",
+      "published": "2026-11-30T09:17:21.647",
+      "severity": "MEDIUM (5.3)",
+      "description": "Insertion of Sensitive Information into Externally-Accessible File or Directory vulnerability in Bold Grid weForms weforms allows Retrieve Embedded Sensitive Data.This issue affects weForms: from n/a through 1.6.29."
+    },
+    {
+      "id": "CVE-2026-137988",
+      "published": "2026-11-30T09:17:21.800",
+      "severity": "MEDIUM (5.3)",
+      "description": "Missing Authorization vulnerability in SpeedyCache SpeedyCache speedycache allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects SpeedyCache: from n/a through 1.4.3."
+    }
+  ]
+}
