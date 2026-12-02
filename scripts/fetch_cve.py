@@ -34,9 +34,16 @@ def fetch_nvd_cves(days: int = 2, max_items: int = 20, api_key: str | None = Non
     }
     headers = {"apiKey": api_key} if api_key else {}
 
-    resp = requests.get(url, params=params, headers=headers, timeout=30)
-    resp.raise_for_status()
-    raw = resp.json()
+    def get(start_index: int) -> dict:
+        resp = requests.get(url, params={**params, "startIndex": start_index}, headers=headers, timeout=30)
+        resp.raise_for_status()
+        return resp.json()
+
+    # NVD 由舊到新排序，第一頁是最舊的；超過一頁時改抓最後 max_items 筆
+    raw = get(0)
+    total = raw.get("totalResults", 0)
+    if total > max_items:
+        raw = get(total - max_items)
 
     items = []
     for entry in raw.get("vulnerabilities", []):
