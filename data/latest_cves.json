@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-02T08:23:17.661700+00:00",
+  "updated_at": "2026-12-03T06:52:47.427579+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2025-0983",
-      "published": "2026-11-30T09:17:16.713",
-      "severity": "N/A",
-      "description": "A stored cross-site scripting (XSS) vulnerability was discovered in BMC versions earlier than R14. In a successful exploit, an authenticated attacker could potentially inject scripts that are stored on the server."
+      "id": "CVE-2026-142687",
+      "published": "2026-12-03T05:19:10.763",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was identified in YunaiV ruoyi-vue-pro up to 2026.10. This vulnerability affects the function deleteUser/deleteUserList/importUserList of the file AdminUserServiceImpl.java of the component yudao-module-system. Such manipulation leads to session expiration. It is possible to launch the attack remotely. The exploit is publicly available and might be used. Upgrading to version 2026.11 is able to resolve this issue. The name of the patch is e09a9c20663465970705c1ae44f7313491cfc24a. The affected component should be upgraded."
     },
     {
-      "id": "CVE-2025-27757",
-      "published": "2026-11-30T09:17:17.713",
-      "severity": "N/A",
-      "description": "A reflected cross-site scripting (XSS) vulnerability was discovered in Nokia BMC versions earlier than R14. Unvalidated input from an HTTP request could potentially be sent back to the response page without proper validation."
-    },
-    {
-      "id": "CVE-2026-124264",
-      "published": "2026-11-30T09:17:18.323",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in silverplugins217 Dynamic Text Field For Contact Form 7 dynamic-text-field-for-contact-form-7 allows Code Injection.This issue affects Dynamic Text Field For Contact Form 7: from n/a through 1.0."
-    },
-    {
-      "id": "CVE-2026-127071",
-      "published": "2026-11-30T09:17:18.507",
-      "severity": "HIGH (8.1)",
-      "description": "The affected products contain a use-after-free vulnerability in the WebSocket handling of the web server component. An unauthenticated remote attacker can send specially crafted WebSocket frames to trigger access to a previously released connection object. Successful exploitation may result in remote code execution if the attacker has previously obtained sufficient information about the memory layout of the runtime process on the targeted device."
-    },
-    {
-      "id": "CVE-2026-127072",
-      "published": "2026-11-30T09:17:18.740",
-      "severity": "HIGH (7.5)",
-      "description": "The affected products perform insufficient validation of length values when processing WebVisu HTTP or WebSocket requests, resulting in an integer underflow. An unauthenticated remote attacker can exploit this flaw to trigger an out-of-bounds read to disclose process memory contents on the affected device."
-    },
-    {
-      "id": "CVE-2026-127146",
-      "published": "2026-11-30T09:17:18.950",
+      "id": "CVE-2026-142688",
+      "published": "2026-12-03T05:19:11.037",
       "severity": "MEDIUM (4.3)",
-      "description": "The CmpAppBP component of the CODESYS Control runtime system does not sufficiently verify authorization for some debug operations. An authenticated, low-privileged remote attacker can exploit this vulnerability to modify the persistence of debug breakpoints set by a legitimate user, resulting in a limited loss of integrity in the affected CODESYS Control runtime system based PLCs."
+      "description": "A security flaw has been discovered in YunaiV ruoyi-vue-pro up to 2026.10. This issue affects the function updatePriceDecr of the file BrokerageUserMapper.java of the component Brokerage Withdrawal Handler. Performing a manipulation results in time-of-check time-of-use. The attack can be initiated remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 2026.11 is capable of addressing this issue. The patch is named 64d68433ed77ccdde6b1652845d2d1efc1d08ca7. It is suggested to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-127147",
-      "published": "2026-11-30T09:17:19.197",
+      "id": "CVE-2026-103326",
+      "published": "2026-12-03T06:17:55.530",
+      "severity": "N/A",
+      "description": "The Netgíró Payment Gateway for WooCommerce WordPress plugin through 5.1.3 does not verify the authenticity of incoming payment notifications before updating order statuses, allowing unauthenticated attackers to force arbitrary orders into a failed state, and, on stores where the gateway secret is left at its empty default, to cancel orders or mark them as paid."
+    },
+    {
+      "id": "CVE-2026-103516",
+      "published": "2026-12-03T06:17:56.957",
+      "severity": "N/A",
+      "description": "The HuCommerce | Magyar kiegészítések WooCommerce webáruházakhoz WordPress plugin through 2026.2.3 does not have CSRF checks in place when deleting a product's stored price history, allowing attackers to make a logged-in administrator erase that history via a CSRF attack."
+    },
+    {
+      "id": "CVE-2026-111944",
+      "published": "2026-12-03T06:17:57.070",
+      "severity": "N/A",
+      "description": "The Custom CSS and JS WordPress plugin through 1.0 does not sanitise or escape custom CSS and JavaScript stored as post meta before outputting it in the page head, allowing users with the contributor role and above to perform Stored Cross-Site Scripting attacks."
+    },
+    {
+      "id": "CVE-2026-126333",
+      "published": "2026-12-03T06:17:57.193",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a policy forbids.\n\nWhen a policy check cannot be decided up front or as a filter, Ash.Policy.Authorizer (lib/ash/policy/authorizer/authorizer.ex) runs its check/4 callback, which returns the records the check is true for. scenario_applies_to_record?/3 and scenario_impossible_by_data?/3 only asked whether a record was among them and ignored the value the policy needed. A policy that needs the check to be false, as forbid_if and authorize_unless do, therefore allowed exactly the records the check is true for and forbade the rest. Reads returned the records they should hide, and from 3.33.0 an update or destroy of a forbidden record succeeded.\n\nThis issue affects ash: from 3.4.44 before 3.39.0."
+    },
+    {
+      "id": "CVE-2026-133950",
+      "published": "2026-12-03T06:17:57.590",
+      "severity": "HIGH (7.5)",
+      "description": "The LearnPress – WordPress LMS Plugin for Create and Sell Online Courses plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.5.0 via deserialization of untrusted input . This makes it possible for authenticated attackers, with custom-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The serialized payload is persisted through the plugin's lp_courses table JSON column via the cb_save_course AJAX handler, meaning deserialization is triggered by anonymous visitors and does not require any further action by the attacker after the initial write."
+    },
+    {
+      "id": "CVE-2026-135701",
+      "published": "2026-12-03T06:17:57.820",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a runtime policy check forbids.\n\nA policy check decided against the records (check/4) reads their attributes, but Ash did not always give it them. On a read that selected fewer attributes, Ash.Policy.Authorizer (lib/ash/policy/authorizer/authorizer.ex) passed the records with the other attributes as %Ash.NotLoaded{}, which is truthy. On an update or destroy, Ash.Can (lib/ash/can.ex) read the record again with an empty select, so on a data layer that honors select the check saw only the primary key and attribute defaults. A check that reads such an attribute decided on the placeholder or the default.\n\nThis issue affects ash: from 3.4.44 before 3.39.0."
+    },
+    {
+      "id": "CVE-2026-137159",
+      "published": "2026-12-03T06:17:58.013",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to learn about related records they cannot read from which rows an atomic bulk update or destroy changes.\n\nAsh.Actions.Update.Bulk (lib/ash/actions/update/bulk.ex) and Ash.Actions.Destroy.Bulk (lib/ash/actions/destroy/bulk.ex) authorized the query of an atomic bulk update or destroy with the resource's own read policy, but did not add the read policies of the related records its filter references. A read of the same query adds them, for relationship references from Ash.Query.filter_input/2 and for aggregates. A caller who controls the filter could therefore match rows on related data they cannot read, one condition at a time. The rows changed are rows the caller may change anyway.\n\nThis issue affects ash: from 2.17.20 before 3.39.0."
+    },
+    {
+      "id": "CVE-2026-137283",
+      "published": "2026-12-03T06:17:58.207",
+      "severity": "MEDIUM (4.3)",
+      "description": "SHIRASAGI provided by SHIRASAGI Project contains a server-side request forgery vulnerability. An authenticated attacker may obtain information regarding internal networks accessible from the server running the product."
+    },
+    {
+      "id": "CVE-2026-140020",
+      "published": "2026-12-03T06:17:58.367",
+      "severity": "MEDIUM (4.3)",
+      "description": "The Flexible Quantity & Price Calculator for WooCommerce plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.4.3 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with author-level access and above, to create and publish arbitrary fq_template posts that override the price and quantity settings of any WooCommerce product, category, or tag they do not own, by injecting attacker-controlled product IDs and fq[price] pricing data into post meta. The nonce rendered on the fq_template edit screen (fq_save_template_nonce) is reachable by any Author-level user, making it a CSRF control rather than an authorization barrier, so it provides no meaningful restriction against this attack."
+    },
+    {
+      "id": "CVE-2026-142120",
+      "published": "2026-12-03T06:17:58.550",
       "severity": "MEDIUM (6.5)",
-      "description": "The CmpSettings component of the CODESYS Control runtime system performs improper length checking when handling online service requests, resulting in an integer underflow. An authenticated, low-privileged remote attacker can exploit this vulnerability by sending a specially crafted request, causing a denial-of-service condition in the affected products."
+      "description": "A flaw was found in KubeMacPool. The mutating admission webhooks do not authenticate the caller. A user who can run a pod in the cluster can cause the service to reserve MAC addresses for objects that are never created. Reservations made through the pod webhook remain until the KubeMacPool process is restarted. The webhooks fail closed, so once allocation fails, creation of KubeVirt virtual machines is rejected. Existing virtual machines continue to run."
     },
     {
-      "id": "CVE-2026-127148",
-      "published": "2026-11-30T09:17:19.433",
-      "severity": "CRITICAL (9.8)",
-      "description": "The CmpChannelMgr and CmpChannelMgrEmbedded components of the CODESYS Control runtime system performs improper length checking when handling online service packets, resulting in an out-of-bounds write. By sending a specially crafted packet, an unauthenticated remote attacker can exploit this flaw to execute arbitrary code on the affected product."
-    },
-    {
-      "id": "CVE-2026-127149",
-      "published": "2026-11-30T09:17:19.673",
-      "severity": "HIGH (7.1)",
-      "description": "The CmpRedundancy component of the CODESYS Control runtime system does not sufficiently verify authorization for redundancy-related operations. An authenticated, low-privileged remote attacker can exploit this flaw to modify the redundancy-specific configuration or cause the affected CODESYS Control runtime system based PLCs to stop controlling the process."
-    },
-    {
-      "id": "CVE-2026-127150",
-      "published": "2026-11-30T09:17:19.920",
-      "severity": "MEDIUM (5.5)",
-      "description": "The CmpOpenSSL component of the CODESYS Control runtime system does not sufficiently check file names for path traversal when processing component-specific online service requests. An authenticated, high-privileged remote attacker can exploit this vulnerability to trigger read access checks on arbitrary files outside the intended directory. Successful exploitation may disclose whether selected files exist on the system and result in a denial-of-service condition."
-    },
-    {
-      "id": "CVE-2026-127167",
-      "published": "2026-11-30T09:17:20.183",
-      "severity": "HIGH (7.2)",
-      "description": "The CmpLinuxRTDiag component of the CODESYS Control runtime system for Linux performs improper length checking when handling PLC shell requests. By sending a specially crafted request, an authenticated, high-privileged remote attacker can exploit this flaw, which may result in arbitrary code execution on the affected Linux device."
-    },
-    {
-      "id": "CVE-2026-127168",
-      "published": "2026-11-30T09:17:20.370",
+      "id": "CVE-2026-142689",
+      "published": "2026-12-03T06:17:58.750",
       "severity": "MEDIUM (4.3)",
-      "description": "The SysModule component of the CODESYS Control runtime system for Linux writes limited internal system information to a log file, allowing an authenticated, low-privileged remote attacker to read this information."
+      "description": "A weakness has been identified in YunaiV ruoyi-vue-pro up to 2026.10. Impacted is the function createPointRecord of the file MemberPointRecordServiceImpl.java of the component Mall Member Point Deduction. Executing a manipulation can lead to race condition. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 2026.11 is recommended to address this issue. This patch is called 64d68433ed77ccdde6b1652845d2d1efc1d08ca7. Upgrading the affected component is recommended."
     },
     {
-      "id": "CVE-2026-127169",
-      "published": "2026-11-30T09:17:20.553",
-      "severity": "HIGH (7.5)",
-      "description": "The affected products do not properly handle certain return values generated during TCP connection processing. An unauthenticated remote attacker can send specially crafted TCP connection requests that cause the affected service to stop listening for new connections, resulting in a denial-of-service condition."
+      "id": "CVE-2026-142690",
+      "published": "2026-12-03T06:17:58.953",
+      "severity": "MEDIUM (6.5)",
+      "description": "A vulnerability was detected in mage-ai Mage AI up to 0.9.81. The impacted element is the function create of the file mage_ai/api/resources/ProjectResource.py of the component Project Creation API. The manipulation of the argument repo_path results in path traversal. The attack may be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-127170",
-      "published": "2026-11-30T09:17:20.717",
-      "severity": "HIGH (7.5)",
-      "description": "The affected products contain a memory leak in the packet processing of the network stack. An unauthenticated remote attacker can send specially crafted UDP packets to exhaust available packet buffers. Successful exploitation results in a denial-of-service condition in which the affected device no longer processes any network traffic."
+      "id": "CVE-2026-142695",
+      "published": "2026-12-03T06:17:59.190",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was found in Textpattern CMS up to 4.9.1. Affected is the function doTxpValidate of the file textpattern/include/txp_auth.php. Performing a manipulation results in authentication bypass using alternate channel. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 4.9.2 is able to address this issue. The affected component should be upgraded."
     },
     {
-      "id": "CVE-2026-129004",
-      "published": "2026-11-30T09:17:20.863",
-      "severity": "MEDIUM (4.3)",
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in iHomefinder, Inc. Optima Express optima-express allows Cross Site Request Forgery.This issue affects Optima Express: from n/a through 9.0.2."
+      "id": "CVE-2026-142696",
+      "published": "2026-12-03T06:17:59.400",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in Textpattern CMS up to 4.9.1. Affected by this vulnerability is the function file_download of the file textpattern/vendors/Textpattern/Tag/Syntax/File.php of the component File Download Tag. Executing a manipulation of the argument sort can lead to sql injection. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 4.9.2 addresses this issue. It is suggested to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-129005",
-      "published": "2026-11-30T09:17:21.027",
-      "severity": "MEDIUM (5.3)",
-      "description": "Insertion of Sensitive Information Into Debugging Code vulnerability in iHomefinder, Inc. Optima Express optima-express allows Retrieve Embedded Sensitive Data.This issue affects Optima Express: from n/a through 9.0.2."
+      "id": "CVE-2026-96905",
+      "published": "2026-12-03T06:18:00.133",
+      "severity": "N/A",
+      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict the search field of its unauthenticated front-end list-search action to the fields an administrator marked searchable, letting unauthenticated attackers use it as a substring oracle over hidden fields, including the private record-access token, to reconstruct that token and then read and edit any participant's full record."
     },
     {
-      "id": "CVE-2026-135011",
-      "published": "2026-11-30T09:17:21.327",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in LA-Studio LA-Studio Element Kit for Elementor lastudio-element-kit allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects LA-Studio Element Kit for Elementor: from n/a through 1.6.3."
+      "id": "CVE-2026-96906",
+      "published": "2026-12-03T06:18:00.253",
+      "severity": "N/A",
+      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not validate the destination of an image-field URL beyond a permissive check before passing an attacker-supplied absolute URL to a server-side image fetch when a record is rendered, allowing unauthenticated attackers to make the server issue requests to internal hosts it cannot otherwise reach."
     },
     {
-      "id": "CVE-2026-136009",
-      "published": "2026-11-30T09:17:21.490",
-      "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in Bold Grid weForms weforms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects weForms: from n/a through 1.6.29."
+      "id": "CVE-2026-96907",
+      "published": "2026-12-03T06:18:00.363",
+      "severity": "N/A",
+      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict which fields can be written through its public signup form, allowing unauthenticated users to update the values of any existing record, including protected moderation and internal audit fields, by matching an existing record's email address."
     },
     {
-      "id": "CVE-2026-136010",
-      "published": "2026-11-30T09:17:21.647",
-      "severity": "MEDIUM (5.3)",
-      "description": "Insertion of Sensitive Information into Externally-Accessible File or Directory vulnerability in Bold Grid weForms weforms allows Retrieve Embedded Sensitive Data.This issue affects weForms: from n/a through 1.6.29."
-    },
-    {
-      "id": "CVE-2026-137988",
-      "published": "2026-11-30T09:17:21.800",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in SpeedyCache SpeedyCache speedycache allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects SpeedyCache: from n/a through 1.4.3."
+      "id": "CVE-2026-96908",
+      "published": "2026-12-03T06:18:00.470",
+      "severity": "N/A",
+      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not adequately sanitise and escape a parameter used to build a SQL query in its Manage Fields group-reorder action, allowing users with the Participants Database WordPress plugin through 2.7.8.5's administrator-level access to perform SQL injection attacks reaching data outside the Participants Database WordPress plugin through 2.7.8.5's own tables."
     }
   ]
 }
