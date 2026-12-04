@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-03T06:52:47.427579+00:00",
+  "updated_at": "2026-12-04T06:57:30.328521+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-142687",
-      "published": "2026-12-03T05:19:10.763",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was identified in YunaiV ruoyi-vue-pro up to 2026.10. This vulnerability affects the function deleteUser/deleteUserList/importUserList of the file AdminUserServiceImpl.java of the component yudao-module-system. Such manipulation leads to session expiration. It is possible to launch the attack remotely. The exploit is publicly available and might be used. Upgrading to version 2026.11 is able to resolve this issue. The name of the patch is e09a9c20663465970705c1ae44f7313491cfc24a. The affected component should be upgraded."
+      "id": "CVE-2026-144681",
+      "published": "2026-12-04T02:17:14.947",
+      "severity": "MEDIUM (5.4)",
+      "description": "Pydio Cells through 5.1.1 contains an insufficient session expiration vulnerability in the WebDAV BasicAuthenticator that lets deleted or disabled users remain authenticated. Attackers can keep polling WebDAV with old credentials to extend the 10-minute cache window, retaining file access after account deletion, disabling, or password change."
     },
     {
-      "id": "CVE-2026-142688",
-      "published": "2026-12-03T05:19:11.037",
+      "id": "CVE-2026-144682",
+      "published": "2026-12-04T02:17:15.137",
       "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in YunaiV ruoyi-vue-pro up to 2026.10. This issue affects the function updatePriceDecr of the file BrokerageUserMapper.java of the component Brokerage Withdrawal Handler. Performing a manipulation results in time-of-check time-of-use. The attack can be initiated remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 2026.11 is capable of addressing this issue. The patch is named 64d68433ed77ccdde6b1652845d2d1efc1d08ca7. It is suggested to upgrade the affected component."
+      "description": "Pydio Cells through 5.1.1 contains an authorization flaw in the POST /a/user-meta/search endpoint that never checks whether callers can read the node attached to metadata. Authenticated standard or shared users can search by namespace or node UUIDs to obtain node UUIDs and metadata values like tags from other users' private workspaces."
     },
     {
-      "id": "CVE-2026-103326",
-      "published": "2026-12-03T06:17:55.530",
-      "severity": "N/A",
-      "description": "The Netgíró Payment Gateway for WooCommerce WordPress plugin through 5.1.3 does not verify the authenticity of incoming payment notifications before updating order statuses, allowing unauthenticated attackers to force arbitrary orders into a failed state, and, on stores where the gateway secret is left at its empty default, to cancel orders or mark them as paid."
-    },
-    {
-      "id": "CVE-2026-103516",
-      "published": "2026-12-03T06:17:56.957",
-      "severity": "N/A",
-      "description": "The HuCommerce | Magyar kiegészítések WooCommerce webáruházakhoz WordPress plugin through 2026.2.3 does not have CSRF checks in place when deleting a product's stored price history, allowing attackers to make a logged-in administrator erase that history via a CSRF attack."
-    },
-    {
-      "id": "CVE-2026-111944",
-      "published": "2026-12-03T06:17:57.070",
-      "severity": "N/A",
-      "description": "The Custom CSS and JS WordPress plugin through 1.0 does not sanitise or escape custom CSS and JavaScript stored as post meta before outputting it in the page head, allowing users with the contributor role and above to perform Stored Cross-Site Scripting attacks."
-    },
-    {
-      "id": "CVE-2026-126333",
-      "published": "2026-12-03T06:17:57.193",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a policy forbids.\n\nWhen a policy check cannot be decided up front or as a filter, Ash.Policy.Authorizer (lib/ash/policy/authorizer/authorizer.ex) runs its check/4 callback, which returns the records the check is true for. scenario_applies_to_record?/3 and scenario_impossible_by_data?/3 only asked whether a record was among them and ignored the value the policy needed. A policy that needs the check to be false, as forbid_if and authorize_unless do, therefore allowed exactly the records the check is true for and forbade the rest. Reads returned the records they should hide, and from 3.33.0 an update or destroy of a forbidden record succeeded.\n\nThis issue affects ash: from 3.4.44 before 3.39.0."
-    },
-    {
-      "id": "CVE-2026-133950",
-      "published": "2026-12-03T06:17:57.590",
-      "severity": "HIGH (7.5)",
-      "description": "The LearnPress – WordPress LMS Plugin for Create and Sell Online Courses plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 4.5.0 via deserialization of untrusted input . This makes it possible for authenticated attackers, with custom-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The serialized payload is persisted through the plugin's lp_courses table JSON column via the cb_save_course AJAX handler, meaning deserialization is triggered by anonymous visitors and does not require any further action by the attacker after the initial write."
-    },
-    {
-      "id": "CVE-2026-135701",
-      "published": "2026-12-03T06:17:57.820",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to read, update and destroy records that a runtime policy check forbids.\n\nA policy check decided against the records (check/4) reads their attributes, but Ash did not always give it them. On a read that selected fewer attributes, Ash.Policy.Authorizer (lib/ash/policy/authorizer/authorizer.ex) passed the records with the other attributes as %Ash.NotLoaded{}, which is truthy. On an update or destroy, Ash.Can (lib/ash/can.ex) read the record again with an empty select, so on a data layer that honors select the check saw only the primary key and attribute defaults. A check that reads such an attribute decided on the placeholder or the default.\n\nThis issue affects ash: from 3.4.44 before 3.39.0."
-    },
-    {
-      "id": "CVE-2026-137159",
-      "published": "2026-12-03T06:17:58.013",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in ash-project ash allows an actor to learn about related records they cannot read from which rows an atomic bulk update or destroy changes.\n\nAsh.Actions.Update.Bulk (lib/ash/actions/update/bulk.ex) and Ash.Actions.Destroy.Bulk (lib/ash/actions/destroy/bulk.ex) authorized the query of an atomic bulk update or destroy with the resource's own read policy, but did not add the read policies of the related records its filter references. A read of the same query adds them, for relationship references from Ash.Query.filter_input/2 and for aggregates. A caller who controls the filter could therefore match rows on related data they cannot read, one condition at a time. The rows changed are rows the caller may change anyway.\n\nThis issue affects ash: from 2.17.20 before 3.39.0."
-    },
-    {
-      "id": "CVE-2026-137283",
-      "published": "2026-12-03T06:17:58.207",
-      "severity": "MEDIUM (4.3)",
-      "description": "SHIRASAGI provided by SHIRASAGI Project contains a server-side request forgery vulnerability. An authenticated attacker may obtain information regarding internal networks accessible from the server running the product."
-    },
-    {
-      "id": "CVE-2026-140020",
-      "published": "2026-12-03T06:17:58.367",
-      "severity": "MEDIUM (4.3)",
-      "description": "The Flexible Quantity & Price Calculator for WooCommerce plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 2.4.3 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with author-level access and above, to create and publish arbitrary fq_template posts that override the price and quantity settings of any WooCommerce product, category, or tag they do not own, by injecting attacker-controlled product IDs and fq[price] pricing data into post meta. The nonce rendered on the fq_template edit screen (fq_save_template_nonce) is reachable by any Author-level user, making it a CSRF control rather than an authorization barrier, so it provides no meaningful restriction against this attack."
-    },
-    {
-      "id": "CVE-2026-142120",
-      "published": "2026-12-03T06:17:58.550",
+      "id": "CVE-2026-144683",
+      "published": "2026-12-04T02:17:15.313",
       "severity": "MEDIUM (6.5)",
-      "description": "A flaw was found in KubeMacPool. The mutating admission webhooks do not authenticate the caller. A user who can run a pod in the cluster can cause the service to reserve MAC addresses for objects that are never created. Reservations made through the pod webhook remain until the KubeMacPool process is restarted. The webhooks fail closed, so once allocation fails, creation of KubeVirt virtual machines is rejected. Existing virtual machines continue to run."
+      "description": "plv8 through 3.2.5 contains an unbounded stack allocation vulnerability in GetJsonbValue that allows low-privileged database roles to crash backends by passing large jsonb strings. Attackers can call any plv8 function with a jsonb string of tens of megabytes to overflow the stack and repeatedly restart the entire PostgreSQL cluster."
     },
     {
-      "id": "CVE-2026-142689",
-      "published": "2026-12-03T06:17:58.750",
-      "severity": "MEDIUM (4.3)",
-      "description": "A weakness has been identified in YunaiV ruoyi-vue-pro up to 2026.10. Impacted is the function createPointRecord of the file MemberPointRecordServiceImpl.java of the component Mall Member Point Deduction. Executing a manipulation can lead to race condition. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 2026.11 is recommended to address this issue. This patch is called 64d68433ed77ccdde6b1652845d2d1efc1d08ca7. Upgrading the affected component is recommended."
+      "id": "CVE-2026-144684",
+      "published": "2026-12-04T02:17:15.500",
+      "severity": "MEDIUM (5.9)",
+      "description": "postcss-selector-parser before 6.1.6 and 7.x before 7.1.8 contains a denial of service vulnerability that allows remote attackers to exhaust CPU through quadratic-time selector parsing in src/parser.js. Attackers can supply tens of kilobytes of crafted selectors exploiting splitWord(), space(), parenthesis handling, or cssesc backslash escaping to block the Node.js event loop for seconds."
     },
     {
-      "id": "CVE-2026-142690",
-      "published": "2026-12-03T06:17:58.953",
-      "severity": "MEDIUM (6.5)",
-      "description": "A vulnerability was detected in mage-ai Mage AI up to 0.9.81. The impacted element is the function create of the file mage_ai/api/resources/ProjectResource.py of the component Project Creation API. The manipulation of the argument repo_path results in path traversal. The attack may be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "id": "CVE-2026-144685",
+      "published": "2026-12-04T02:17:15.687",
+      "severity": "MEDIUM (5.4)",
+      "description": "GitBucket through 4.48.0 contains a stored cross-site scripting vulnerability that allows authenticated users to execute JavaScript by uploading XHTML or XML attachments served inline. Attackers can attach an XHTML file to an issue or comment, served via the _attached route as application/xhtml+xml, to run script in a victim's session and perform API actions as that user, including administrators."
     },
     {
-      "id": "CVE-2026-142695",
-      "published": "2026-12-03T06:17:59.190",
+      "id": "CVE-2026-80215",
+      "published": "2026-12-04T02:17:15.900",
+      "severity": "HIGH (7.4)",
+      "description": "Mahara before 25.04.8 and 26.04.2 has a weak password recovery mechanism for a forgotten password."
+    },
+    {
+      "id": "CVE-2026-88713",
+      "published": "2026-12-04T02:17:16.657",
+      "severity": "LOW (2.8)",
+      "description": "vexa.ai Vexa before 0.12.27 does not refuse a deployment-internal host, i.e., one that only the server in question can reach, a different vulnerability than CVE-2026-25883."
+    },
+    {
+      "id": "CVE-2026-105101",
+      "published": "2026-12-04T03:17:03.023",
+      "severity": "HIGH (8.8)",
+      "description": "An OS command injection vulnerability in the ping diagnostic function (InternetState.java) in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows unauthenticated attackers with network access to the device web interface to execute arbitrary commands as root via the pingAddress parameter. The vulnerable code passes user input directly to Runtime.getRuntime().exec() without sanitization. The device runs Android 4.4.4 with SELinux in permissive mode, maximizing impact."
+    },
+    {
+      "id": "CVE-2026-105102",
+      "published": "2026-12-04T03:17:04.157",
+      "severity": "HIGH (8.8)",
+      "description": "An authentication bypass vulnerability in the Boa web interface of BDCOM routers allows unauthenticated attackers to download the complete device configuration file containing plaintext administrator credentials. The /boaform/admin/formSaveConfig endpoint fails to validate user authentication or session tokens. By sending a crafted POST request with save_cs=Backup and postSecurityFlag parameters, an attacker can retrieve the full XML configuration including SUSER_NAME, SUSER_PASSWORD (superadmin credentials), CWMP_ACS_PASSWORD (TR-069 credentials), and WiFi passphrases in cleartext. This enables complete device takeover, DNS hijacking, traffic interception, and unauthorized access to the internal network."
+    },
+    {
+      "id": "CVE-2026-105103",
+      "published": "2026-12-04T03:17:04.313",
+      "severity": "CRITICAL (9.8)",
+      "description": "A backdoor in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows the manufacturer to maintain persistent remote control over all sold devices via a Command and Control server (imei.elinktek.cn:8090). The device automatically connects to the C2 server every 24 hours and transmits device telemetry including IMEI, ICCID, MAC address, serial number, firmware version, and WiFi SSID. The C2 server can respond with commands to: (1) remotely reboot the device, (2) perform factory reset erasing all user data, (3) change the web admin password, (4) change the WiFi password. The API also returns MQTT broker credentials enabling real-time bidirectional communication via imei.elinktek.cn:1883. The C2 API is unauthenticated and publicly accessible, allowing any attacker who knows a device IMEI and serial number to obtain MQTT credentials and send commands. This is an intentional backdoor, not a software vulnerability, as the C2 infrastructure is actively maintained and responds to requests."
+    },
+    {
+      "id": "CVE-2026-105104",
+      "published": "2026-12-04T03:17:04.473",
+      "severity": "CRITICAL (9.8)",
+      "description": "Use of hard-coded credentials in Elinktek UZ801 4G LTE USB Dongle firmware UFI003S_V03_ZX_DD_250226 and earlier allows unauthenticated attackers to gain administrative access to any device. The firmware contains multiple hard-coded passwords for web administration, WiFi access, IMEI modification, and SIM switching functions. These credentials are identical across all manufactured devices and cannot be changed by end users, allowing attackers who obtain the credentials through reverse engineering to access administrative functions on any device."
+    },
+    {
+      "id": "CVE-2026-105108",
+      "published": "2026-12-04T03:17:04.633",
+      "severity": "MEDIUM (6.8)",
+      "description": "An OS command injection vulnerability in the diagnostic utilities (Ping6, Tracert, Ping, Tracert6) of BDCOM routers with Boa web interface allows authenticated attackers to execute arbitrary OS commands as root. The Host Address input parameter is passed directly to a system shell command without sanitization. Shell metacharacters such as semicolon, pipe, and backticks are not filtered, allowing command chaining. When combined with CVE-2026-105102 (unauthenticated credential disclosure), this vulnerability enables unauthenticated remote code execution with root privileges."
+    },
+    {
+      "id": "CVE-2026-136988",
+      "published": "2026-12-04T05:19:04.407",
+      "severity": "HIGH (8.1)",
+      "description": "The Extra Product Options & Add-Ons for WooCommerce plugin for WordPress is vulnerable to Arbitrary File Upload in all versions up to, and including, 7.6.2 via the `upload_file()` function called through the `wc_bookings_calculate_costs` AJAX action. This is due to the plugin's extension and MIME allow-list check existing exclusively inside the `woocommerce_add_to_cart_validation()` callback, which is never triggered when EPO's `adjust_booking_cost()` method calls `tm_add_cart_item_data()` directly — a path that reaches `wp_handle_upload()` with `test_type=false` and `ALLOW_UNFILTERED_UPLOADS` defined as `true`, fully bypassing WordPress core's filetype checks. This makes it possible for unauthenticated attackers to upload files of any extension, including `.php`, to the `wp-content/uploads/extra_product_options/` directory, potentially enabling remote code execution on the server. Exploitation requires WooCommerce Bookings or Easy Booking to be active and at least one bookable product to be configured with an EPO file-upload element."
+    },
+    {
+      "id": "CVE-2026-144509",
+      "published": "2026-12-04T05:19:08.490",
+      "severity": "MEDIUM (5.3)",
+      "description": "A weakness has been identified in W3 Eden Premium Packages Plugin up to 7.3.0 on WordPress. The impacted element is an unknown function of the file src/Api/Endpoints/CheckoutEndpoint.php of the component Checkout REST API. Executing a manipulation of the argument order_id can lead to missing authorization. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 7.3.1 is sufficient to resolve this issue. You should upgrade the affected component."
+    },
+    {
+      "id": "CVE-2026-144711",
+      "published": "2026-12-04T05:19:09.147",
+      "severity": "MEDIUM (5.5)",
+      "description": "A flaw was found in subscription-manager. ProductCertificateFilter translates fnmatch-style filter strings into regular expressions by mapping each '*' to an unbounded '.*'. A local unprivileged user can call com.redhat.RHSM1.Products.ListInstalledProducts with a crafted multi-wildcard filter, causing catastrophic backtracking in the root RHSM D-Bus daemon and a denial of service of RHSM operations."
+    },
+    {
+      "id": "CVE-2026-132063",
+      "published": "2026-12-04T06:17:35.533",
+      "severity": "N/A",
+      "description": "The 2C2P Redirect API for WooCommerce WordPress plugin through 7.0.3 does not stop processing a payment callback whose checksum fails verification, and instead marks the targeted order as failed and then cancelled, allowing unauthenticated attackers to cancel any order that is not already completed, regardless of the payment method it used or whether a secret key is configured."
+    },
+    {
+      "id": "CVE-2026-144510",
+      "published": "2026-12-04T06:17:36.753",
       "severity": "HIGH (7.3)",
-      "description": "A vulnerability was found in Textpattern CMS up to 4.9.1. Affected is the function doTxpValidate of the file textpattern/include/txp_auth.php. Performing a manipulation results in authentication bypass using alternate channel. The attack is possible to be carried out remotely. The exploit has been made public and could be used. Upgrading to version 4.9.2 is able to address this issue. The affected component should be upgraded."
+      "description": "A security vulnerability has been detected in Discourse up to 2026.10.1. This affects the function UserCreator.assign_signup_fields of the file lib/user_creator.rb of the component User Signup Custom User Field Handler. The manipulation of the argument user_fields leads to dynamically-determined object attributes. The attack can be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 2026.10.2 mitigates this issue. The identifier of the patch is de73bfc87b0170783fa9c577d7f814e64a212219. The affected component should be upgraded."
     },
     {
-      "id": "CVE-2026-142696",
-      "published": "2026-12-03T06:17:59.400",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was determined in Textpattern CMS up to 4.9.1. Affected by this vulnerability is the function file_download of the file textpattern/vendors/Textpattern/Tag/Syntax/File.php of the component File Download Tag. Executing a manipulation of the argument sort can lead to sql injection. The attack may be performed from remote. The exploit has been publicly disclosed and may be utilized. Upgrading to version 4.9.2 addresses this issue. It is suggested to upgrade the affected component."
+      "id": "CVE-2026-144511",
+      "published": "2026-12-04T06:17:37.167",
+      "severity": "LOW (3.8)",
+      "description": "A vulnerability was detected in Discourse up to 2026.12.0. This impacts the function Create of the file app/controllers/reviewable_claimed_topics_controller.rb. The manipulation of the argument automatic results in improper access controls. The attack can be launched remotely. The exploit is now public and may be used. The patch is identified as 407825f5c407105fbdd3e33340cfd40fd0df0b7b. It is best practice to apply a patch to resolve this issue."
     },
     {
-      "id": "CVE-2026-96905",
-      "published": "2026-12-03T06:18:00.133",
-      "severity": "N/A",
-      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict the search field of its unauthenticated front-end list-search action to the fields an administrator marked searchable, letting unauthenticated attackers use it as a substring oracle over hidden fields, including the private record-access token, to reconstruct that token and then read and edit any participant's full record."
+      "id": "CVE-2026-144512",
+      "published": "2026-12-04T06:17:37.440",
+      "severity": "LOW (2.7)",
+      "description": "A flaw has been found in Discourse up to 2026.9.0. Affected is the function TopicConverter#convert_to_private_message of the file app/models/topic_converter.rb of the component Page Publishing. This manipulation causes improper access controls. The attack may be initiated remotely. The exploit has been published and may be used. Upgrading to version 2026.10.0 is able to address this issue. Patch name: c02ca7b231a478cecaa514cca7913fbb90a7b0ae. Upgrading the affected component is recommended."
     },
     {
-      "id": "CVE-2026-96906",
-      "published": "2026-12-03T06:18:00.253",
-      "severity": "N/A",
-      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not validate the destination of an image-field URL beyond a permissive check before passing an attacker-supplied absolute URL to a server-side image fetch when a record is rendered, allowing unauthenticated attackers to make the server issue requests to internal hosts it cannot otherwise reach."
-    },
-    {
-      "id": "CVE-2026-96907",
-      "published": "2026-12-03T06:18:00.363",
-      "severity": "N/A",
-      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not restrict which fields can be written through its public signup form, allowing unauthenticated users to update the values of any existing record, including protected moderation and internal audit fields, by matching an existing record's email address."
-    },
-    {
-      "id": "CVE-2026-96908",
-      "published": "2026-12-03T06:18:00.470",
-      "severity": "N/A",
-      "description": "The Participants Database WordPress plugin through 2.7.8.5 does not adequately sanitise and escape a parameter used to build a SQL query in its Manage Fields group-reorder action, allowing users with the Participants Database WordPress plugin through 2.7.8.5's administrator-level access to perform SQL injection attacks reaching data outside the Participants Database WordPress plugin through 2.7.8.5's own tables."
+      "id": "CVE-2026-144734",
+      "published": "2026-12-04T06:17:37.717",
+      "severity": "MEDIUM (5.3)",
+      "description": "The S-HR Human Resource Management System developed by Interinfo has an Insecure Direct Object Reference vulnerability. Unauthenticated remote attackers can modify a specific parameter to access other users' business trip records."
     }
   ]
 }
