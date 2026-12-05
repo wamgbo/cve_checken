@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-05T00:49:06.464947+00:00",
+  "updated_at": "2026-12-05T11:42:41.165766+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-142424",
-      "published": "2026-12-04T23:16:54.510",
-      "severity": "N/A",
-      "description": "Observable Timing Discrepancy vulnerability in Drupal Webhook Receiver allows Brute Force. This issue affects Webhook Receiver versions: from 0.0.0 to 2.0.1."
+      "id": "CVE-2026-142132",
+      "published": "2026-12-05T10:17:34.393",
+      "severity": "MEDIUM (6.4)",
+      "description": "The BuddyX theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit bypasses WordPress core's save-time kses sanitization because the theme's html_entity_decode() call undoes entity encoding at render time; once a Subscriber's first comment is approved, subsequent malicious comments auto-approve under default Discussion settings, requiring no further administrator interaction to deliver the payload."
     },
     {
-      "id": "CVE-2026-142425",
-      "published": "2026-12-04T23:16:54.613",
-      "severity": "N/A",
-      "description": "Vulnerability in Drupal Commerce KBC Paypage. This issue affects Commerce KBC Paypage versions: 7.x."
+      "id": "CVE-2026-142509",
+      "published": "2026-12-05T10:17:34.590",
+      "severity": "HIGH (7.2)",
+      "description": "The InPost PL plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'extensions.inpost.inpost-parcel-locker-id (Store API) / parcel_machine_id (classic)' parameter in all versions up to, and including, 2.0.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nopriv AJAX endpoint is accessible to unauthenticated attackers because the required nonce (easypack_nonce) is emitted into page HTML for every guest via wp_localize_script, and the only remaining gate — an order key check — is trivially satisfied by an attacker operating on their own guest order. Exploitation by unauthenticated attackers requires that the classic (non-blocks) WooCommerce checkout is the active checkout surface. On a default installation, where that is not configured, the vulnerability requires attackers with subscriber-level access and above."
     },
     {
-      "id": "CVE-2026-142426",
-      "published": "2026-12-04T23:16:54.710",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in Drupal Allowed Formats allows Forceful Browsing. This issue affects Allowed Formats versions: from 0.0.0 to 3.0.2."
+      "id": "CVE-2026-142640",
+      "published": "2026-12-05T10:17:34.797",
+      "severity": "CRITICAL (9.8)",
+      "description": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMenu]` shortcode handler, `Shortcodes::NavigationMenu()`, applying only `sanitize_text_field()` to the attacker-supplied `fallback_cb` attribute — which strips HTML tags but preserves bare WordPress function names — before passing the value directly to `wp_nav_menu()`, which invokes it via `call_user_func()` when no matching menu is found, with no capability check, allowlist, or callable validation applied at any point in the execution path. This makes it possible for unauthenticated attackers to gain control of an Administrator-level account by supplying arbitrary WordPress function names such as `wp_maybe_auto_update` or `edit_user` as the `fallback_cb` attribute value and chaining multiple shortcode invocations to load privileged administrative functions and modify account credentials. Exploitation requires `do_shortcode()` to process attacker-supplied text, which WordPress core does wherever it renders the core Search block: the search term is written into the block's markup before shortcodes in that markup are processed. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account. Exploitation by unauthenticated attackers requires that the core Search block is displayed in a widget area (one of the default widgets on classic themes) or in post or page content. Where no such Search block is displayed, the vulnerability requires attackers with contributor-level access and above, who can place the shortcode in a post."
     },
     {
-      "id": "CVE-2026-142427",
-      "published": "2026-12-04T23:16:54.820",
-      "severity": "N/A",
-      "description": "Improper Validation of Specified Quantity in Input vulnerability in Drupal Direct Checkout by URL allows Manipulating User-Controlled Variables. This issue affects Direct Checkout by URL versions: from 0.0.0 to 1.6.0."
+      "id": "CVE-2026-142685",
+      "published": "2026-12-05T10:17:34.993",
+      "severity": "CRITICAL (9.8)",
+      "description": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `topic_count_scale_callback` shortcode attribute directly into the argument array passed to `wp_tag_cloud()` without any `function_exists()`, `is_callable()`, or allowlist check — a validation step that is present in the widget's own `update()` method in `class-ew-tags.php` but was omitted from the shortcode handler. WordPress core's `wp_generate_tag_cloud()` then executes `call_user_func($args['topic_count_scale_callback'], $tag->count)`, invoking any named PHP function with a taxonomy term's post count as the first integer argument. This makes it possible for unauthenticated attackers to supply `topic_count_scale_callback=wp_set_auth_cookie` and arrange for a taxonomy term whose count matches a target user's ID — such as user ID 1 for the default administrator — causing WordPress to mint and set valid authentication cookies for that account, granting the attacker full administrative access. Successful exploitation gives the attacker control of a distinct, already-privileged Administrator account; it does not promote the attacker's original account."
     },
     {
-      "id": "CVE-2026-142428",
-      "published": "2026-12-04T23:16:54.927",
+      "id": "CVE-2026-144301",
+      "published": "2026-12-05T10:17:35.197",
       "severity": "N/A",
-      "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Drupal ECA Expression Language allows Code Injection. This issue affects ECA Expression Language versions: from 0.0.0 to 1.0.1, from 2.0.0 to 2.0.1."
+      "description": "Joomla Extension - joomshopping.com - Predictable download token for paid files in JoomShopping < 5.11.1 - The download hash for purchased files was derived from predictable values (order time, order total and user id) without a secret, allowing unauthenticated attackers to guess valid hashes and download paid files of other customers. Orders created before the update keep their previous hashes."
     },
     {
-      "id": "CVE-2026-142429",
-      "published": "2026-12-04T23:16:55.033",
-      "severity": "N/A",
-      "description": "Improper Verification of Cryptographic Signature vulnerability in Drupal Protected Download allows Signature Spoof. This issue affects Protected Download versions: from 0.0.0 to 2.1.2."
+      "id": "CVE-2026-144348",
+      "published": "2026-12-05T10:17:35.340",
+      "severity": "LOW (3.7)",
+      "description": "undici is an HTTP client for Node.js. In versions 5.16.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, ProxyAgent adds the proxy credentials (from the auth or token options, or the username and password in the proxy URL) as a proxy-authorization entry directly on the headers object passed in its options instead of on a copy, so every other agent holding that same object sends those credentials to its own proxy. EnvHttpProxyAgent, available since 6.14.0, passes the same headers object to the agents it creates for HTTP_PROXY and HTTPS_PROXY, so when an application sets the headers option and the two variables name different proxies, one proxy receives the credentials meant for the other. The same happens when an application reuses one headers object across several ProxyAgent instances, letting the operator of one proxy capture credentials intended for another. Applications that do not set the headers option are not affected. The issue is fixed in undici 6.29.2, 7.30.4, and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, give each ProxyAgent its own headers object, and with EnvHttpProxyAgent avoid the headers option when HTTP_PROXY and HTTPS_PROXY name different proxies and either one carries credentials."
     },
     {
-      "id": "CVE-2026-142430",
-      "published": "2026-12-04T23:16:55.130",
-      "severity": "N/A",
-      "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Redirect Bulk allows Stored XSS. This issue affects Redirect Bulk versions: from 0.0.0 to 1.0.5."
+      "id": "CVE-2026-144916",
+      "published": "2026-12-05T10:17:35.517",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. The impacted element is an unknown function of the file packages/dbgpt-serve/src/dbgpt_serve/connector/api/endpoints.py of the component Connector Serve API. This manipulation causes missing authentication. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized."
     },
     {
-      "id": "CVE-2026-142431",
-      "published": "2026-12-04T23:16:55.240",
-      "severity": "N/A",
-      "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Single directory component Embed allows Stored XSS. This issue affects Single directory component Embed versions: from 0.0.0 to 1.4.1."
+      "id": "CVE-2026-144917",
+      "published": "2026-12-05T10:17:35.800",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was identified in eosphoros-ai DB-GPT up to 0.8.2. This affects the function download_agent_file of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Agentic Data API. Such manipulation of the argument file_path leads to files or directories accessible. The attack can be launched remotely. Upgrading to version 0.8.3 mitigates this issue. The name of the patch is ad2faacca1409fd61d9c22122990067817ee06a2. The affected component should be upgraded."
     },
     {
-      "id": "CVE-2026-142432",
-      "published": "2026-12-04T23:16:55.340",
-      "severity": "N/A",
-      "description": "Improper Verification of Cryptographic Signature vulnerability in Drupal Skribble Digital Signatur Integration allows Signature Spoof. This issue affects Skribble Digital Signatur Integration versions: from 0.0.0 to 1.0.4."
+      "id": "CVE-2026-145539",
+      "published": "2026-12-05T10:17:36.090",
+      "severity": "MEDIUM (4.4)",
+      "description": "A vulnerability was found in rpm-ostree where the component checks an incorrect internal name when determining which authorization is required to install locally supplied packages in file-override mode. As a result, the dedicated authorization for installing locally supplied packages is never requested for them. On systems where custom polkit rules grant repository-based package installation while withholding locally supplied package installation, a user holding only the weaker grant can supply an RPM file of their choosing and have it imported and applied to the next system deployment without the additional authorization that should be required. In shipped configurations the weaker grant is limited to administrator accounts, so the issue can only be exploited by an administrator there; exploitation by a non-administrative user requires a modified polkit rule granting the weaker action to such an account. Default configurations are not affected because all of the relevant operations require the same administrator authorization."
     },
     {
-      "id": "CVE-2026-142433",
-      "published": "2026-12-04T23:16:55.443",
+      "id": "CVE-2026-48963",
+      "published": "2026-12-05T10:17:36.307",
       "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in Drupal Access Filter allows Forceful Browsing. This issue affects Access Filter versions: from 0.0.0 to 2.1.1."
+      "description": "Solr's RuleBasedAuthorizationPlugin associates the wrong permission with several endpoints in versions 6.0.0 through 9.10.1 (as well as 10.0.0). Because of this mis-association, in two specific cases \"read\"-permissioned users were able to access endpoints that performed write operations and should've been governed by other \"higher\" permissions.\n\nDeployments may be impacted by this vulnerability if and only if:\n\n\n  *  They use Solr's RuleBasedAuthorizationPlugin.\n  *  The configured permission list relies on the \"read\" predefined permission.\n  *  Roles exist with the \"read\" permission but without other higher permissions like \"update\" or \"collection-admin-edit\"\n\nAdministrators can resolve this issue by upgrading to a Solr version outside of the affected range.  Though it may not be feasible in many setups, mitigation is also possible without requiring an upgrade by reworking the permission-list to guard \"read\" access more selectively - giving it to a more selective fully-trusted set of users."
     },
     {
-      "id": "CVE-2026-142434",
-      "published": "2026-12-04T23:16:55.540",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in Drupal Simple password policy allows Forceful Browsing. This issue affects Simple password policy versions: from 0.0.0 to 1.1.5."
-    },
-    {
-      "id": "CVE-2026-142435",
-      "published": "2026-12-04T23:16:55.643",
-      "severity": "N/A",
-      "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Geofield Map allows Stored XSS. This issue affects Geofield Map versions: from 0.0.0 to 11.1.10."
-    },
-    {
-      "id": "CVE-2026-142436",
-      "published": "2026-12-04T23:16:55.743",
-      "severity": "N/A",
-      "description": "Improper Verification of Cryptographic Signature vulnerability in Drupal Commerce Checkout URL allows Signature Spoof. This issue affects Commerce Checkout URL versions: from 0.0.0 to 2.1.1."
-    },
-    {
-      "id": "CVE-2026-142517",
-      "published": "2026-12-04T23:16:56.760",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in Drupal AI Content Translator allows Forceful Browsing. This issue affects AI Content Translator versions: from 0.0.0 to 1.0.2."
-    },
-    {
-      "id": "CVE-2026-142519",
-      "published": "2026-12-04T23:16:56.863",
-      "severity": "N/A",
-      "description": "Incorrect Authorization vulnerability in Drupal Login History allows Forceful Browsing. This issue affects Login History versions: from 0.0.0 to 2.0.1."
-    },
-    {
-      "id": "CVE-2026-144891",
-      "published": "2026-12-04T23:16:57.060",
+      "id": "CVE-2026-92711",
+      "published": "2026-12-05T10:17:36.460",
       "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability has been found in vgmstream up to r2117. This affects the function acb_cat of the file src/meta/acb.c. The manipulation leads to buffer overflow. The attack may be initiated remotely. Upgrading to version r2168 is able to mitigate this issue. The identifier of the patch is 538441fb73a0e4a13cbefe3a45395833f3e7c836. It is recommended to upgrade the affected component."
+      "description": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 7.4.3 via the POST /wp-json/events-manager/v1/media REST endpoint. This is due to the endpoint's permission callback only verifying the generic 'upload_files' capability, and the underlying Service::upload_media() and resolve_attachment_id() flow accepting an attacker-controlled 'id' / 'attachment_id' parameter without a current_user_can('edit_post', $id) or ownership check before passing that ID to wp_update_post() and update_post_meta(). This makes it possible for authenticated attackers, with Author-level access and above, to modify arbitrary attachment posts owned by other users — including administrators — by changing post_title, post_excerpt (caption), post_content (description), post_parent, and the _wp_attachment_image_alt meta."
     },
     {
-      "id": "CVE-2026-144892",
-      "published": "2026-12-04T23:16:57.363",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was found in vgmstream up to r2117. This vulnerability affects the function v_strcat of the file src/meta/audiopkg.c of the component AUDIOPKG Parser. The manipulation results in buffer overflow. The attack may be launched remotely. Upgrading to version r2168 is able to resolve this issue. The patch is identified as 538441fb73a0e4a13cbefe3a45395833f3e7c836. Upgrading the affected component is advised."
+      "id": "CVE-2026-96610",
+      "published": "2026-12-05T10:17:36.660",
+      "severity": "MEDIUM (6.5)",
+      "description": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to generic SQL Injection via 'scope[name]' Parameter in all versions up to, and including, 7.4.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for authenticated attackers, with subscriber-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The vulnerability is reachable via both the /wp-json/events-manager/v1/events and /wp-json/events-manager/v1/bookings REST API routes, each protected only by the bare is_user_logged_in permission callback."
     },
     {
-      "id": "CVE-2026-144893",
-      "published": "2026-12-04T23:16:57.630",
+      "id": "CVE-2026-97018",
+      "published": "2026-12-05T10:17:36.863",
+      "severity": "HIGH (7.2)",
+      "description": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'booking_id' parameter in all versions up to, and including, 7.4.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This is exploitable by unauthenticated attackers only when the \"Allow guest bookings\" option (dbem_bookings_anonymous) is enabled, which is the default state on installation."
+    },
+    {
+      "id": "CVE-2026-129981",
+      "published": "2026-12-05T11:17:40.270",
+      "severity": "MEDIUM (6.5)",
+      "description": "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, when the cache interceptor is used with a shared cache and serves a response inside its stale-while-revalidate window, it revalidates the stored response in the background, and if that background 304 Not Modified carries an ETag that differs from the cached representation, undici reuses the stored body and binds it to the new validator and freshness lifetime instead of discarding it, unlike the synchronous revalidation path. A remote origin that answers the background conditional request this way makes the shared cache keep serving a stale representation to later callers, which on a shared cache holding per-caller or otherwise sensitive responses can disclose one caller's body to another and serve a body the origin has already replaced. Applications are affected only when a shared cache store is used and the origin returns a 304 with a mismatched ETag during background revalidation. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, use a per-caller cache store for responses that are not safe to share, or mark such responses no-store or private so they are not retained in a shared cache."
+    },
+    {
+      "id": "CVE-2026-132045",
+      "published": "2026-12-05T11:17:41.957",
+      "severity": "LOW (3.7)",
+      "description": "undici is an HTTP client for Node.js. In versions 7.29.0 through 7.30.3 and 8.9.0 through 8.14.0, when the RFC 9111 cache interceptor is in use, undici parses the server's Cache-Control and Vary response headers with an optional-whitespace trimming helper whose regular expression backtracks quadratically. A malicious or compromised origin that returns a header value with a long run of internal whitespace forces the client to spend quadratic CPU time parsing a single, size-bounded response, synchronously blocking the Node.js event loop for around 100 to 200 milliseconds at the default maximum header size, and for several seconds when applications raise that limit, with concurrent responses serialized. The default fetch and request paths are not affected because they trim response headers with a linear scanner, so only applications that use the cache interceptor are affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, do not use the cache interceptor."
+    },
+    {
+      "id": "CVE-2026-133890",
+      "published": "2026-12-05T11:17:42.133",
+      "severity": "HIGH (7.4)",
+      "description": "undici is an HTTP client for Node.js. In versions 7.30.1 through 7.30.3 and 8.12.2 through 8.14.0, the fix for the cross-origin redirect cache poisoning issues CVE-2026-109829 and CVE-2026-116592 stores a response only when every hop in the redirect history is on the cache key's origin, but each hop is recorded by resolving the request path against the origin, which misreads a path beginning with two slashes as a protocol-relative URL. A redirect to an attacker-controlled origin whose path starts with two slashes followed by the trusted host name is therefore recorded as a hop to the trusted origin, so the every-hop origin check passes. An attacker who controls the target of a redirect from a trusted URL, for example through an open redirect, can have their response cached under the trusted URL and served to later callers from the shared cache without either origin being contacted, and the same mis-recorded history lets a cross-origin 304 revalidate the trusted entry, with SqliteCacheStore entries surviving restarts. Applications are affected only when they compose the redirect and cache interceptors with a shared MemoryCacheStore or SqliteCacheStore. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, use per-origin dispatchers and cache stores, or disable shared caching on redirect-capable requests."
+    },
+    {
+      "id": "CVE-2026-135194",
+      "published": "2026-12-05T11:17:42.317",
+      "severity": "MEDIUM (5.9)",
+      "description": "undici is an HTTP client for Node.js. In versions 7.29.1 through 7.30.3 and 8.10.2 through 8.14.0, when a dispatcher is composed with the dump and retry interceptors and the application discards a response body with the documented dump method, a malicious or faulty server that announces a larger content-length than it sends, delivers a partial body, and closes the connection makes the abort reason get lost on the way to the retry handler, whose default retry function then throws while reading it. The throw surfaces as an error event on an internal client with no listener, so the Node.js process exits, and neither the application's try/catch nor the promise returned by request catches it. A remote, unauthenticated server can trigger this with a single response, which results in denial of service. The bug was introduced by the fix for CVE-2026-84947, and earlier releases and the 6.x line are not affected. The issue is fixed in undici 7.30.4 and 8.14.1, and users should upgrade to one of those versions or later. As a workaround, avoid composing the retry interceptor together with the dump interceptor on dispatchers whose response bodies are discarded, or pass a custom retry function that tolerates a non-object error."
+    },
+    {
+      "id": "CVE-2026-141076",
+      "published": "2026-12-05T11:17:42.690",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Datasolution AcyMailing SMTP Newsletter acymailing allows Stored XSS.This issue affects AcyMailing SMTP Newsletter: from n/a before 11.2.0."
+    },
+    {
+      "id": "CVE-2026-144918",
+      "published": "2026-12-05T11:17:42.927",
       "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was determined in vgmstream up to r2117. This issue affects the function get_falcom_looping of the file src/meta/dec.c of the component Falcom Loop Parser. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. Upgrading to version r2168 is capable of addressing this issue. Patch name: e8fc8ce7b28803961908696613c869bd853d7684. It is advisable to upgrade the affected component."
+      "description": "A security flaw has been discovered in eosphoros-ai DB-GPT up to 0.8.3. This impacts the function get_connector of the file packages/dbgpt-serve/src/dbgpt_serve/datasource/manages/connector_manager.py of the component Datasource Connector Manager. Performing a manipulation of the argument db_name results in incomplete cleanup. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits acceptance."
     },
     {
-      "id": "CVE-2026-16509",
-      "published": "2026-12-04T23:16:57.897",
-      "severity": "N/A",
-      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
-    },
-    {
-      "id": "CVE-2026-87066",
-      "published": "2026-12-04T23:16:59.103",
-      "severity": "N/A",
-      "description": "Potential local privilege escalation vulnerabilities have been identified in the Fortemedia APO Control Service included in\n               Realtek Audio Driver packages for some HP PC products."
+      "id": "CVE-2026-144919",
+      "published": "2026-12-05T11:17:43.230",
+      "severity": "MEDIUM (4.3)",
+      "description": "A weakness has been identified in eosphoros-ai DB-GPT up to 0.8.3. Affected is the function get_db_config of the file packages/dbgpt-serve/src/dbgpt_serve/datasource/manages/connect_config_db.py of the component Datasource Management. Executing a manipulation of the argument db_name can lead to incorrectly-resolved name. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks."
     }
   ]
 }
