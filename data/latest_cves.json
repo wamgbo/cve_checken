@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-04T17:50:52.672422+00:00",
+  "updated_at": "2026-12-05T00:49:06.464947+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-145186",
-      "published": "2026-12-04T17:19:53.950",
-      "severity": "MEDIUM (4.2)",
-      "description": "Internxt drive-server-wip before commit 3487e5e contains an authorization bypass vulnerability that allows workspace owners to manipulate teams in other workspaces by supplying foreign team IDs. Attackers knowing a non-default team UUID can call DELETE /workspaces/:workspaceId/teams/:teamId or the member role-change route to delete teams or alter member roles."
-    },
-    {
-      "id": "CVE-2026-145187",
-      "published": "2026-12-04T17:19:54.160",
-      "severity": "MEDIUM (5.9)",
-      "description": "Internxt drive-server-wip before commit 10093cb contains a missing authorization vulnerability that allows unauthenticated attackers to list privately shared or password-protected folders via the public sharing items endpoints. Attackers supplying a shared folder UUID receive child item metadata, navigation tokens, the sharing encryption key, the owner's bucket, and Bridge network credentials."
-    },
-    {
-      "id": "CVE-2026-145188",
-      "published": "2026-12-04T17:19:54.393",
-      "severity": "MEDIUM (4.4)",
-      "description": "Internxt drive-server-wip before commit 6b47c44 contains a sensitive information logging vulnerability that writes full password-change, signup and recovery request bodies to application logs. Attackers with log access can replay a logged currentPassword ciphertext at POST /auth/login/access to authenticate as accounts lacking two-factor authentication."
-    },
-    {
-      "id": "CVE-2026-145189",
-      "published": "2026-12-04T17:19:54.617",
-      "severity": "HIGH (7.1)",
-      "description": "Wiki.js 3.0.0 before 3.3.0 contains an authorization bypass vulnerability in backend/api/assets.ts that allows authenticated users to write into denied folders by varying folder path casing. Attackers can send asset upload or move requests with altered casing to evade case-sensitive START group rules, replacing protected asset content while keeping its ID and URL."
-    },
-    {
-      "id": "CVE-2026-145190",
-      "published": "2026-12-04T17:19:54.830",
-      "severity": "MEDIUM (5.4)",
-      "description": "Wiki.js 3.0.0 before 3.3.0 contains an authorization bypass vulnerability that allows authenticated users to move pages into denied branches by supplying non-canonical, case-varied destination paths. Attackers can send a PUT request to the page path endpoint with a destination like HR/Announcement, which bypasses case-sensitive page rules and is stored under the protected lowercase branch, while 409 responses disclose existing protected paths."
-    },
-    {
-      "id": "CVE-2026-145191",
-      "published": "2026-12-04T17:19:55.020",
-      "severity": "HIGH (7.5)",
-      "description": "ChronoFrame before 1.2.0 contains a missing authorization vulnerability in the single-setting settings API route that allows unauthenticated attackers to read secret settings because GET requests lack session or admin checks. Attackers can request the auth.github.clientSecret setting, which is flagged secret but not hidden, to obtain the stored GitHub OAuth client secret."
-    },
-    {
-      "id": "CVE-2026-145192",
-      "published": "2026-12-04T17:19:55.240",
-      "severity": "MEDIUM (5.4)",
-      "description": "Wiki.js 3.0.0 before 3.3.0 contains an authorization bypass vulnerability that allows authenticated users to create pages in denied branches by submitting non-canonical paths. Attackers can send case-varied paths to POST /_api/sites/:siteId/pages, which are normalized after the case-sensitive write:pages check, publishing pages in protected branches and disclosing existing page paths."
-    },
-    {
-      "id": "CVE-2026-145193",
-      "published": "2026-12-04T17:19:55.670",
-      "severity": "MEDIUM (5.3)",
-      "description": "Mozilla Bleach through 6.4.0 contains an inefficient regular expression vulnerability in the URL_RE pattern used by linkify() that allows remote attackers to cause denial of service through quadratic backtracking. Attackers can submit long text containing runs of word characters without a valid URL to consume seconds of CPU per call and tie up worker processes."
-    },
-    {
-      "id": "CVE-2026-145194",
-      "published": "2026-12-04T17:19:55.957",
-      "severity": "MEDIUM (4.7)",
-      "description": "Bleach through 6.4.0 contains a cross-site scripting vulnerability because clean() omits URI protocol sanitization for the object data attribute and legacy codebase, classid, code, and archive attributes. When applications allow the object tag with data, attackers can supply javascript:, data:text/html, or file: URIs that bypass allowed protocols, loading attacker-controlled content for victims."
-    },
-    {
-      "id": "CVE-2026-16789",
-      "published": "2026-12-04T17:19:56.330",
+      "id": "CVE-2026-142424",
+      "published": "2026-12-04T23:16:54.510",
       "severity": "N/A",
-      "description": "In Calico deployments that use the Kubernetes API datastore and Calico IPAM, the Calico CNI plugin released a pod's previously recorded IP addresses before assigning addresses requested through the cni.projectcalico.org/ipAddrs annotation. Before a pod has been assigned an IP, those previously recorded addresses are derived from pod annotations, such as cni.projectcalico.org/podIP, which are controlled by whoever creates the pod. The release was performed by address alone, without checking that the address belonged to the pod. A user with privileges to create pods in any namespace could therefore cause Calico IPAM to release IP addresses belonging to workloads in other namespaces and on other nodes. A released address could then be assigned to another pod, including the attacker's own pod in the same request, resulting in duplicate IP addresses, loss of connectivity for the affected workload, and interception or impersonation of traffic destined for it."
+      "description": "Observable Timing Discrepancy vulnerability in Drupal Webhook Receiver allows Brute Force. This issue affects Webhook Receiver versions: from 0.0.0 to 2.0.1."
     },
     {
-      "id": "CVE-2026-41188",
-      "published": "2026-12-04T17:19:57.150",
+      "id": "CVE-2026-142425",
+      "published": "2026-12-04T23:16:54.613",
       "severity": "N/A",
-      "description": "Calico's Dikastes application layer policy (ALP) server writes sensitive HTTP request data to its log at Debug level. When Dikastes is started with the --debug flag, every HTTP request evaluated through Envoy's ext_authz filter causes the request headers to be written verbatim to the container's standard output. This includes Authorization, Cookie and custom authentication headers such as X-Api-Key, and the full request path including the query string. If Envoy is configured to forward request bodies to the authorization server, the request body (up to the configured size limit) is logged as well. These logs can be read by any principal with access to pods/log in the namespace, from the node's container log files, and through any downstream log-collection pipeline. An attacker with read access to those log sinks can harvest live application credentials without further interaction with the workload. Dikastes is not deployed by a default Calico installation and does not log at Debug level by default. It is strongly advised to avoid running with --debug flag in production."
+      "description": "Vulnerability in Drupal Commerce KBC Paypage. This issue affects Commerce KBC Paypage versions: 7.x."
     },
     {
-      "id": "CVE-2026-45262",
-      "published": "2026-12-04T17:19:57.307",
-      "severity": "CRITICAL (9.9)",
-      "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Where.php::sqlColumn() exempts any field name that contains both ( and ) from identifier escaping. The two API filter builders (APIModel::getWhereValues and ApiAttachedFiles::getWhereValues) feed the raw request key ($_GET['filter'][$key]) straight into new DataBaseWhere($key, $value, '=', ...). When the model's all() reaches Where::multiSqlLegacy -> Where::sql() -> Where::sqlColumn($key), the parenthesis branch returns the attacker-controlled string unmodified. The string is concatenated into WHERE <attacker> = '<value>', which an attacker can pivot to WHERE (0)UNION SELECT ... FROM users WHERE(nick='admin')-- = 'value', leaking arbitrary columns from any table. This issue has been patched in version 2026.2."
-    },
-    {
-      "id": "CVE-2026-45263",
-      "published": "2026-12-04T17:19:57.507",
-      "severity": "HIGH (8.0)",
-      "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, Core/Lib/Export/CSVExport.php::writeData() wraps every cell in the configured delimiter (\") and concatenates without inspecting the first character of the value. Spreadsheet applications interpret a cell that starts with =, +, -, @, \\t, or \\r as a formula. Because FacturaScripts only sanitises HTML metacharacters (< > \" ') on save via Tools::noHtml() (Core/Tools.php:45), the formula prefix characters survive untouched all the way to the export. The downstream consumer is the admin who triggered the export, giving the attacker a reliable handoff: low-priv user plants a payload in any text field that ships in the default list export, admin downloads the CSV (all normal billing/sales/purchasing workflow), and the admin's spreadsheet client runs the formula in the admin's local context. This issue has been patched in version 2026.2."
-    },
-    {
-      "id": "CVE-2026-45693",
-      "published": "2026-12-04T17:19:57.703",
-      "severity": "HIGH (7.5)",
-      "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.2, the static file controllers in FacturaScripts decide whether a request is authorized by looking at the URL string instead of the canonical filesystem path. A request that starts with an allow-listed folder name but contains a ../ segment in the middle ends up serving a file from a different directory than the one the URL pretended to point at. This makes any file inside the FacturaScripts installation readable without authentication as long as the file's extension is on the controllers' allow-list (pdf, xlsx, docx, csv, sql, zip, xml, json, xsig, etc.). In practice this leaks the documents the application is specifically designed to protect: customer invoices, supplier invoices, document attachments and database backups stored under MyFiles/Private/ and other non-public subfolders. This issue has been patched in version 2026.2."
-    },
-    {
-      "id": "CVE-2026-47677",
-      "published": "2026-12-04T17:19:57.910",
+      "id": "CVE-2026-142426",
+      "published": "2026-12-04T23:16:54.710",
       "severity": "N/A",
-      "description": "FacturaScripts is an open source accounting and invoicing software. Prior to version 2026.3, there is an authentication bypass in FacturaScripts. /login?action=two-factor-validation accepts brute-forceable TOTP without password or CSRF protection. This issue has been patched in version 2026.3."
+      "description": "Incorrect Authorization vulnerability in Drupal Allowed Formats allows Forceful Browsing. This issue affects Allowed Formats versions: from 0.0.0 to 3.0.2."
     },
     {
-      "id": "CVE-2026-61830",
-      "published": "2026-12-04T17:19:58.063",
+      "id": "CVE-2026-142427",
+      "published": "2026-12-04T23:16:54.820",
       "severity": "N/A",
-      "description": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.21.0, a namespace-scoped user with create permission on RabbitmqCluster CRs — but no create pods or pods/exec permission — can inject arbitrary shell commands via spec.rabbitmq.envConfig. The operator writes this field verbatim into a ConfigMap, which is mounted at /etc/rabbitmq/rabbitmq-env.conf and sourced as a shell script by RabbitMQ's startup. No webhook or validation exists for this field's content. This issue has been patched in version 2.21.0."
+      "description": "Improper Validation of Specified Quantity in Input vulnerability in Drupal Direct Checkout by URL allows Manipulating User-Controlled Variables. This issue affects Direct Checkout by URL versions: from 0.0.0 to 1.6.0."
     },
     {
-      "id": "CVE-2026-62360",
-      "published": "2026-12-04T17:19:58.220",
+      "id": "CVE-2026-142428",
+      "published": "2026-12-04T23:16:54.927",
       "severity": "N/A",
-      "description": "RabbitMQ Cluster Kubernetes Operator deploys and manages RabbitMQ clusters. Prior to version 2.22.0, a namespace user with create permission on rabbitmqclusters.rabbitmq.com can craft a RabbitmqCluster resource that causes the cluster operator to deploy a privileged pod with hostPID, hostNetwork, and hostPath volumes. The operator's service account holds a cluster-wide ClusterRoleBinding and creates the StatefulSet on behalf of the tenant, bypassing PSA enforcement. No admission webhook exists. This issue has been patched in version 2.22.0."
+      "description": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') vulnerability in Drupal ECA Expression Language allows Code Injection. This issue affects ECA Expression Language versions: from 0.0.0 to 1.0.1, from 2.0.0 to 2.0.1."
     },
     {
-      "id": "CVE-2026-76768",
-      "published": "2026-12-04T17:19:58.593",
-      "severity": "HIGH (7.0)",
-      "description": "Dell SCG 5.0 Appliance versions prior to 5.36.00.16 and Dell SCG 5.0 Application versions prior to 5.36.00.00, contain(s) an Improper Neutralization of Special Elements used in a Command ('Command Injection') vulnerability. An unauthenticated attacker with remote access could potentially exploit this vulnerability, leading to Script injection."
-    },
-    {
-      "id": "CVE-2026-77432",
-      "published": "2026-12-04T17:19:59.060",
+      "id": "CVE-2026-142429",
+      "published": "2026-12-04T23:16:55.033",
       "severity": "N/A",
-      "description": "activity_notification provides integrated user activity notifications for Ruby on Rails. Prior to version 2.7.0, the notifications_api_controller.rb bulk endpoints (open_all and destroy_all) pass unfiltered request parameters to filtered_by_options, which passes a custom_filter value directly to ActiveRecord's where() as a raw SQL string. An unauthenticated attacker can inject arbitrary SQL conditions, enabling mass data modification, mass data deletion, and information disclosure via boolean-based exfiltration. This issue has been patched in version 2.7.0."
+      "description": "Improper Verification of Cryptographic Signature vulnerability in Drupal Protected Download allows Signature Spoof. This issue affects Protected Download versions: from 0.0.0 to 2.1.2."
     },
     {
-      "id": "CVE-2026-77456",
-      "published": "2026-12-04T17:19:59.253",
-      "severity": "HIGH (8.1)",
-      "description": "OpenID4VP is an open-source credential parsing library for SD-JWT VC and mDOC/mDL formats. Prior to version 0.9.0, verifyPresentation / verifyAuthorizationResponse return valid: true for presentations that carry no holder proof-of-possession and are not bound to the verifier's nonce. Because the issuer-signed material in a presentation (the SD-JWT issuer JWT + disclosures, or the mDOC issuerSigned structure) is disclosed to every verifier and is not secret, an attacker who observes one presentation — e.g. a malicious or compromised relying party, a logged VP token, or an intercepted response — can replay it to any other verifier using this library and be accepted as the legitimate holder, without ever possessing the holder's private key and without satisfying a fresh nonce. This issue has been patched in version 0.9.0."
+      "id": "CVE-2026-142430",
+      "published": "2026-12-04T23:16:55.130",
+      "severity": "N/A",
+      "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Redirect Bulk allows Stored XSS. This issue affects Redirect Bulk versions: from 0.0.0 to 1.0.5."
+    },
+    {
+      "id": "CVE-2026-142431",
+      "published": "2026-12-04T23:16:55.240",
+      "severity": "N/A",
+      "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Single directory component Embed allows Stored XSS. This issue affects Single directory component Embed versions: from 0.0.0 to 1.4.1."
+    },
+    {
+      "id": "CVE-2026-142432",
+      "published": "2026-12-04T23:16:55.340",
+      "severity": "N/A",
+      "description": "Improper Verification of Cryptographic Signature vulnerability in Drupal Skribble Digital Signatur Integration allows Signature Spoof. This issue affects Skribble Digital Signatur Integration versions: from 0.0.0 to 1.0.4."
+    },
+    {
+      "id": "CVE-2026-142433",
+      "published": "2026-12-04T23:16:55.443",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in Drupal Access Filter allows Forceful Browsing. This issue affects Access Filter versions: from 0.0.0 to 2.1.1."
+    },
+    {
+      "id": "CVE-2026-142434",
+      "published": "2026-12-04T23:16:55.540",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in Drupal Simple password policy allows Forceful Browsing. This issue affects Simple password policy versions: from 0.0.0 to 1.1.5."
+    },
+    {
+      "id": "CVE-2026-142435",
+      "published": "2026-12-04T23:16:55.643",
+      "severity": "N/A",
+      "description": "Improper Neutralization of Input During Web Page Generation (\"Cross-site Scripting\") vulnerability in Drupal Geofield Map allows Stored XSS. This issue affects Geofield Map versions: from 0.0.0 to 11.1.10."
+    },
+    {
+      "id": "CVE-2026-142436",
+      "published": "2026-12-04T23:16:55.743",
+      "severity": "N/A",
+      "description": "Improper Verification of Cryptographic Signature vulnerability in Drupal Commerce Checkout URL allows Signature Spoof. This issue affects Commerce Checkout URL versions: from 0.0.0 to 2.1.1."
+    },
+    {
+      "id": "CVE-2026-142517",
+      "published": "2026-12-04T23:16:56.760",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in Drupal AI Content Translator allows Forceful Browsing. This issue affects AI Content Translator versions: from 0.0.0 to 1.0.2."
+    },
+    {
+      "id": "CVE-2026-142519",
+      "published": "2026-12-04T23:16:56.863",
+      "severity": "N/A",
+      "description": "Incorrect Authorization vulnerability in Drupal Login History allows Forceful Browsing. This issue affects Login History versions: from 0.0.0 to 2.0.1."
+    },
+    {
+      "id": "CVE-2026-144891",
+      "published": "2026-12-04T23:16:57.060",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability has been found in vgmstream up to r2117. This affects the function acb_cat of the file src/meta/acb.c. The manipulation leads to buffer overflow. The attack may be initiated remotely. Upgrading to version r2168 is able to mitigate this issue. The identifier of the patch is 538441fb73a0e4a13cbefe3a45395833f3e7c836. It is recommended to upgrade the affected component."
+    },
+    {
+      "id": "CVE-2026-144892",
+      "published": "2026-12-04T23:16:57.363",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability was found in vgmstream up to r2117. This vulnerability affects the function v_strcat of the file src/meta/audiopkg.c of the component AUDIOPKG Parser. The manipulation results in buffer overflow. The attack may be launched remotely. Upgrading to version r2168 is able to resolve this issue. The patch is identified as 538441fb73a0e4a13cbefe3a45395833f3e7c836. Upgrading the affected component is advised."
+    },
+    {
+      "id": "CVE-2026-144893",
+      "published": "2026-12-04T23:16:57.630",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was determined in vgmstream up to r2117. This issue affects the function get_falcom_looping of the file src/meta/dec.c of the component Falcom Loop Parser. This manipulation causes stack-based buffer overflow. Remote exploitation of the attack is possible. Upgrading to version r2168 is capable of addressing this issue. Patch name: e8fc8ce7b28803961908696613c869bd853d7684. It is advisable to upgrade the affected component."
+    },
+    {
+      "id": "CVE-2026-16509",
+      "published": "2026-12-04T23:16:57.897",
+      "severity": "N/A",
+      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
+    },
+    {
+      "id": "CVE-2026-87066",
+      "published": "2026-12-04T23:16:59.103",
+      "severity": "N/A",
+      "description": "Potential local privilege escalation vulnerabilities have been identified in the Fortemedia APO Control Service included in\n               Realtek Audio Driver packages for some HP PC products."
     }
   ]
 }
