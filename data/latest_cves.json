@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-05T20:15:22.604465+00:00",
+  "updated_at": "2026-12-06T02:12:31.554149+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-145572",
-      "published": "2026-12-05T15:17:35.540",
-      "severity": "HIGH (8.2)",
-      "description": "Verbb Formie for Craft CMS 1.4.22 before 1.7.0, 2.x before 2.2.34, and 3.x before 3.1.37 contains a server-side template injection vulnerability that allows unauthenticated attackers to evaluate Twig expressions via query parameters merged into form redirect URLs. Attackers can submit a public form with Twig payloads in query parameters rendered by renderObjectTemplate() to disclose secrets like the Craft security key and database DSN."
+      "id": "CVE-2026-145655",
+      "published": "2026-12-06T01:18:28.100",
+      "severity": "MEDIUM (4.7)",
+      "description": "Obot from 0.15.0 before 0.28.2 contains an open redirect vulnerability that allows unauthenticated attackers to redirect users by abusing the UI's trailing-slash path handling. Attackers can craft links with an encoded slash, backslash, or tab at the path start to send victims to fake Obot sign-in or OAuth consent pages."
     },
     {
-      "id": "CVE-2026-145573",
-      "published": "2026-12-05T15:17:35.730",
-      "severity": "LOW (3.7)",
-      "description": "UltraJSON 4.2.0 before 6.0.0 contains a memory leak in Object_beginTypeContext() that fails to release objects returned by a caller-supplied default handler. Attackers who can repeatedly trigger encoding of values whose default handler returns non-serializable objects leak one object per failed call, gradually exhausting process memory."
-    },
-    {
-      "id": "CVE-2026-145574",
-      "published": "2026-12-05T15:17:35.920",
-      "severity": "MEDIUM (5.3)",
-      "description": "Maddy 0.5.0 before 0.9.7 contains a timing discrepancy in the auth.ldap AuthPlain search mode that allows unauthenticated attackers to enumerate LDAP usernames. Attackers can send SMTP or IMAP AUTH PLAIN attempts and measure the extra LDAP bind latency to identify valid usernames for targeted password guessing."
-    },
-    {
-      "id": "CVE-2026-145575",
-      "published": "2026-12-05T15:17:36.103",
+      "id": "CVE-2026-145656",
+      "published": "2026-12-06T01:18:28.300",
       "severity": "MEDIUM (5.4)",
-      "description": "HAXcms Node.js 25.0.0 before 26.11.0 contains a stored cross-site scripting vulnerability that allows authenticated users with media upload permission to bypass the files/ HTML download guard using percent-encoded paths. Attackers can upload an HTML file containing script and send victims links like /files/evil%2ehtml, which are served inline as text/html, executing script in the HAXcms origin with the victim's session context."
+      "description": "Trigger.dev before 4.8.7 contains a server-side request forgery vulnerability in webhook alerts that allows users to reach private services through incomplete IPv6 destination validation. Users permitted to configure webhook alerts can specify certain IPv6 destinations to make the server send requests to internal services on self-hosted deployments."
     },
     {
-      "id": "CVE-2026-145576",
-      "published": "2026-12-05T15:17:36.283",
-      "severity": "LOW (3.3)",
-      "description": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerability in the zipfile extension that allows attackers to leak heap memory via embedded NUL bytes in ZIP entry filenames. Attackers can supply a crafted ZIP archive that, when modified and committed through the zipfile virtual table, causes zipfileSerializeCDS() to copy up to 64 KiB of adjacent heap memory into the rewritten archive."
-    },
-    {
-      "id": "CVE-2026-145577",
-      "published": "2026-12-05T15:17:36.483",
-      "severity": "LOW (2.5)",
-      "description": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xferOptimization() that allows attackers to read protected tables by skipping SQLITE_SELECT and SQLITE_READ authorizer checks. Attackers submitting untrusted SQL can run INSERT INTO dst SELECT * FROM src into a schema-compatible table to copy rows the authorizer denies and read them."
-    },
-    {
-      "id": "CVE-2026-136050",
-      "published": "2026-12-05T16:18:12.660",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid W3 Total Cache w3-total-cache allows Stored XSS.This issue affects W3 Total Cache: from n/a before 2.11.1."
-    },
-    {
-      "id": "CVE-2026-137989",
-      "published": "2026-12-05T16:18:14.960",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4."
-    },
-    {
-      "id": "CVE-2026-141014",
-      "published": "2026-12-05T16:18:22.153",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Exactly WWW LLC EWWW Image Optimizer ewww-image-optimizer allows Stored XSS.This issue affects EWWW Image Optimizer: from n/a before 8.9.3."
-    },
-    {
-      "id": "CVE-2026-141056",
-      "published": "2026-12-05T16:18:24.240",
-      "severity": "CRITICAL (9.8)",
-      "description": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3."
-    },
-    {
-      "id": "CVE-2026-141061",
-      "published": "2026-12-05T16:18:25.003",
+      "id": "CVE-2026-145657",
+      "published": "2026-12-06T01:18:28.493",
       "severity": "HIGH (7.5)",
-      "description": "Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPFunnels: from n/a before 3.13.10."
+      "description": "Trigger.dev before 4.7.4 contains an improper token revocation vulnerability in CLI sign-in that allows revoked CLI personal access tokens to be reactivated when the user signs in again. Attackers who already possess a copy of a revoked token can reuse it after reactivation to regain authenticated access to the victim's account."
     },
     {
-      "id": "CVE-2026-141087",
-      "published": "2026-12-05T16:18:25.760",
-      "severity": "HIGH (8.8)",
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2."
+      "id": "CVE-2026-145658",
+      "published": "2026-12-06T01:18:28.697",
+      "severity": "MEDIUM (6.5)",
+      "description": "BaaRai ARTEX before 0.7.0 contains an authorization bypass vulnerability that allows task agents or operators to read out-of-scope assets by submitting OR expressions in the asset DSL. The OR clause lacks parentheses before the per-task scope AND clause is appended in QueryDSLInScope, letting list_assets queries return other tasks' assets."
     },
     {
-      "id": "CVE-2026-143982",
-      "published": "2026-12-05T16:18:26.460",
+      "id": "CVE-2026-145659",
+      "published": "2026-12-06T01:18:28.877",
+      "severity": "CRITICAL (9.8)",
+      "description": "ARTEX from 0.6.0 before 0.7.0 contains an IP pinning bypass vulnerability that lets proxy-routed requests skip the target gate's approved-address check. Requests routed through the recording proxy or a per-tool proxy bypass intercept.PinnedDialer, so DNS rebinding or a misdirecting proxy can reach unapproved addresses."
+    },
+    {
+      "id": "CVE-2026-145660",
+      "published": "2026-12-06T01:18:29.053",
       "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2."
+      "description": "BaaRai ARTEX before 0.7.0 contains a server-side request forgery vulnerability in the legacy MCP SSE client that accepts any absolute URL announced as the JSON-RPC endpoint. A malicious MCP SSE server can announce an attacker-controlled URL so readSSEEndpoint and legacyRoundTrip POST JSON-RPC bodies there with configured Authorization headers and API keys."
     },
     {
-      "id": "CVE-2026-144941",
-      "published": "2026-12-05T16:18:27.517",
-      "severity": "LOW (2.7)",
-      "description": "A vulnerability was identified in Tenda AC5 03.03.14.11. This affects an unknown part of the component Web Management Interface. The manipulation of the argument http_passwd leads to cleartext storage of sensitive information. It is possible to initiate the attack remotely."
+      "id": "CVE-2026-145661",
+      "published": "2026-12-06T01:18:29.230",
+      "severity": "HIGH (8.8)",
+      "description": "ARTEX before 0.7.0 exposes the capture-proxy MITM CA private key because the workspace file API resolves paths under the data directory without excluding platform-internal subtrees such as traffic/_ca. Authenticated users can list, download, overwrite, or delete the CA files via /api/workspace endpoints, enabling decryption of captured HTTPS traffic and impersonation of intercepted hosts."
     },
     {
-      "id": "CVE-2026-144988",
-      "published": "2026-12-05T16:18:27.787",
+      "id": "CVE-2026-145662",
+      "published": "2026-12-06T01:18:29.403",
+      "severity": "MEDIUM (5.4)",
+      "description": "BaaRai ARTEX before 0.7.0 contains a server-side request forgery vulnerability that allows authenticated users to make the server fetch arbitrary URLs via caller-controlled base_url and proxy fields. Attackers can target loopback, link-local, or cloud metadata addresses through POST /api/llm/models and read partial response bodies returned in the error field."
+    },
+    {
+      "id": "CVE-2026-145663",
+      "published": "2026-12-06T01:18:29.587",
+      "severity": "LOW (3.7)",
+      "description": "RabbitMQ Server 3.13.0 before 3.13.19, 4.0.0 before 4.0.24, 4.1.0 before 4.1.15, 4.2.0 before 4.2.10, and 4.3.0 before 4.3.5 does not enforce the 64KB unauthenticated STOMP frame size limit, because rabbit_stomp_reader applies the 4MB limit to all connections. Unauthenticated remote attackers can open many STOMP connections sending 4MB frames to exhaust server memory."
+    },
+    {
+      "id": "CVE-2026-145664",
+      "published": "2026-12-06T01:18:29.770",
+      "severity": "MEDIUM (5.0)",
+      "description": "pyLoad before 0.5.0b3.dev103 contains a server-side request forgery vulnerability in the XDCC downloader that connects a raw TCP socket to an unvalidated IP from a DCC SEND message. An authenticated user with ADD permission can submit an xdcc:// URL to an attacker-controlled IRC server that replies with any internal IP, letting pyLoad probe internal services and capture connection banners."
+    },
+    {
+      "id": "CVE-2026-145665",
+      "published": "2026-12-06T01:18:29.963",
+      "severity": "MEDIUM (5.9)",
+      "description": "pyLoad before 0.5.0b3.dev102 contains an improper handling of highly compressed data vulnerability that allows remote attackers to exhaust disk space through unbounded archive extraction. Attackers can trick victims into downloading small nested zip bombs that the ExtractArchive addon recursively extracts without size, depth, or free-space checks, filling the storage volume and crashing pyLoad."
+    },
+    {
+      "id": "CVE-2026-145666",
+      "published": "2026-12-06T01:18:30.163",
+      "severity": "MEDIUM (5.0)",
+      "description": "pyLoad before 0.5.0b3.dev102 contains a server-side request forgery vulnerability in SafeAiaChaser because is_global_host() validates only IPv4 addresses and never pins them. Authenticated users can submit HTTPS links whose certificate AIA CA-issuers URI uses private AAAA records or DNS rebinding to send blind requests to internal hosts."
+    },
+    {
+      "id": "CVE-2026-145667",
+      "published": "2026-12-06T01:18:30.360",
+      "severity": "HIGH (7.5)",
+      "description": "pyLoad (pyload-ng) before 0.5.0b3.dev102 preserves setuid/setgid mode bits on extracted regular files because UnTar._safe_extractall calls tarfile.extractall without a filter argument, which defaults to fully_trusted on Python 3.9-3.13. Attackers can deliver a crafted tar download that ExtractArchive extracts with setuid intact, leaving a setuid-root binary on root-run instances that enables local privilege escalation."
+    },
+    {
+      "id": "CVE-2026-145668",
+      "published": "2026-12-06T01:18:30.567",
+      "severity": "HIGH (8.1)",
+      "description": "pyLoad from 0.5.0b3.dev1 before 0.5.0b3.dev102 contains an improper authorization vulnerability that allows any authenticated user to verify administrator credentials through the getUserData and get_userdata API endpoints. Attackers holding zero permission bits can brute-force the admin password without lockout, rotating X-Forwarded-For to bypass rate limiting and take over the administrator account."
+    },
+    {
+      "id": "CVE-2026-145671",
+      "published": "2026-12-06T01:18:30.760",
+      "severity": "HIGH (7.7)",
+      "description": "BerriAI LiteLLM before 1.106.9, and later branches before 1.108.6, 1.109.1, and 1.110.0-rc.2, has an incomplete proxy request-body blocklist that omits Azure Entra ID credential parameters. An authenticated user with access to an Azure model can set client_id to an environment variable reference in /v1/chat/completions or /v1/images/generations requests, leaking secrets such as LITELLM_MASTER_KEY via Entra error messages."
+    },
+    {
+      "id": "CVE-2026-145672",
+      "published": "2026-12-06T01:18:30.943",
       "severity": "CRITICAL (10.0)",
-      "description": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used."
+      "description": "BerriAI LiteLLM before 1.103.10, 1.104.x before 1.104.8, 1.105.x before 1.105.6, and 1.106.x before 1.106.5 contains an unauthenticated file read vulnerability on Enterprise-licensed proxies, where callback parameters such as gcs_path_service_account in requests to LLM routes control a local file path that the proxy reads and sends to an attacker-chosen URL. Remote attackers can exfiltrate /proc/self/environ to obtain LITELLM_MASTER_KEY and provider API keys, gaining full admin access to the proxy."
     },
     {
-      "id": "CVE-2026-144990",
-      "published": "2026-12-05T16:18:28.053",
-      "severity": "CRITICAL (10.0)",
-      "description": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public and could be used."
+      "id": "CVE-2026-145673",
+      "published": "2026-12-06T01:18:31.123",
+      "severity": "HIGH (8.1)",
+      "description": "BerriAI LiteLLM before 1.88.6, 1.89.x before 1.89.7, 1.90.x before 1.90.7, 1.91.x before 1.91.5, 1.92.x before 1.92.2, 1.93.x before 1.93.2, and 1.94.x before 1.94.3 lets authenticated users pass Vertex AI credentials in request_body to /utils/transform_request because the request-body blocklist omits vertex_ai_credentials (and before 1.85.0 did not inspect request_body). Attackers can supply a Google external_account credential to make the proxy read local files such as /proc/self/environ and send them to an attacker-controlled token_url, exposing master and provider keys, or execute commands when executable credential sources are allowed."
     },
     {
-      "id": "CVE-2026-144991",
-      "published": "2026-12-05T17:17:25.487",
-      "severity": "CRITICAL (9.9)",
-      "description": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has been publicly disclosed and may be utilized."
+      "id": "CVE-2026-145674",
+      "published": "2026-12-06T01:18:31.337",
+      "severity": "MEDIUM (6.8)",
+      "description": "BerriAI LiteLLM from 1.65.5 before 1.85.0 contains a reflected cross-site scripting vulnerability in the unauthenticated /sso/debug/callback endpoint, which reflects identity-provider fields into an inline script block via json.dumps without HTML escaping. Attackers with an IdP account can set a claim such as a display name containing </script>, complete the SSO flow, and send the callback URL to a proxy admin to steal session cookies and take over the account."
     },
     {
-      "id": "CVE-2026-144993",
-      "published": "2026-12-05T17:17:25.827",
-      "severity": "CRITICAL (9.9)",
-      "description": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used."
+      "id": "CVE-2026-145675",
+      "published": "2026-12-06T01:18:31.513",
+      "severity": "MEDIUM (4.3)",
+      "description": "BerriAI LiteLLM before 1.106.12, 1.108.x before 1.108.13, 1.109.x before 1.109.3, and 1.110.x before 1.110.2 contains an authorization flaw in the /key/info endpoint that lets non-admin virtual keys not assigned to a user read the stored records of other userless keys. Attackers holding a service-account or userless key can query keys belonging to other teams to expose their aliases, teams, allowed models, budgets, spend, and metadata."
     },
     {
-      "id": "CVE-2026-144994",
-      "published": "2026-12-05T18:17:13.453",
-      "severity": "CRITICAL (10.0)",
-      "description": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the attack remotely. The exploit has been released to the public and may be used for attacks."
-    },
-    {
-      "id": "CVE-2026-145098",
-      "published": "2026-12-05T18:17:14.080",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processing of the file /admin/combo_save.php. The manipulation of the argument Name results in sql injection. The attack can be launched remotely. The exploit is now public and may be used."
+      "id": "CVE-2026-145676",
+      "published": "2026-12-06T01:18:31.740",
+      "severity": "HIGH (8.1)",
+      "description": "LiteLLM before 1.83.0 contains an authentication bypass vulnerability that allows authenticated users to log in as other users by replaying exposed unsalted SHA-256 password hashes. Attackers can retrieve password hashes from the /user/info, /user/update, or /spend/users endpoints and submit them to /v2/login to escalate privileges."
     }
   ]
 }
