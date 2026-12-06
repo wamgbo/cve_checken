@@ -1,78 +1,126 @@
 {
-  "updated_at": "2026-12-06T11:39:55.309816+00:00",
-  "count": 12,
+  "updated_at": "2026-12-06T20:17:20.264819+00:00",
+  "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-104640",
-      "published": "2026-12-06T06:17:13.310",
-      "severity": "N/A",
-      "description": "The Gutenberg Block Editor Toolkit  WordPress plugin through 1.40.6 does not validate a user-supplied URL before using it in a server-side HTTP request and returns the response to the caller, allowing users with the Contributor role and above to perform SSRF attacks against internal services."
+      "id": "CVE-2026-145813",
+      "published": "2026-12-06T19:16:57.540",
+      "severity": "HIGH (7.5)",
+      "description": "Aptos Go SDK through 1.14.0 and 2.0.0 through 2.3.0 contains an unbounded allocation vulnerability in MultiKey.UnmarshalBCS and MultiKeySignature.UnmarshalBCS that allows unauthenticated attackers to exhaust memory. Attackers can supply BCS bytes with a huge ULEB128 element count, such as FF FF FF FF 0F, in MultiKey transactions or authenticators to crash the process via out-of-memory."
     },
     {
-      "id": "CVE-2026-111968",
-      "published": "2026-12-06T06:17:14.807",
-      "severity": "N/A",
-      "description": "The Mail Subscribe List WordPress plugin through 2.1.10 does not perform CSRF checks when updating its widget configuration or when importing subscribers, allowing attackers to make a logged-in administrator carry out those actions through a crafted request."
+      "id": "CVE-2026-145814",
+      "published": "2026-12-06T19:16:57.723",
+      "severity": "HIGH (8.1)",
+      "description": "MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in ApiKeyHandler.getUser that allows unauthenticated attackers to log in using only a valid accessKey. Attackers can send a signature header lacking the '|' separator to skip secretKey, accessKey match, and timestamp checks, gaining the key owner's privileges, including administrator control."
     },
     {
-      "id": "CVE-2026-118419",
-      "published": "2026-12-06T06:17:14.910",
-      "severity": "N/A",
-      "description": "The WP Directory Kit WordPress plugin before 1.6.5 does not restrict the URL scheme of its Elementor button widgets' links and gives request data precedence over the stored widget configuration, allowing unauthenticated attackers to replace a button's link with a javascript: URI through a cross-site request, leading to Reflected Cross-Site Scripting against any visitor, including an administrator, who then clicks the button."
+      "id": "CVE-2026-145815",
+      "published": "2026-12-06T19:16:57.900",
+      "severity": "HIGH (7.6)",
+      "description": "xxl-job through 3.5.0 contains a missing authorization vulnerability in the /jobinfo/update endpoint that allows authenticated group-scoped users to take over jobs in other job groups by checking permissions only against the requested destination jobGroup. Attackers can submit another group's job id with their own group id to move the job and replace its schedule, executor handler and parameters, then start, stop and trigger it."
     },
     {
-      "id": "CVE-2026-119041",
-      "published": "2026-12-06T06:17:15.070",
-      "severity": "N/A",
-      "description": "The WP Crowdfunding WordPress plugin through 2.2.2 does not verify that a requested user profile is intended to be public before returning it, allowing unauthenticated attackers to disclose registered users' names and contact details, including email address, phone number, fax, website and biography, by supplying an arbitrary user ID."
+      "id": "CVE-2026-145816",
+      "published": "2026-12-06T19:16:58.080",
+      "severity": "MEDIUM (6.5)",
+      "description": "plv8 through 3.2.5 contains an out-of-bounds read vulnerability that allows low-privileged roles to crash the database server by passing unvalidated argument indexes to window function accessors. Attackers who can create a plv8 WINDOW function can call winobj.get_func_arg_current, get_func_arg_in_partition, or get_func_arg_in_frame with out-of-range indexes to repeatedly segfault backends and terminate all sessions."
     },
     {
-      "id": "CVE-2026-128903",
-      "published": "2026-12-06T06:17:15.170",
-      "severity": "N/A",
-      "description": "The Social News Center WordPress plugin through 0.0.8 does not have authorisation and CSRF checks when saving its Instagram application credentials, allowing unauthenticated users to overwrite them."
+      "id": "CVE-2026-145817",
+      "published": "2026-12-06T19:16:58.257",
+      "severity": "MEDIUM (4.7)",
+      "description": "Setuptools through 84.2.1 contains an exclusion bypass vulnerability in build_py.exclude_data_files and discovery._Filter because exclude_package_data and find_packages patterns use byte-exact fnmatch without Unicode normalization. NFD file or package names on disk fail to match NFC patterns, so author-excluded data files or packages are silently included in published wheels or source distributions."
     },
     {
-      "id": "CVE-2026-132060",
-      "published": "2026-12-06T06:17:15.270",
-      "severity": "N/A",
-      "description": "The Webcomic WordPress plugin through 5.0.8 does not restrict the post statuses that can be requested through one of its AJAX actions available to unauthenticated users, allowing them to retrieve the artwork of draft, pending, scheduled and private comics."
+      "id": "CVE-2026-145818",
+      "published": "2026-12-06T19:16:58.437",
+      "severity": "MEDIUM (4.3)",
+      "description": "GitBucket through 4.48.0 contains an incorrect authorization vulnerability in ApiRepositoryWebhookControllerBase that allows non-owner write collaborators to create, modify, and delete webhooks because routes use writableUsersOnly instead of ownerOnly. Attackers can change webhook target URLs, events, and secrets via the hooks API to redirect event deliveries, break CI integrations, or trigger server-side requests to internal addresses."
     },
     {
-      "id": "CVE-2026-132067",
-      "published": "2026-12-06T06:17:15.370",
-      "severity": "N/A",
-      "description": "The Amazon Product in a Post Plugin WordPress plugin through 5.2.2 does not check authorisation or a nonce before deleting a custom button configuration, allowing unauthenticated attackers who know a button's name to delete it."
+      "id": "CVE-2026-145819",
+      "published": "2026-12-06T19:16:58.617",
+      "severity": "MEDIUM (5.9)",
+      "description": "Remark42 through 1.18.0 contains a path traversal vulnerability that allows authenticated commenters to touch, probe, and delete files by embedding '..' segments in comment img src paths. Attackers can post a comment with an image URL ending in /../<filename> so that admin deletion removes files such as the bolt database, causing data loss and denial of service."
     },
     {
-      "id": "CVE-2026-13141",
-      "published": "2026-12-06T06:17:15.460",
-      "severity": "N/A",
-      "description": "The Hostinger Tools WordPress plugin before 3.0.70 does not exclude a cloud authentication configuration file from its packaged release, leaving it in a publicly accessible directory and allowing unauthenticated users to disclose internal cloud infrastructure identifiers."
+      "id": "CVE-2026-145820",
+      "published": "2026-12-06T19:16:58.840",
+      "severity": "HIGH (7.5)",
+      "description": "Dragonfly through 2.1.0 contains a memory exhaustion vulnerability in RespSrvParser::ParseArg that allows remote unauthenticated attackers to force 1 MiB preallocation per connection via RESP bulk length headers. Attackers can open many connections sending small $1048576 headers before authentication, bypassing maxmemory accounting to exhaust host memory and crash the server."
     },
     {
-      "id": "CVE-2026-136104",
-      "published": "2026-12-06T09:18:36.727",
-      "severity": "HIGH (8.8)",
-      "description": "Deserialization of Untrusted Data vulnerability in ServMask, Inc All-in-One WP Migration all-in-one-wp-migration allows Object Injection.This issue affects All-in-One WP Migration: from n/a before 7.114."
+      "id": "CVE-2026-145821",
+      "published": "2026-12-06T19:16:59.040",
+      "severity": "MEDIUM (5.9)",
+      "description": "Sim before 0.9.65 contains a path traversal vulnerability that allows unauthenticated attackers to read private Azure Blob files by abusing the public key prefix check in the file serve route. Attackers can request a URL-encoded key like organization-logos/../workspace/<workspaceId>/<file>, which the Azure Blob SDK normalizes, exposing private workspace files."
     },
     {
-      "id": "CVE-2026-145738",
-      "published": "2026-12-06T09:18:37.120",
-      "severity": "N/A",
-      "description": "The cweagans composer-patches (aka Composer Patches) plugin 2.0.0 for Composer allows local users to gain privileges by modifying patches stored in the /tmp/composer-patches or /tmp/patches directory."
+      "id": "CVE-2026-145822",
+      "published": "2026-12-06T19:16:59.243",
+      "severity": "HIGH (7.8)",
+      "description": "Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows local users to escalate to root by passing shell metacharacters in the directory argument. Attackers with passwordless sudo access to imagemount can inject commands via the unsanitized directory field processed by popen() as root to gain full system control."
     },
     {
-      "id": "CVE-2026-145754",
-      "published": "2026-12-06T09:18:37.403",
+      "id": "CVE-2026-145823",
+      "published": "2026-12-06T19:16:59.420",
+      "severity": "HIGH (7.8)",
+      "description": "Red Star OS 3.0 contains an os command injection vulnerability in the duid root daemon via a world-writable System V shared memory segment. Local attackers can write a mount-VDI command with a malicious image path containing quote-breaking command substitution to execute arbitrary commands as root."
+    },
+    {
+      "id": "CVE-2026-145824",
+      "published": "2026-12-06T19:16:59.590",
+      "severity": "HIGH (7.8)",
+      "description": "Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root."
+    },
+    {
+      "id": "CVE-2026-145825",
+      "published": "2026-12-06T19:16:59.817",
+      "severity": "CRITICAL (9.8)",
+      "description": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password to control users, tenants, stations, and broker data."
+    },
+    {
+      "id": "CVE-2026-145826",
+      "published": "2026-12-06T19:17:00.037",
+      "severity": "HIGH (7.4)",
+      "description": "Assinador Serpro before 4.6.0 contains an improper certificate validation vulnerability that allows network-positioned attackers to intercept HTTPS traffic by exploiting disabled TLS certificate and hostname checks. Attackers can present self-signed certificates to impersonate update, CRL, OCSP and timestamp authority hosts, forging revocation status and timestamps or tampering with downloaded content."
+    },
+    {
+      "id": "CVE-2026-145827",
+      "published": "2026-12-06T19:17:00.217",
+      "severity": "MEDIUM (5.4)",
+      "description": "Assinador Serpro before 4.6.0 contains a CORS misconfiguration vulnerability that allows malicious websites to access the local signing bridge by reflecting arbitrary Origin headers with credentials. Attackers can lure users to a crafted website that passes CORS and Private Network Access checks to send commands to the Undertow HTTP and WebSocket bridge on localhost."
+    },
+    {
+      "id": "CVE-2026-145828",
+      "published": "2026-12-06T19:17:00.400",
       "severity": "MEDIUM (5.3)",
-      "description": "less before 713 mishandles escape sequences. less -R is intended to filter escape sequences so that only safe or allow-listed ones reach the terminal. However, nesting an unsafe sequence inside an allowed one allows bypassing the filter, causing the unsafe sequence to reach the terminal and take effect. Whether the escape sequence is then honored depends on the terminal used. NOTE: this issue exists because of a CVE-2022-46663 regression."
+      "description": "Assinador Serpro before 4.6.0 contains a missing origin validation vulnerability in its WebSocket signing bridge that allows any web origin to request signatures after PIN unlock. Malicious websites can connect to the local bridge and obtain valid ICP-Brasil CAdES/PKCS#7 signatures over attacker-chosen hashes without user confirmation, forging legally binding signatures under the victim's identity."
     },
     {
-      "id": "CVE-2026-145755",
-      "published": "2026-12-06T09:18:37.660",
-      "severity": "N/A",
-      "description": "The OpenSAML C++ library before 3.3.2, as used by the Shibboleth Service Provider (e.g., before 3.6.1 on Windows), combines message processing and security features in a way that lets an unauthenticated remote attacker submit forged SAML assertions to the SAML 2 Enhanced Client/Proxy (ECP) endpoint, which is enabled by default. The forged messages can appear to come from any trusted Identity Provider and contain any attacker-chosen data, letting the attacker create a session and bypass access controls on protected resources. A similar flaw in the SOAP endpoint(s) allows forged messages such as logout requests."
+      "id": "CVE-2026-145829",
+      "published": "2026-12-06T19:17:00.600",
+      "severity": "HIGH (7.4)",
+      "description": "Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS that binds evidence to the TLS public key but not the handshake. Attackers who extract an enclave's TLS private key via side-channel or TEE flaws can reuse evidence to impersonate the attested workload to relying parties."
+    },
+    {
+      "id": "CVE-2026-145830",
+      "published": "2026-12-06T19:17:00.827",
+      "severity": "MEDIUM (6.5)",
+      "description": "Jupyter nbconvert 7.17.1 through 7.17.2 contains a path traversal vulnerability that allows attackers to read files by bypassing the IPythonRenderer._src_to_base64 containment check with symbolic links. Attackers can supply a notebook directory containing a symlinked image so HTMLExporter with embed_images base64-embeds files readable by the converting user into generated HTML."
+    },
+    {
+      "id": "CVE-2026-145831",
+      "published": "2026-12-06T19:17:01.013",
+      "severity": "CRITICAL (9.1)",
+      "description": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and a matching usersOrigin header to delete any file writable by the application."
+    },
+    {
+      "id": "CVE-2026-145832",
+      "published": "2026-12-06T19:17:01.230",
+      "severity": "HIGH (8.8)",
+      "description": "Team Fortress 2 before build 26876676 contains a heap buffer overflow vulnerability that allows malicious VScripts to write past entity fields via NetProps.SetPropString. Attackers can deliver VScripts through community maps or entity commands to overflow 512 bytes into smaller fields like m_szMaterialVarValue, leaking heap data and executing code on clients and servers."
     }
   ]
 }
