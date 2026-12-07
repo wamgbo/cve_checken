@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-07T02:24:59.289964+00:00",
+  "updated_at": "2026-12-07T13:00:22.798340+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-68633",
-      "published": "2026-12-07T02:19:03.247",
-      "severity": "N/A",
-      "description": "In cameraisp, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11525645; Issue ID: MSV-10518."
+      "id": "CVE-2026-145885",
+      "published": "2026-12-07T11:17:34.600",
+      "severity": "MEDIUM (6.3)",
+      "description": "A flaw has been found in chrisvel tududi up to 1.5.0. The affected element is the function fetchTasksDueToday/fetchOverdueTasks of the file backend/modules/tasks/queries/metrics-queries.js of the component Task Metrics Handler. This manipulation of the argument uid causes sql injection. The attack is possible to be carried out remotely. Upgrading to version 1.6.0 is sufficient to fix this issue. Patch name: 217cb29e3c680bee4e0d9db5ae136ba6298def51. You should upgrade the affected component."
     },
     {
-      "id": "CVE-2026-68634",
-      "published": "2026-12-07T02:19:03.343",
-      "severity": "N/A",
-      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507496; Issue ID: MSV-10314."
+      "id": "CVE-2026-115279",
+      "published": "2026-12-07T12:18:25.350",
+      "severity": "HIGH (7.2)",
+      "description": "Mattermost versions 11.7.x <= 11.7.14, 12.0.x <= 12.0.1, 11.11.x <= 11.11.3, 11.10.x <= 11.10.4 fail to restrict the advanced logging configuration to trusted configuration sources which allows a delegated administrator holding only the environment logging permission to write attacker-controlled content to arbitrary filesystem paths and achieve remote code execution via the configuration REST API.. Mattermost Advisory ID: MMSA-2026-00781"
     },
     {
-      "id": "CVE-2026-68635",
-      "published": "2026-12-07T02:19:03.450",
-      "severity": "N/A",
-      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507490; Issue ID: MSV-10313."
+      "id": "CVE-2026-123121",
+      "published": "2026-12-07T12:18:25.590",
+      "severity": "MEDIUM (6.5)",
+      "description": "Mattermost versions 11.7.x <= 11.7.14, 12.0.x <= 12.0.1, 11.11.x <= 11.11.3, 11.10.x <= 11.10.4 fail to enforce a size limit when reading responses from connected remote clusters which allows a malicious or compromised federated peer to exhaust server memory and terminate the process via oversized response bodies returned to outbound shared channel requests.. Mattermost Advisory ID: MMSA-2026-00592"
     },
     {
-      "id": "CVE-2026-68636",
-      "published": "2026-12-07T02:19:03.557",
+      "id": "CVE-2026-124750",
+      "published": "2026-12-07T12:18:25.773",
       "severity": "N/A",
-      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507483; Issue ID: MSV-10312."
+      "description": "An improper certificate validation vulnerability in the TLS certificate verification of the Qt WebEngine module."
     },
     {
-      "id": "CVE-2026-68637",
-      "published": "2026-12-07T02:19:03.667",
-      "severity": "N/A",
-      "description": "In imgsys, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507477; Issue ID: MSV-10311."
+      "id": "CVE-2026-130566",
+      "published": "2026-12-07T12:18:25.940",
+      "severity": "MEDIUM (4.7)",
+      "description": "URL redirection to untrusted site ('open redirect') vulnerability in DivvyDrive Bilişim Teknolojileri A.Ş. DivvyDrive allows Fake the Source of Data.\n\nThis issue affects DivvyDrive: from 4.8.3.10 before 4.8.3.20."
     },
     {
-      "id": "CVE-2026-68638",
-      "published": "2026-12-07T02:19:03.773",
-      "severity": "N/A",
-      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507443 / ALPS11507460; Issue ID: MSV-10310."
+      "id": "CVE-2026-135214",
+      "published": "2026-12-07T12:18:26.107",
+      "severity": "HIGH (7.5)",
+      "description": "A flaw was found in GStreamer's RTP JPEG 2000 depayloader in gst-plugins-good. A remote, unauthenticated attacker who can deliver crafted RTP packets to an application that processes JPEG 2000 video streams from untrusted peers can cause an out-of-bounds read and write, resulting in a crash of the receiving process (denial of service)."
     },
     {
-      "id": "CVE-2026-68639",
-      "published": "2026-12-07T02:19:03.873",
-      "severity": "N/A",
-      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11506996; Issue ID: MSV-10309."
+      "id": "CVE-2026-135216",
+      "published": "2026-12-07T12:18:26.290",
+      "severity": "HIGH (7.5)",
+      "description": "A flaw was found in GStreamer's robust MPEG audio (MPA-ROBUST) RTP depayloader. A remote, unauthenticated attacker who can send RTP packets to an application processing MPA-ROBUST audio streams can cause a NULL pointer dereference or out-of-bounds reads via a specially crafted packet, crashing the application. The out-of-bounds read values are not disclosed to the attacker and no out-of-bounds write was identified; the impact is limited to availability."
     },
     {
-      "id": "CVE-2026-68640",
-      "published": "2026-12-07T02:19:03.983",
-      "severity": "N/A",
-      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507270; Issue ID: MSV-10308."
+      "id": "CVE-2026-135217",
+      "published": "2026-12-07T12:18:26.477",
+      "severity": "HIGH (7.5)",
+      "description": "A flaw was found in the legacy adaptive streaming (HLS, DASH and MSS) demuxers of GStreamer's gst-plugins-bad. When processing a media playlist or manifest, URIs referenced in the manifest content are fetched without restricting which URI schemes are permitted. An attacker who controls a manifest URL, or who can inject content into an HTTP manifest response, can include file:// URIs pointing to arbitrary local files, causing the affected application to read and process those files. In automated or server-side deployments such as media recorders, proxies and downloaders, this can lead to disclosure of sensitive local files. Existence of files can also be inferred through differing error responses even when content is not directly observable."
     },
     {
-      "id": "CVE-2026-68641",
-      "published": "2026-12-07T02:19:04.097",
+      "id": "CVE-2026-141137",
+      "published": "2026-12-07T12:18:26.770",
       "severity": "N/A",
-      "description": "In cameraisp, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11506573; Issue ID: MSV-10282."
+      "description": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in hexpm hex_core allows the server of an OAuth device authorization to run commands on a Windows client. The same code is vendored in Hex (mix_hex_api_oauth) and rebar3 (r3_hex_api_oauth).\n\nhex_api_oauth:device_auth_flow/5, when called with the open_browser option, opens the verification_uri_complete from the server's device authorization response in the browser. On Windows it runs cmd /c start \"\" Url. The URL is accepted when its scheme is http or https.\n\nSince 0.20.0 every character cmd acts on, % included, is prefixed with a caret. cmd expands %NAME:search=replace% before it processes carets, so in ^%OS:T=^% the caret before the closing % is the replacement text. With OS set to Windows_NT, the expansion ends in a caret, which cancels the caret in front of the next escaped character. A URL such as https://example.test/?k=%OS:T=%&mkdir,injected_dir reaches cmd with an unescaped &, and the text after it runs as a command. A comma separates the command's arguments, so the URL needs no whitespace.\n\nThe same expansion places the value of any environment variable in the URL that the browser opens, for example with %NAME:zzzz=%.\n\nIn 0.19.0 the URL was passed to cmd without escaping, so a & in it was enough.\n\nThis issue affects rebar3: from 3.27.1 onward; hex: from 2.5.0 before 2.8.0; hex_core: from 0.19.0 before 0.22.0."
     },
     {
-      "id": "CVE-2026-68642",
-      "published": "2026-12-07T02:19:04.210",
+      "id": "CVE-2026-141260",
+      "published": "2026-12-07T12:18:27.033",
       "severity": "N/A",
-      "description": "In cameraisp, there is a possible escalation of privilege due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507375; Issue ID: MSV-10272."
+      "description": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in Hex allows a Hex API server to run commands on a Windows client.\n\nHex.Utils.system_open/1 opens a file or URL with the system's default handler. On Windows, and under WSL when xdg-open isn't installed, it runs cmd /c start \"\" Path with every character cmd acts on, % included, prefixed with a caret. cmd expands %NAME:search=replace% before it processes carets, so in ^%OS:T=^% the caret before the closing % is the replacement text. With OS set to Windows_NT, the expansion ends in a caret, which cancels the caret in front of the next escaped character. A URL such as https://example.test/?k=%OS:T=%&mkdir,injected_dir reaches cmd with an unescaped &, and the text after it runs as a command. A comma separates the command's arguments, so the URL needs no whitespace.\n\nTwo callers pass Hex.Utils.system_open/1 a URL from an API response after checking that its scheme is http or https:\n\n* Fetching dependencies from an organization that requires the session to authenticate again opens the verification_uri of the organization authorization response (since 2.6.0).\n* mix hex.publish opens the approval URL of a release that waits for approval (since 2.7.0).\n\nThe same expansion places the value of any environment variable in the URL that the browser opens, for example with %NAME:zzzz=%.\n\nThis issue affects hex: from 2.6.0 before 2.8.0."
     },
     {
-      "id": "CVE-2026-68643",
-      "published": "2026-12-07T02:19:04.323",
+      "id": "CVE-2026-141265",
+      "published": "2026-12-07T12:18:27.223",
       "severity": "N/A",
-      "description": "In display, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11527306; Issue ID: MSV-10271."
+      "description": "Insertion of Sensitive Information Into Sent Data vulnerability in hexpm hex_core allows the API of a configured repository to receive the user's Hex.pm OAuth credentials. The same code is vendored in rebar3 (r3_hex_cli_auth).\n\nhex_cli_auth:with_api/3,4 sends the stored global OAuth token, which is the user's Hex.pm login, to the API of any configured repository that has no API key of its own. hex_cli_auth:workload_identity_auth/2 does the same with a CI job's OIDC token for the hexpm audience.\n\nThis issue affects rebar3: from 3.27.1 onward; hex_core: from 0.19.0 before 0.22.0."
     },
     {
-      "id": "CVE-2026-68644",
-      "published": "2026-12-07T02:19:04.430",
-      "severity": "N/A",
-      "description": "In ccci, there is a possible escalation of privilege due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11493654; Issue ID: MSV-10252."
+      "id": "CVE-2026-144125",
+      "published": "2026-12-07T12:18:28.080",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue affects Nexter Blocks: from n/a before 5.0.15."
     },
     {
-      "id": "CVE-2026-68645",
-      "published": "2026-12-07T02:19:04.540",
-      "severity": "N/A",
-      "description": "In ccci, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11493654; Issue ID: MSV-10251."
+      "id": "CVE-2026-144127",
+      "published": "2026-12-07T12:18:28.273",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue affects Nexter Blocks: from n/a before 5.0.15."
     },
     {
-      "id": "CVE-2026-68646",
-      "published": "2026-12-07T02:19:04.653",
-      "severity": "N/A",
-      "description": "In secmem, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11488123; Issue ID: MSV-10249."
+      "id": "CVE-2026-144129",
+      "published": "2026-12-07T12:18:28.467",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Iqonic Designs Graphina – Charts and Graphs For Elementor graphina-elementor-charts-and-graphs allows Stored XSS.This issue affects Graphina – Charts and Graphs For Elementor: from n/a before 3.1.15."
     },
     {
-      "id": "CVE-2026-68647",
-      "published": "2026-12-07T02:19:04.767",
-      "severity": "N/A",
-      "description": "In display, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11505834; Issue ID: MSV-10063."
+      "id": "CVE-2026-145886",
+      "published": "2026-12-07T12:18:28.660",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability has been found in chrisvel tududi up to 1.5.0. The impacted element is the function provisionUser of the file backend/modules/oidc/provisioningService.js of the component OIDC SSO Provisioning. Such manipulation leads to improper authentication. The attack may be performed from remote. Upgrading to version 1.6.0-rc.1 is sufficient to resolve this issue. The name of the patch is c435317bbe2d70890f0f5c45d4a889edfadba459. The affected component should be upgraded."
     },
     {
-      "id": "CVE-2026-68648",
-      "published": "2026-12-07T02:19:04.873",
-      "severity": "N/A",
-      "description": "In display, there is a possible memory corruption due to a race condition. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11453293; Issue ID: MSV-10027."
+      "id": "CVE-2026-145887",
+      "published": "2026-12-07T12:18:28.937",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability was found in chrisvel tududi up to 1.5.0. This affects the function isPrivateOrLocalhost of the file backend/modules/caldav/api/remote-calendar-controller.js of the component CalDAV Module. Performing a manipulation of the argument server_url results in server-side request forgery. It is possible to initiate the attack remotely. Upgrading to version 1.6.0 mitigates this issue. It is suggested to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-68649",
-      "published": "2026-12-07T02:19:04.983",
-      "severity": "N/A",
-      "description": "In wlan, there is a possible system crash due to a missing bounds check. This could lead to local denial of service with User execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00540414; Issue ID: MSV-9918."
+      "id": "CVE-2026-145888",
+      "published": "2026-12-07T12:18:29.207",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability was determined in Molunerfinn PicGo up to 3.0.3. This impacts the function RemoteNoticeHandler.doActions of the file src/main/apis/app/remoteNotice/index.ts of the component Remote Notice Handler. Executing a manipulation can lead to open redirect. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 3.0.4 will fix this issue. This patch is called 01f86c175969f7a0a2cfbdcf3ad0634c47d009f0. Upgrading the affected component is recommended."
     },
     {
-      "id": "CVE-2026-68650",
-      "published": "2026-12-07T02:19:05.093",
-      "severity": "N/A",
-      "description": "In Modem, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: MOLY01879795; Issue ID: MSV-9864."
+      "id": "CVE-2026-145889",
+      "published": "2026-12-07T12:18:29.480",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was identified in TedLiangHK jqp-admin up to 6b028c92b4a13501aea1052bf558bafccf0410ad. Affected is the function Query of the file PageServiceImpl.java. The manipulation of the argument orderDir leads to sql injection. The attack can be initiated remotely. The exploit is publicly available and might be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available."
     },
     {
-      "id": "CVE-2026-68651",
-      "published": "2026-12-07T02:19:05.207",
-      "severity": "N/A",
-      "description": "In Modem, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: MOLY01879763; Issue ID: MSV-9861."
+      "id": "CVE-2026-18940",
+      "published": "2026-12-07T12:18:29.790",
+      "severity": "MEDIUM (5.4)",
+      "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HTM Yazılım mismenu allows Stored XSS.\n\nThis issue affects mismenu: before v1.5."
     },
     {
-      "id": "CVE-2026-68671",
-      "published": "2026-12-07T02:19:05.323",
-      "severity": "N/A",
-      "description": "In Modem, there is a possible system crash due to improper input validation. This could lead to remote denial of service, if a UE has connected to a rogue base station controlled by the attacker, with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: MOLY01154113; Issue ID: MSV-11510."
+      "id": "CVE-2026-90886",
+      "published": "2026-12-07T12:18:29.980",
+      "severity": "MEDIUM (4.3)",
+      "description": "Mattermost versions 11.7.x <= 11.7.14, 12.0.x <= 12.0.1, 11.11.x <= 11.11.3, 11.10.x <= 11.10.4 fail to consistently enforce access control policy restrictions on file uploads across all attachment code paths, which allows an authenticated user subject to a file upload restriction policy to upload and attach files to posts and scheduled posts via alternate API endpoints not covered by the restriction. Mattermost Advisory ID: MMSA-2026-00786"
     }
   ]
 }
