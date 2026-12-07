@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-06T20:17:20.264819+00:00",
+  "updated_at": "2026-12-07T02:24:59.289964+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-145813",
-      "published": "2026-12-06T19:16:57.540",
-      "severity": "HIGH (7.5)",
-      "description": "Aptos Go SDK through 1.14.0 and 2.0.0 through 2.3.0 contains an unbounded allocation vulnerability in MultiKey.UnmarshalBCS and MultiKeySignature.UnmarshalBCS that allows unauthenticated attackers to exhaust memory. Attackers can supply BCS bytes with a huge ULEB128 element count, such as FF FF FF FF 0F, in MultiKey transactions or authenticators to crash the process via out-of-memory."
+      "id": "CVE-2026-68633",
+      "published": "2026-12-07T02:19:03.247",
+      "severity": "N/A",
+      "description": "In cameraisp, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11525645; Issue ID: MSV-10518."
     },
     {
-      "id": "CVE-2026-145814",
-      "published": "2026-12-06T19:16:57.723",
-      "severity": "HIGH (8.1)",
-      "description": "MeterSphere 3.6.4-lts through 3.6.10-lts contains an authentication bypass vulnerability in ApiKeyHandler.getUser that allows unauthenticated attackers to log in using only a valid accessKey. Attackers can send a signature header lacking the '|' separator to skip secretKey, accessKey match, and timestamp checks, gaining the key owner's privileges, including administrator control."
+      "id": "CVE-2026-68634",
+      "published": "2026-12-07T02:19:03.343",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507496; Issue ID: MSV-10314."
     },
     {
-      "id": "CVE-2026-145815",
-      "published": "2026-12-06T19:16:57.900",
-      "severity": "HIGH (7.6)",
-      "description": "xxl-job through 3.5.0 contains a missing authorization vulnerability in the /jobinfo/update endpoint that allows authenticated group-scoped users to take over jobs in other job groups by checking permissions only against the requested destination jobGroup. Attackers can submit another group's job id with their own group id to move the job and replace its schedule, executor handler and parameters, then start, stop and trigger it."
+      "id": "CVE-2026-68635",
+      "published": "2026-12-07T02:19:03.450",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507490; Issue ID: MSV-10313."
     },
     {
-      "id": "CVE-2026-145816",
-      "published": "2026-12-06T19:16:58.080",
-      "severity": "MEDIUM (6.5)",
-      "description": "plv8 through 3.2.5 contains an out-of-bounds read vulnerability that allows low-privileged roles to crash the database server by passing unvalidated argument indexes to window function accessors. Attackers who can create a plv8 WINDOW function can call winobj.get_func_arg_current, get_func_arg_in_partition, or get_func_arg_in_frame with out-of-range indexes to repeatedly segfault backends and terminate all sessions."
+      "id": "CVE-2026-68636",
+      "published": "2026-12-07T02:19:03.557",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507483; Issue ID: MSV-10312."
     },
     {
-      "id": "CVE-2026-145817",
-      "published": "2026-12-06T19:16:58.257",
-      "severity": "MEDIUM (4.7)",
-      "description": "Setuptools through 84.2.1 contains an exclusion bypass vulnerability in build_py.exclude_data_files and discovery._Filter because exclude_package_data and find_packages patterns use byte-exact fnmatch without Unicode normalization. NFD file or package names on disk fail to match NFC patterns, so author-excluded data files or packages are silently included in published wheels or source distributions."
+      "id": "CVE-2026-68637",
+      "published": "2026-12-07T02:19:03.667",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507477; Issue ID: MSV-10311."
     },
     {
-      "id": "CVE-2026-145818",
-      "published": "2026-12-06T19:16:58.437",
-      "severity": "MEDIUM (4.3)",
-      "description": "GitBucket through 4.48.0 contains an incorrect authorization vulnerability in ApiRepositoryWebhookControllerBase that allows non-owner write collaborators to create, modify, and delete webhooks because routes use writableUsersOnly instead of ownerOnly. Attackers can change webhook target URLs, events, and secrets via the hooks API to redirect event deliveries, break CI integrations, or trigger server-side requests to internal addresses."
+      "id": "CVE-2026-68638",
+      "published": "2026-12-07T02:19:03.773",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507443 / ALPS11507460; Issue ID: MSV-10310."
     },
     {
-      "id": "CVE-2026-145819",
-      "published": "2026-12-06T19:16:58.617",
-      "severity": "MEDIUM (5.9)",
-      "description": "Remark42 through 1.18.0 contains a path traversal vulnerability that allows authenticated commenters to touch, probe, and delete files by embedding '..' segments in comment img src paths. Attackers can post a comment with an image URL ending in /../<filename> so that admin deletion removes files such as the bolt database, causing data loss and denial of service."
+      "id": "CVE-2026-68639",
+      "published": "2026-12-07T02:19:03.873",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11506996; Issue ID: MSV-10309."
     },
     {
-      "id": "CVE-2026-145820",
-      "published": "2026-12-06T19:16:58.840",
-      "severity": "HIGH (7.5)",
-      "description": "Dragonfly through 2.1.0 contains a memory exhaustion vulnerability in RespSrvParser::ParseArg that allows remote unauthenticated attackers to force 1 MiB preallocation per connection via RESP bulk length headers. Attackers can open many connections sending small $1048576 headers before authentication, bypassing maxmemory accounting to exhaust host memory and crash the server."
+      "id": "CVE-2026-68640",
+      "published": "2026-12-07T02:19:03.983",
+      "severity": "N/A",
+      "description": "In imgsys, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507270; Issue ID: MSV-10308."
     },
     {
-      "id": "CVE-2026-145821",
-      "published": "2026-12-06T19:16:59.040",
-      "severity": "MEDIUM (5.9)",
-      "description": "Sim before 0.9.65 contains a path traversal vulnerability that allows unauthenticated attackers to read private Azure Blob files by abusing the public key prefix check in the file serve route. Attackers can request a URL-encoded key like organization-logos/../workspace/<workspaceId>/<file>, which the Azure Blob SDK normalizes, exposing private workspace files."
+      "id": "CVE-2026-68641",
+      "published": "2026-12-07T02:19:04.097",
+      "severity": "N/A",
+      "description": "In cameraisp, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11506573; Issue ID: MSV-10282."
     },
     {
-      "id": "CVE-2026-145822",
-      "published": "2026-12-06T19:16:59.243",
-      "severity": "HIGH (7.8)",
-      "description": "Red Star OS 3.0 contains an os command injection vulnerability in the imagemount binary that allows local users to escalate to root by passing shell metacharacters in the directory argument. Attackers with passwordless sudo access to imagemount can inject commands via the unsanitized directory field processed by popen() as root to gain full system control."
+      "id": "CVE-2026-68642",
+      "published": "2026-12-07T02:19:04.210",
+      "severity": "N/A",
+      "description": "In cameraisp, there is a possible escalation of privilege due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11507375; Issue ID: MSV-10272."
     },
     {
-      "id": "CVE-2026-145823",
-      "published": "2026-12-06T19:16:59.420",
-      "severity": "HIGH (7.8)",
-      "description": "Red Star OS 3.0 contains an os command injection vulnerability in the duid root daemon via a world-writable System V shared memory segment. Local attackers can write a mount-VDI command with a malicious image path containing quote-breaking command substitution to execute arbitrary commands as root."
+      "id": "CVE-2026-68643",
+      "published": "2026-12-07T02:19:04.323",
+      "severity": "N/A",
+      "description": "In display, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11527306; Issue ID: MSV-10271."
     },
     {
-      "id": "CVE-2026-145824",
-      "published": "2026-12-06T19:16:59.590",
-      "severity": "HIGH (7.8)",
-      "description": "Red Star OS 3.0 contains a privilege escalation vulnerability in securityd, which listens on a world-writable Unix socket without checking callers. Local users can send an ExecuteWithPrivileges message naming a controlled script that the daemon executes as root."
+      "id": "CVE-2026-68644",
+      "published": "2026-12-07T02:19:04.430",
+      "severity": "N/A",
+      "description": "In ccci, there is a possible escalation of privilege due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11493654; Issue ID: MSV-10252."
     },
     {
-      "id": "CVE-2026-145825",
-      "published": "2026-12-06T19:16:59.817",
-      "severity": "CRITICAL (9.8)",
-      "description": "Memphis through 1.4.4 contains a hardcoded default root password vulnerability that allows unauthenticated attackers to gain administrative access when ROOT_PASSWORD is unset. Attackers can log in as root via POST /api/usermgmt/login on the management API using the known password to control users, tenants, stations, and broker data."
+      "id": "CVE-2026-68645",
+      "published": "2026-12-07T02:19:04.540",
+      "severity": "N/A",
+      "description": "In ccci, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11493654; Issue ID: MSV-10251."
     },
     {
-      "id": "CVE-2026-145826",
-      "published": "2026-12-06T19:17:00.037",
-      "severity": "HIGH (7.4)",
-      "description": "Assinador Serpro before 4.6.0 contains an improper certificate validation vulnerability that allows network-positioned attackers to intercept HTTPS traffic by exploiting disabled TLS certificate and hostname checks. Attackers can present self-signed certificates to impersonate update, CRL, OCSP and timestamp authority hosts, forging revocation status and timestamps or tampering with downloaded content."
+      "id": "CVE-2026-68646",
+      "published": "2026-12-07T02:19:04.653",
+      "severity": "N/A",
+      "description": "In secmem, there is a possible out of bounds write due to a missing bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11488123; Issue ID: MSV-10249."
     },
     {
-      "id": "CVE-2026-145827",
-      "published": "2026-12-06T19:17:00.217",
-      "severity": "MEDIUM (5.4)",
-      "description": "Assinador Serpro before 4.6.0 contains a CORS misconfiguration vulnerability that allows malicious websites to access the local signing bridge by reflecting arbitrary Origin headers with credentials. Attackers can lure users to a crafted website that passes CORS and Private Network Access checks to send commands to the Undertow HTTP and WebSocket bridge on localhost."
+      "id": "CVE-2026-68647",
+      "published": "2026-12-07T02:19:04.767",
+      "severity": "N/A",
+      "description": "In display, there is a possible memory corruption due to use after free. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11505834; Issue ID: MSV-10063."
     },
     {
-      "id": "CVE-2026-145828",
-      "published": "2026-12-06T19:17:00.400",
-      "severity": "MEDIUM (5.3)",
-      "description": "Assinador Serpro before 4.6.0 contains a missing origin validation vulnerability in its WebSocket signing bridge that allows any web origin to request signatures after PIN unlock. Malicious websites can connect to the local bridge and obtain valid ICP-Brasil CAdES/PKCS#7 signatures over attacker-chosen hashes without user confirmation, forging legally binding signatures under the victim's identity."
+      "id": "CVE-2026-68648",
+      "published": "2026-12-07T02:19:04.873",
+      "severity": "N/A",
+      "description": "In display, there is a possible memory corruption due to a race condition. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: ALPS11453293; Issue ID: MSV-10027."
     },
     {
-      "id": "CVE-2026-145829",
-      "published": "2026-12-06T19:17:00.600",
-      "severity": "HIGH (7.4)",
-      "description": "Edgeless Systems Contrast through 1.28.1 contains an attestation binding weakness in attested TLS that binds evidence to the TLS public key but not the handshake. Attackers who extract an enclave's TLS private key via side-channel or TEE flaws can reuse evidence to impersonate the attested workload to relying parties."
+      "id": "CVE-2026-68649",
+      "published": "2026-12-07T02:19:04.983",
+      "severity": "N/A",
+      "description": "In wlan, there is a possible system crash due to a missing bounds check. This could lead to local denial of service with User execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00540414; Issue ID: MSV-9918."
     },
     {
-      "id": "CVE-2026-145830",
-      "published": "2026-12-06T19:17:00.827",
-      "severity": "MEDIUM (6.5)",
-      "description": "Jupyter nbconvert 7.17.1 through 7.17.2 contains a path traversal vulnerability that allows attackers to read files by bypassing the IPythonRenderer._src_to_base64 containment check with symbolic links. Attackers can supply a notebook directory containing a symlinked image so HTMLExporter with embed_images base64-embeds files readable by the converting user into generated HTML."
+      "id": "CVE-2026-68650",
+      "published": "2026-12-07T02:19:05.093",
+      "severity": "N/A",
+      "description": "In Modem, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: MOLY01879795; Issue ID: MSV-9864."
     },
     {
-      "id": "CVE-2026-145831",
-      "published": "2026-12-06T19:17:01.013",
-      "severity": "CRITICAL (9.1)",
-      "description": "Tbed through 20240319 contains a path traversal vulnerability in SetFiles.changeFile_new that allows unauthenticated attackers to overwrite and delete files by supplying crafted multipart filenames. Attackers can send a POST /upload request with ../ sequences in the filename and a matching usersOrigin header to delete any file writable by the application."
+      "id": "CVE-2026-68651",
+      "published": "2026-12-07T02:19:05.207",
+      "severity": "N/A",
+      "description": "In Modem, there is a possible out of bounds write due to an incorrect bounds check. This could lead to local escalation of privilege if a malicious actor has already obtained the System privilege. User interaction is not needed for exploitation. Patch ID: MOLY01879763; Issue ID: MSV-9861."
     },
     {
-      "id": "CVE-2026-145832",
-      "published": "2026-12-06T19:17:01.230",
-      "severity": "HIGH (8.8)",
-      "description": "Team Fortress 2 before build 26876676 contains a heap buffer overflow vulnerability that allows malicious VScripts to write past entity fields via NetProps.SetPropString. Attackers can deliver VScripts through community maps or entity commands to overflow 512 bytes into smaller fields like m_szMaterialVarValue, leaking heap data and executing code on clients and servers."
+      "id": "CVE-2026-68671",
+      "published": "2026-12-07T02:19:05.323",
+      "severity": "N/A",
+      "description": "In Modem, there is a possible system crash due to improper input validation. This could lead to remote denial of service, if a UE has connected to a rogue base station controlled by the attacker, with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: MOLY01154113; Issue ID: MSV-11510."
     }
   ]
 }
