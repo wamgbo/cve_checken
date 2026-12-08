@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-07T13:00:22.798340+00:00",
+  "updated_at": "2026-12-08T04:11:28.591052+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-145885",
-      "published": "2026-12-07T11:17:34.600",
-      "severity": "MEDIUM (6.3)",
-      "description": "A flaw has been found in chrisvel tududi up to 1.5.0. The affected element is the function fetchTasksDueToday/fetchOverdueTasks of the file backend/modules/tasks/queries/metrics-queries.js of the component Task Metrics Handler. This manipulation of the argument uid causes sql injection. The attack is possible to be carried out remotely. Upgrading to version 1.6.0 is sufficient to fix this issue. Patch name: 217cb29e3c680bee4e0d9db5ae136ba6298def51. You should upgrade the affected component."
+      "id": "CVE-2026-144753",
+      "published": "2026-12-08T02:18:40.843",
+      "severity": "MEDIUM (4.3)",
+      "description": "SAP ICM HTTP service of SAP HCM does not properly enforce server-side size limits on certain upload functionality. A low-privileged authenticated attacker could send specially crafted requests to exhaust a shared internal storage resource. Successful exploitation could degrade the availability of multiple dependent application components, resulting in a low impact on availability. There is no impact on confidentiality and integrity."
     },
     {
-      "id": "CVE-2026-115279",
-      "published": "2026-12-07T12:18:25.350",
-      "severity": "HIGH (7.2)",
-      "description": "Mattermost versions 11.7.x <= 11.7.14, 12.0.x <= 12.0.1, 11.11.x <= 11.11.3, 11.10.x <= 11.10.4 fail to restrict the advanced logging configuration to trusted configuration sources which allows a delegated administrator holding only the environment logging permission to write attacker-controlled content to arbitrary filesystem paths and achieve remote code execution via the configuration REST API.. Mattermost Advisory ID: MMSA-2026-00781"
+      "id": "CVE-2026-144754",
+      "published": "2026-12-08T02:18:41.000",
+      "severity": "MEDIUM (5.9)",
+      "description": "SAP NetWeaver (Internet Graphics Service) allows an unauthenticated user to send a specially crafted request, causing the service process to crash repeatedly and resulting in a denial-of-service condition. This results in a high impact on availability with no impact on confidentiality or integrity."
     },
     {
-      "id": "CVE-2026-123121",
-      "published": "2026-12-07T12:18:25.590",
-      "severity": "MEDIUM (6.5)",
-      "description": "Mattermost versions 11.7.x <= 11.7.14, 12.0.x <= 12.0.1, 11.11.x <= 11.11.3, 11.10.x <= 11.10.4 fail to enforce a size limit when reading responses from connected remote clusters which allows a malicious or compromised federated peer to exhaust server memory and terminate the process via oversized response bodies returned to outbound shared channel requests.. Mattermost Advisory ID: MMSA-2026-00592"
+      "id": "CVE-2026-144755",
+      "published": "2026-12-08T02:18:41.157",
+      "severity": "MEDIUM (5.3)",
+      "description": "SAP NetWeaver (Internet Graphics Service) expose residual information from a previous client's request to an unauthenticated user via ordinary HTTP requests. This results in a low impact on confidentiality with no impact on integrity or availability."
     },
     {
-      "id": "CVE-2026-124750",
-      "published": "2026-12-07T12:18:25.773",
-      "severity": "N/A",
-      "description": "An improper certificate validation vulnerability in the TLS certificate verification of the Qt WebEngine module."
+      "id": "CVE-2026-144756",
+      "published": "2026-12-08T02:18:41.313",
+      "severity": "MEDIUM (6.2)",
+      "description": "SAP Cloud Connector allows a privileged user with support-level access to invoke certain administrative functions without proper authorization checks. The affected functionality is typically only reachable from within the internal network. Successful exploitation could allow the attacker to obtain sensitive credentials belonging to another trust boundary, resulting in a high impact on confidentiality. There is no impact on integrity and availability."
     },
     {
-      "id": "CVE-2026-130566",
-      "published": "2026-12-07T12:18:25.940",
-      "severity": "MEDIUM (4.7)",
-      "description": "URL redirection to untrusted site ('open redirect') vulnerability in DivvyDrive Bilişim Teknolojileri A.Ş. DivvyDrive allows Fake the Source of Data.\n\nThis issue affects DivvyDrive: from 4.8.3.10 before 4.8.3.20."
+      "id": "CVE-2026-144757",
+      "published": "2026-12-08T02:18:41.467",
+      "severity": "MEDIUM (6.8)",
+      "description": "SAP Cloud Connector does not perform sufficient authorization checks for certain functions. A privileged user with support-level access could invoke operations that would otherwise be restricted. The affected management interface is only accessible from within an adjacent network. Successful exploitation could allow the attacker to execute unauthorized actions, resulting in a high impact on confidentiality, integrity and availability."
     },
     {
-      "id": "CVE-2026-135214",
-      "published": "2026-12-07T12:18:26.107",
-      "severity": "HIGH (7.5)",
-      "description": "A flaw was found in GStreamer's RTP JPEG 2000 depayloader in gst-plugins-good. A remote, unauthenticated attacker who can deliver crafted RTP packets to an application that processes JPEG 2000 video streams from untrusted peers can cause an out-of-bounds read and write, resulting in a crash of the receiving process (denial of service)."
+      "id": "CVE-2026-146444",
+      "published": "2026-12-08T02:18:41.623",
+      "severity": "MEDIUM (6.4)",
+      "description": "**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_auth” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator."
     },
     {
-      "id": "CVE-2026-135216",
-      "published": "2026-12-07T12:18:26.290",
-      "severity": "HIGH (7.5)",
-      "description": "A flaw was found in GStreamer's robust MPEG audio (MPA-ROBUST) RTP depayloader. A remote, unauthenticated attacker who can send RTP packets to an application processing MPA-ROBUST audio streams can cause a NULL pointer dereference or out-of-bounds reads via a specially crafted packet, crashing the application. The out-of-bounds read values are not disclosed to the attacker and no out-of-bounds write was identified; the impact is limited to availability."
+      "id": "CVE-2026-146462",
+      "published": "2026-12-08T02:18:42.050",
+      "severity": "CRITICAL (9.8)",
+      "description": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents."
     },
     {
-      "id": "CVE-2026-135217",
-      "published": "2026-12-07T12:18:26.477",
-      "severity": "HIGH (7.5)",
-      "description": "A flaw was found in the legacy adaptive streaming (HLS, DASH and MSS) demuxers of GStreamer's gst-plugins-bad. When processing a media playlist or manifest, URIs referenced in the manifest content are fetched without restricting which URI schemes are permitted. An attacker who controls a manifest URL, or who can inject content into an HTTP manifest response, can include file:// URIs pointing to arbitrary local files, causing the affected application to read and process those files. In automated or server-side deployments such as media recorders, proxies and downloaders, this can lead to disclosure of sensitive local files. Existence of files can also be inferred through differing error responses even when content is not directly observable."
+      "id": "CVE-2026-146729",
+      "published": "2026-12-08T02:18:42.660",
+      "severity": "CRITICAL (9.9)",
+      "description": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer."
     },
     {
-      "id": "CVE-2026-141137",
-      "published": "2026-12-07T12:18:26.770",
-      "severity": "N/A",
-      "description": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in hexpm hex_core allows the server of an OAuth device authorization to run commands on a Windows client. The same code is vendored in Hex (mix_hex_api_oauth) and rebar3 (r3_hex_api_oauth).\n\nhex_api_oauth:device_auth_flow/5, when called with the open_browser option, opens the verification_uri_complete from the server's device authorization response in the browser. On Windows it runs cmd /c start \"\" Url. The URL is accepted when its scheme is http or https.\n\nSince 0.20.0 every character cmd acts on, % included, is prefixed with a caret. cmd expands %NAME:search=replace% before it processes carets, so in ^%OS:T=^% the caret before the closing % is the replacement text. With OS set to Windows_NT, the expansion ends in a caret, which cancels the caret in front of the next escaped character. A URL such as https://example.test/?k=%OS:T=%&mkdir,injected_dir reaches cmd with an unescaped &, and the text after it runs as a command. A comma separates the command's arguments, so the URL needs no whitespace.\n\nThe same expansion places the value of any environment variable in the URL that the browser opens, for example with %NAME:zzzz=%.\n\nIn 0.19.0 the URL was passed to cmd without escaping, so a & in it was enough.\n\nThis issue affects rebar3: from 3.27.1 onward; hex: from 2.5.0 before 2.8.0; hex_core: from 0.19.0 before 0.22.0."
+      "id": "CVE-2026-146730",
+      "published": "2026-12-08T02:18:43.113",
+      "severity": "CRITICAL (9.9)",
+      "description": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
     },
     {
-      "id": "CVE-2026-141260",
-      "published": "2026-12-07T12:18:27.033",
-      "severity": "N/A",
-      "description": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability in Hex allows a Hex API server to run commands on a Windows client.\n\nHex.Utils.system_open/1 opens a file or URL with the system's default handler. On Windows, and under WSL when xdg-open isn't installed, it runs cmd /c start \"\" Path with every character cmd acts on, % included, prefixed with a caret. cmd expands %NAME:search=replace% before it processes carets, so in ^%OS:T=^% the caret before the closing % is the replacement text. With OS set to Windows_NT, the expansion ends in a caret, which cancels the caret in front of the next escaped character. A URL such as https://example.test/?k=%OS:T=%&mkdir,injected_dir reaches cmd with an unescaped &, and the text after it runs as a command. A comma separates the command's arguments, so the URL needs no whitespace.\n\nTwo callers pass Hex.Utils.system_open/1 a URL from an API response after checking that its scheme is http or https:\n\n* Fetching dependencies from an organization that requires the session to authenticate again opens the verification_uri of the organization authorization response (since 2.6.0).\n* mix hex.publish opens the approval URL of a release that waits for approval (since 2.7.0).\n\nThe same expansion places the value of any environment variable in the URL that the browser opens, for example with %NAME:zzzz=%.\n\nThis issue affects hex: from 2.6.0 before 2.8.0."
+      "id": "CVE-2026-146731",
+      "published": "2026-12-08T02:18:51.130",
+      "severity": "CRITICAL (10.0)",
+      "description": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
     },
     {
-      "id": "CVE-2026-141265",
-      "published": "2026-12-07T12:18:27.223",
-      "severity": "N/A",
-      "description": "Insertion of Sensitive Information Into Sent Data vulnerability in hexpm hex_core allows the API of a configured repository to receive the user's Hex.pm OAuth credentials. The same code is vendored in rebar3 (r3_hex_cli_auth).\n\nhex_cli_auth:with_api/3,4 sends the stored global OAuth token, which is the user's Hex.pm login, to the API of any configured repository that has no API key of its own. hex_cli_auth:workload_identity_auth/2 does the same with a CI job's OIDC token for the hexpm audience.\n\nThis issue affects rebar3: from 3.27.1 onward; hex_core: from 0.19.0 before 0.22.0."
+      "id": "CVE-2026-146732",
+      "published": "2026-12-08T02:18:51.697",
+      "severity": "CRITICAL (9.9)",
+      "description": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been published and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
     },
     {
-      "id": "CVE-2026-144125",
-      "published": "2026-12-07T12:18:28.080",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue affects Nexter Blocks: from n/a before 5.0.15."
-    },
-    {
-      "id": "CVE-2026-144127",
-      "published": "2026-12-07T12:18:28.273",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in POSIMYTH Innovations Nexter Blocks the-plus-addons-for-block-editor allows Stored XSS.This issue affects Nexter Blocks: from n/a before 5.0.15."
-    },
-    {
-      "id": "CVE-2026-144129",
-      "published": "2026-12-07T12:18:28.467",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Iqonic Designs Graphina – Charts and Graphs For Elementor graphina-elementor-charts-and-graphs allows Stored XSS.This issue affects Graphina – Charts and Graphs For Elementor: from n/a before 3.1.15."
-    },
-    {
-      "id": "CVE-2026-145886",
-      "published": "2026-12-07T12:18:28.660",
+      "id": "CVE-2026-146839",
+      "published": "2026-12-08T02:18:51.980",
       "severity": "HIGH (7.3)",
-      "description": "A vulnerability has been found in chrisvel tududi up to 1.5.0. The impacted element is the function provisionUser of the file backend/modules/oidc/provisioningService.js of the component OIDC SSO Provisioning. Such manipulation leads to improper authentication. The attack may be performed from remote. Upgrading to version 1.6.0-rc.1 is sufficient to resolve this issue. The name of the patch is c435317bbe2d70890f0f5c45d4a889edfadba459. The affected component should be upgraded."
+      "description": "coturn before 4.19.0 contains a use-after-free in the admin telnet CLI. run_cli_input() in src/apps/relay/turn_admin_server.c runs inside libtelnet's _process() loop as the TELNET_EV_DATA event handler, and on the fifth failed password attempt (and on the quit, bye, exit, q and drain commands) it called close_cli_session(), which frees the telnet_t parser that _process() is still using. If the command is followed by a telnet IAC byte in the same read, the command is dispatched mid-buffer and _process() then writes to the freed parser (telnet->state = TELNET_STATE_IAC in src/apps/relay/libtelnet.c) and keeps reading from it. A client that can connect to the CLI port (127.0.0.1:5766 by default) can trigger this without authenticating when the CLI is enabled, crashing turnserver or corrupting heap memory."
     },
     {
-      "id": "CVE-2026-145887",
-      "published": "2026-12-07T12:18:28.937",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was found in chrisvel tududi up to 1.5.0. This affects the function isPrivateOrLocalhost of the file backend/modules/caldav/api/remote-calendar-controller.js of the component CalDAV Module. Performing a manipulation of the argument server_url results in server-side request forgery. It is possible to initiate the attack remotely. Upgrading to version 1.6.0 mitigates this issue. It is suggested to upgrade the affected component."
+      "id": "CVE-2026-66769",
+      "published": "2026-12-08T02:18:52.200",
+      "severity": "HIGH (7.5)",
+      "description": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request, the attacker could render the application completely unavailable, resulting in a high impact on availability. There is no impact on confidentiality and integrity."
     },
     {
-      "id": "CVE-2026-145888",
-      "published": "2026-12-07T12:18:29.207",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was determined in Molunerfinn PicGo up to 3.0.3. This impacts the function RemoteNoticeHandler.doActions of the file src/main/apis/app/remoteNotice/index.ts of the component Remote Notice Handler. Executing a manipulation can lead to open redirect. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 3.0.4 will fix this issue. This patch is called 01f86c175969f7a0a2cfbdcf3ad0634c47d009f0. Upgrading the affected component is recommended."
+      "id": "CVE-2026-89109",
+      "published": "2026-12-08T02:18:52.370",
+      "severity": "HIGH (8.1)",
+      "description": "SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within certain internal components. An attacker with low privileges and specific remote-enabled authorizations could invoke an insufficiently protected function to inject attacker-controlled content into cached responses served to other users. Successful exploitation could affect content delivered across the system, resulting in a high impact on integrity and availability. There is no impact on confidentiality."
     },
     {
-      "id": "CVE-2026-145889",
-      "published": "2026-12-07T12:18:29.480",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was identified in TedLiangHK jqp-admin up to 6b028c92b4a13501aea1052bf558bafccf0410ad. Affected is the function Query of the file PageServiceImpl.java. The manipulation of the argument orderDir leads to sql injection. The attack can be initiated remotely. The exploit is publicly available and might be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available."
+      "id": "CVE-2026-89123",
+      "published": "2026-12-08T02:18:52.547",
+      "severity": "HIGH (7.5)",
+      "description": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity."
     },
     {
-      "id": "CVE-2026-18940",
-      "published": "2026-12-07T12:18:29.790",
-      "severity": "MEDIUM (5.4)",
-      "description": "Improper neutralization of input during web page generation ('cross-site scripting') vulnerability in HTM Yazılım mismenu allows Stored XSS.\n\nThis issue affects mismenu: before v1.5."
+      "id": "CVE-2026-89132",
+      "published": "2026-12-08T02:18:52.717",
+      "severity": "HIGH (7.5)",
+      "description": "SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availability. There is no impact on confidentiality and integrity."
     },
     {
-      "id": "CVE-2026-90886",
-      "published": "2026-12-07T12:18:29.980",
-      "severity": "MEDIUM (4.3)",
-      "description": "Mattermost versions 11.7.x <= 11.7.14, 12.0.x <= 12.0.1, 11.11.x <= 11.11.3, 11.10.x <= 11.10.4 fail to consistently enforce access control policy restrictions on file uploads across all attachment code paths, which allows an authenticated user subject to a file upload restriction policy to upload and attach files to posts and scheduled posts via alternate API endpoints not covered by the restriction. Mattermost Advisory ID: MMSA-2026-00786"
+      "id": "CVE-2026-140445",
+      "published": "2026-12-08T03:17:57.130",
+      "severity": "N/A",
+      "description": "Improper Restriction of Excessive Authentication Attempts vulnerability in team-alembic ash_authentication allows an attacker to guess TOTP codes, one-time passwords and recovery codes without limit.\n\nWith brute_force_strategy {:audit_log, name}, the TOTP, OTP and recovery code strategies count a user's recent failures in the audit log by the user's subject. The audit log add-on takes the subject only from a successful result, so every failed attempt is stored without one and the count stays at zero. A wrong code given to the TOTP or recovery code verify action is additionally stored as a success, because those actions return a result instead of an error. The configured limit is therefore never reached for TOTP sign-in, verify and confirm_setup, for OTP sign-in, and for recovery code verify. The password and magic link strategies count by the submitted identity, which a failed attempt does record.\n\nThis issue affects ash_authentication: from 5.0.0-rc.0 before 5.0.0-rc.21."
+    },
+    {
+      "id": "CVE-2026-142372",
+      "published": "2026-12-08T03:17:58.710",
+      "severity": "N/A",
+      "description": "Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication allows an attacker who controls an identity provider account to be signed in as another local user.\n\nAshAuthentication.Strategy.OAuth2.UserResolver.resolve/3 decides which account an OAuth2 or OIDC sign-in belongs to before the register action's upsert runs. When one of its lookups returns no record, it lets the upsert proceed, and the upsert matches an existing account by the action's upsert_identity (usually the email) without the resolver's email_verified and on_untrusted_email_match checks. This happens for a known sub whose identity points at a user that can no longer be read, for example after a soft delete. It also happens for every lookup when the user resource's primary read requires pagination, because read_one/3 takes the page that Ash.read/2 returns to mean no match. An unverified email is enough, and the attacker receives a session token for the matched account.\n\nThis issue affects ash_authentication: from 4.14.0 before 4.15.3 and from 5.0.0-rc.10 before 5.0.0-rc.20."
+    },
+    {
+      "id": "CVE-2026-146445",
+      "published": "2026-12-08T03:17:59.250",
+      "severity": "MEDIUM (6.4)",
+      "description": "**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_web_cgi” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator."
+    },
+    {
+      "id": "CVE-2026-146733",
+      "published": "2026-12-08T03:17:59.413",
+      "severity": "CRITICAL (9.1)",
+      "description": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
     }
   ]
 }
