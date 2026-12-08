@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-08T04:11:28.591052+00:00",
+  "updated_at": "2026-12-08T18:00:36.827041+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-144753",
-      "published": "2026-12-08T02:18:40.843",
+      "id": "CVE-2026-147508",
+      "published": "2026-12-08T17:17:37.857",
       "severity": "MEDIUM (4.3)",
-      "description": "SAP ICM HTTP service of SAP HCM does not properly enforce server-side size limits on certain upload functionality. A low-privileged authenticated attacker could send specially crafted requests to exhaust a shared internal storage resource. Successful exploitation could degrade the availability of multiple dependent application components, resulting in a low impact on availability. There is no impact on confidentiality and integrity."
+      "description": "Trudesk through 1.2.11 contains a missing authorization vulnerability that allows any authenticated user to list all groups by calling GET /api/v2/groups with type=all. Attackers with the low-privilege 'User' role can bypass per-group scoping to retrieve every member's username, full name, email, role, and title."
     },
     {
-      "id": "CVE-2026-144754",
-      "published": "2026-12-08T02:18:41.000",
+      "id": "CVE-2026-147509",
+      "published": "2026-12-08T17:17:38.083",
+      "severity": "MEDIUM (4.9)",
+      "description": "Cloudpods through 4.1.0-rc.4 contains an insecure direct object reference vulnerability in SGuest.PerformAttachnetwork that allows authenticated project users to attach other tenants' private networks to their servers. Attackers can pass another tenant's network id to the attach-network action, obtaining an address in the victim's subnet and gaining layer-2 adjacency to victim hosts."
+    },
+    {
+      "id": "CVE-2026-147510",
+      "published": "2026-12-08T17:17:38.280",
       "severity": "MEDIUM (5.9)",
-      "description": "SAP NetWeaver (Internet Graphics Service) allows an unauthenticated user to send a specially crafted request, causing the service process to crash repeatedly and resulting in a denial-of-service condition. This results in a high impact on availability with no impact on confidentiality or integrity."
+      "description": "OpenC3 COSMOS before 7.4.0 contains a memory exhaustion vulnerability in LengthProtocol#reduce_to_single_packet that lets interface peers exhaust memory via an unbounded packet length field. Attackers acting as a tcpip_client or tcpip_server peer can declare a huge length and stream data indefinitely, causing an OOM-kill and dropped command/telemetry links."
     },
     {
-      "id": "CVE-2026-144755",
-      "published": "2026-12-08T02:18:41.157",
-      "severity": "MEDIUM (5.3)",
-      "description": "SAP NetWeaver (Internet Graphics Service) expose residual information from a previous client's request to an unauthenticated user via ordinary HTTP requests. This results in a low impact on confidentiality with no impact on integrity or availability."
-    },
-    {
-      "id": "CVE-2026-144756",
-      "published": "2026-12-08T02:18:41.313",
-      "severity": "MEDIUM (6.2)",
-      "description": "SAP Cloud Connector allows a privileged user with support-level access to invoke certain administrative functions without proper authorization checks. The affected functionality is typically only reachable from within the internal network. Successful exploitation could allow the attacker to obtain sensitive credentials belonging to another trust boundary, resulting in a high impact on confidentiality. There is no impact on integrity and availability."
-    },
-    {
-      "id": "CVE-2026-144757",
-      "published": "2026-12-08T02:18:41.467",
-      "severity": "MEDIUM (6.8)",
-      "description": "SAP Cloud Connector does not perform sufficient authorization checks for certain functions. A privileged user with support-level access could invoke operations that would otherwise be restricted. The affected management interface is only accessible from within an adjacent network. Successful exploitation could allow the attacker to execute unauthorized actions, resulting in a high impact on confidentiality, integrity and availability."
-    },
-    {
-      "id": "CVE-2026-146444",
-      "published": "2026-12-08T02:18:41.623",
-      "severity": "MEDIUM (6.4)",
-      "description": "**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_auth” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator."
-    },
-    {
-      "id": "CVE-2026-146462",
-      "published": "2026-12-08T02:18:42.050",
+      "id": "CVE-2026-147524",
+      "published": "2026-12-08T17:17:38.490",
       "severity": "CRITICAL (9.8)",
-      "description": "The Electronic Bulletin Board System developed by Excellent Infotek has a SQL Injection vulnerability. Unauthenticated remote attackers can inject arbitrary SQL commands to read, modify, and delete database contents."
+      "description": "yt-dlp-web-ui through 4.0.0 contains an argument injection vulnerability in PlaylistDetect that allows unauthenticated attackers to inject yt-dlp options via the params array. Attackers can send crafted POST requests to /api/v1/execPlaylist, bypassing the argsSanitizer allowlist, to write files and execute OS commands as the server user."
     },
     {
-      "id": "CVE-2026-146729",
-      "published": "2026-12-08T02:18:42.660",
-      "severity": "CRITICAL (9.9)",
-      "description": "A weakness has been identified in D-Link DCS931L and DCS932L 1.12.03/1.12.02. Affected is the function setSystemWireless of the component Wireless Configuration. Executing a manipulation of the argument APKey1 can lead to os command injection. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks. This vulnerability only affects products that are no longer supported by the maintainer."
+      "id": "CVE-2026-147525",
+      "published": "2026-12-08T17:17:38.707",
+      "severity": "MEDIUM (4.9)",
+      "description": "OpenC3 COSMOS before 7.4.0 contains a path traversal vulnerability in ConfigParser#read_file that allows administrators to read arbitrary files by referencing absolute or '..' paths in plugin configurations. Attackers able to install plugins can use TEMPLATE_FILE or ERB render partials to load credential and key files readable by the COSMOS process user into packet templates."
     },
     {
-      "id": "CVE-2026-146730",
-      "published": "2026-12-08T02:18:43.113",
-      "severity": "CRITICAL (9.9)",
-      "description": "A security vulnerability has been detected in D-Link DCS-931L 1.12.03. Affected by this vulnerability is the function WEPKeyLen of the component alphapd. The manipulation of the argument TxKey leads to stack-based buffer overflow. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      "id": "CVE-2026-147526",
+      "published": "2026-12-08T17:17:38.910",
+      "severity": "MEDIUM (4.9)",
+      "description": "OpenC3 COSMOS before 7.4.0 contains a path traversal vulnerability in Secrets#setup that allows administrators to read arbitrary files by supplying unrestricted paths in SECRET FILE directives. Attackers able to install plugins can specify absolute or '..' paths to load database credentials, SSH keys, and cloud tokens into the secret store."
     },
     {
-      "id": "CVE-2026-146731",
-      "published": "2026-12-08T02:18:51.130",
-      "severity": "CRITICAL (10.0)",
-      "description": "A vulnerability was detected in D-Link DCS-931L 1.12.03. Affected by this issue is the function setSystemWizard of the file alphapd of the component Web interface. The manipulation of the argument BonjourName results in os command injection. The attack may be performed from remote. The exploit is now public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      "id": "CVE-2026-147535",
+      "published": "2026-12-08T17:17:39.117",
+      "severity": "N/A",
+      "description": "XWiki OpenID Connect is a set of extensions that make XWiki an OpenID Connect provider or let it authenticate its users with an external OpenID Connect provider.\n\nImpact\n\nThe OpenID Connect Provider extension does not validate the redirect_uri parameter of authorization requests against any value registered for the given client_id. It also does not enforce confidential client authentication (no client_secret is required at the token endpoint), nor does it enforce client registration. This allows an attacker to craft an authorization URL that, when clicked and approved by an authenticated XWiki user, redirects the resulting authorization code to an attacker-controlled server. The attacker can then exchange this code for an access token and gain unauthorized access to the victim's identity. If the token authenticator is enabled, the token gives access to any endpoint of the XWiki instance, allowing the attacker to access and modify any data the victim has access to.\n\nRoot causes  *  The /oidc/authorization endpoint accepts any redirect_uri value, whatever was registered for the client_id (for example through the /oidc/register endpoint), so an attacker can substitute their own server.\n  *  The provider does not require a client_secret when exchanging an authorization code for a token, so a stolen code can be exchanged by anyone, not only the legitimate client.\n  *  Unregistered clients are accepted by default, with no way for administrators to restrict authorization to pre-registered clients.\n\n\nPatches\n\nThis has been patched in version 2.21.0 of the OpenID Connect Provider extension."
     },
     {
-      "id": "CVE-2026-146732",
-      "published": "2026-12-08T02:18:51.697",
-      "severity": "CRITICAL (9.9)",
-      "description": "A flaw has been found in D-Link DCS-931L up to 1.13.0. This affects the function setSystemCIFS of the file alphapd of the component CIFS Handler. This manipulation of the argument CifsServerFolder causes command injection. It is possible to initiate the attack remotely. The exploit has been published and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      "id": "CVE-2026-147545",
+      "published": "2026-12-08T17:17:39.277",
+      "severity": "N/A",
+      "description": "XWiki Commons is a set of generic libraries and components used by XWiki Platform and other XWiki projects.\n\nImpact\n\nThe sanitizer in xwiki-commons-xml currently doesn't protect against DOM clobbering attacks. This can disrupt the execution of JavaScript code and lead to vulnerabilities. The worst impact we're currently aware of can be a disruption of the availability of the wiki, denying access to the navigation and disabling many buttons in the UI by creating an image with the name getElementById either in the page content or a comment.\n\nPatches\n\nThe vulnerability has been patched in XWiki 17.10.10, 18.4.2 and 18.6.0RC1 by disallowing the name attribute on all elements except a and map.\n\nWorkarounds\n\nThe name attribute can be completely forbidden by setting xml.htmlElementSanitizer.forbidAttributes = name in xwiki.properties. This breaks legacy anchors and image maps, but these should be rarely used features."
     },
     {
-      "id": "CVE-2026-146839",
-      "published": "2026-12-08T02:18:51.980",
-      "severity": "HIGH (7.3)",
-      "description": "coturn before 4.19.0 contains a use-after-free in the admin telnet CLI. run_cli_input() in src/apps/relay/turn_admin_server.c runs inside libtelnet's _process() loop as the TELNET_EV_DATA event handler, and on the fifth failed password attempt (and on the quit, bye, exit, q and drain commands) it called close_cli_session(), which frees the telnet_t parser that _process() is still using. If the command is followed by a telnet IAC byte in the same read, the command is dispatched mid-buffer and _process() then writes to the freed parser (telnet->state = TELNET_STATE_IAC in src/apps/relay/libtelnet.c) and keeps reading from it. A client that can connect to the CLI port (127.0.0.1:5766 by default) can trigger this without authenticating when the CLI is enabled, crashing turnserver or corrupting heap memory."
+      "id": "CVE-2026-147561",
+      "published": "2026-12-08T17:17:39.477",
+      "severity": "HIGH (7.2)",
+      "description": "HID Global Mercury EP1502 door controller firmware through 1.24.1 contains a format string vulnerability that allows authenticated users to read and write memory via the comments parameter of ~hnotes_handler. Attackers can bypass client-side percent filtering with a crafted HTTP POST containing format specifiers to leak stack memory and potentially execute code on the controller."
     },
     {
-      "id": "CVE-2026-66769",
-      "published": "2026-12-08T02:18:52.200",
-      "severity": "HIGH (7.5)",
-      "description": "SAP CommonCryptoLib does not properly validate specially crafted input during the handling of certain cryptographic handshake requests. An unauthenticated attacker could send such input to trigger an out-of-bounds write, causing the affected application to crash and restart. By repeating the request, the attacker could render the application completely unavailable, resulting in a high impact on availability. There is no impact on confidentiality and integrity."
+      "id": "CVE-2026-15987",
+      "published": "2026-12-08T17:17:39.687",
+      "severity": "N/A",
+      "description": "An improper input validation vulnerability in WatchGuard Fireware OS's configuration process (wgagent) allows an authenticated administrator to crash the management process by submitting a malformed configuration through the management interface."
     },
     {
-      "id": "CVE-2026-89109",
-      "published": "2026-12-08T02:18:52.370",
+      "id": "CVE-2026-5945",
+      "published": "2026-12-08T17:17:41.643",
+      "severity": "N/A",
+      "description": "On Arm C1-Pro, unprivileged software may infer data belonging to a higher privilege level within the same translation regime."
+    },
+    {
+      "id": "CVE-2026-6021",
+      "published": "2026-12-08T17:17:41.920",
+      "severity": "N/A",
+      "description": "Under certain microarchitectural conditions, PSTATE.SSBS can lose its protective effect on Arm C2-Ultra, C1-Ultra and C1-Premium CPUs. Speculative Store Bypass may then allow an attacker to read stale or sensitive data from memory."
+    },
+    {
+      "id": "CVE-2026-76636",
+      "published": "2026-12-08T17:17:42.177",
+      "severity": "CRITICAL (9.8)",
+      "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests without a User-Agent header. The token and session check is skipped when the User-Agent header is absent, allowing attackers to read site configuration, create administrator accounts and roles, and alter fuel loading gantry parameters and safety interlocks."
+    },
+    {
+      "id": "CVE-2026-76637",
+      "published": "2026-12-08T17:17:42.370",
+      "severity": "HIGH (8.8)",
+      "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.10.0 on later release lines, contain an unrestricted file upload vulnerability in the api/pages/company/upload.php and api/pages/product_asset/upload.php endpoints that allows authenticated attackers to execute arbitrary code by uploading PHP files. The upload handlers retain client-supplied filenames without extension, MIME type or content validation and store files in a web-served directory where the global PHP handler executes them as the omega operating system user."
+    },
+    {
+      "id": "CVE-2026-76638",
+      "published": "2026-12-08T17:17:42.547",
       "severity": "HIGH (8.1)",
-      "description": "SAP NetWeaver Application Server ABAP and ABAP Platform do not perform sufficient authorization checks within certain internal components. An attacker with low privileges and specific remote-enabled authorizations could invoke an insufficiently protected function to inject attacker-controlled content into cached responses served to other users. Successful exploitation could affect content delivered across the system, resulting in a high impact on integrity and availability. There is no impact on confidentiality."
+      "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an OS command injection vulnerability in the api/session/fa_auth.php two-factor authentication endpoint that allows unauthenticated remote attackers to execute arbitrary commands when SMS two-factor authentication is configured. The endpoint performs no token or session check and passes the phone and two_factor_code JSON values to shell_exec() without sanitization, executing injected commands as the omega operating system user."
     },
     {
-      "id": "CVE-2026-89123",
-      "published": "2026-12-08T02:18:52.547",
-      "severity": "HIGH (7.5)",
-      "description": "SAP NetWeaver Application Server for ABAP does not sufficiently validate certain input processed by an underlying cryptographic library. An unauthenticated attacker could send a specially crafted request that triggers an arithmetic error, causing the affected work process to terminate unexpectedly. Repeated exploitation could deny service to the application server, resulting in a high impact on availability. There is no impact on confidentiality and integrity."
+      "id": "CVE-2026-77576",
+      "published": "2026-12-08T17:17:42.730",
+      "severity": "HIGH (8.2)",
+      "description": "pygeoapi is a Python server implementation of the OGC API suite of standards. From 0.23.0 until 0.23.5, the OGRProvider in pygeoapi.provider.ogr constructs OGRLayer.SetAttributeFilter() expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item identifiers. For collections whose OGR data source is SQLite, GeoPackage, or a relational database, an attacker can inject SQL into the underlying database engine through a property filter value or a feature item identifier. This issue is fixed in version 0.23.5."
     },
     {
-      "id": "CVE-2026-89132",
-      "published": "2026-12-08T02:18:52.717",
-      "severity": "HIGH (7.5)",
-      "description": "SAP SNC does not sufficiently validate incoming requests. An unauthenticated attacker could send a specially crafted request to the affected component, triggering an error condition that causes the component to crash and become unavailable. Successful exploitation results in a high impact on availability. There is no impact on confidentiality and integrity."
+      "id": "CVE-2026-85282",
+      "published": "2026-12-08T17:17:42.923",
+      "severity": "CRITICAL (10.0)",
+      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed script could reach the host Function constructor and execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0."
     },
     {
-      "id": "CVE-2026-140445",
-      "published": "2026-12-08T03:17:57.130",
+      "id": "CVE-2026-85283",
+      "published": "2026-12-08T17:17:43.103",
+      "severity": "CRITICAL (10.0)",
+      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback and reads its constructor property to obtain the host Function constructor. Because the property name can be assembled at runtime, the static rule against constructor access does not block this. A sandboxed script can therefore execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0."
+    },
+    {
+      "id": "CVE-2026-88936",
+      "published": "2026-12-08T17:17:43.287",
       "severity": "N/A",
-      "description": "Improper Restriction of Excessive Authentication Attempts vulnerability in team-alembic ash_authentication allows an attacker to guess TOTP codes, one-time passwords and recovery codes without limit.\n\nWith brute_force_strategy {:audit_log, name}, the TOTP, OTP and recovery code strategies count a user's recent failures in the audit log by the user's subject. The audit log add-on takes the subject only from a successful result, so every failed attempt is stored without one and the count stays at zero. A wrong code given to the TOTP or recovery code verify action is additionally stored as a success, because those actions return a result instead of an error. The configured limit is therefore never reached for TOTP sign-in, verify and confirm_setup, for OTP sign-in, and for recovery code verify. The password and magic link strategies count by the submitted identity, which a failed attempt does record.\n\nThis issue affects ash_authentication: from 5.0.0-rc.0 before 5.0.0-rc.21."
+      "description": "A session disclosure vulnerability in WatchGuard Fireware OS's Access Portal allows an attacker who can observe or control HTTPS traffic to a sibling subdomain of the portal's parent domain to obtain an authenticated user's Access Portal session token, because the portal scopes the reverse-proxy session cookie to the parent domain rather than the portal host itself. An attacker who captures the disclosed cookie can replay it to hijack the victim's authenticated session without re-authenticating."
     },
     {
-      "id": "CVE-2026-142372",
-      "published": "2026-12-08T03:17:58.710",
+      "id": "CVE-2026-93887",
+      "published": "2026-12-08T17:17:43.430",
       "severity": "N/A",
-      "description": "Authentication Bypass by Primary Weakness vulnerability in team-alembic ash_authentication allows an attacker who controls an identity provider account to be signed in as another local user.\n\nAshAuthentication.Strategy.OAuth2.UserResolver.resolve/3 decides which account an OAuth2 or OIDC sign-in belongs to before the register action's upsert runs. When one of its lookups returns no record, it lets the upsert proceed, and the upsert matches an existing account by the action's upsert_identity (usually the email) without the resolver's email_verified and on_untrusted_email_match checks. This happens for a known sub whose identity points at a user that can no longer be read, for example after a soft delete. It also happens for every lookup when the user resource's primary read requires pagination, because read_one/3 takes the page that Ash.read/2 returns to mean no match. An unverified email is enough, and the attacker receives a session token for the matched account.\n\nThis issue affects ash_authentication: from 4.14.0 before 4.15.3 and from 5.0.0-rc.10 before 5.0.0-rc.20."
-    },
-    {
-      "id": "CVE-2026-146445",
-      "published": "2026-12-08T03:17:59.250",
-      "severity": "MEDIUM (6.4)",
-      "description": "**UNSUPPORTED WHEN ASSIGNED** A post-authentication command injection vulnerability in the “qcmap_web_cgi” CGI program of Zyxel NR2101 running customized firmware version V1.00(ABUS.4)C0 could allow an authenticated adjacent attacker on the WLAN to execute operating system (OS) commands by intercepting a valid session token and impersonating an administrator."
-    },
-    {
-      "id": "CVE-2026-146733",
-      "published": "2026-12-08T03:17:59.413",
-      "severity": "CRITICAL (9.1)",
-      "description": "A vulnerability has been found in D-Link DCS-931L up to 1.13.0. This vulnerability affects the function setSystemUserModify of the component alphapd. Such manipulation of the argument AdminID leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      "description": "A heap overflow vulnerability in Fireware OS's IKEv2 EAP-MSCHAPv2 authentication process allows a remote, unauthenticated attacker to execute arbitrary code by sending specially crafted network traffic."
     }
   ]
 }
