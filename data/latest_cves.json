@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-08T18:00:36.827041+00:00",
+  "updated_at": "2026-12-09T05:27:33.811951+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-147508",
-      "published": "2026-12-08T17:17:37.857",
+      "id": "CVE-2026-140192",
+      "published": "2026-12-08T23:18:26.910",
+      "severity": "MEDIUM (5.5)",
+      "description": "Acrobat Reader is affected by a Use After Free vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+    },
+    {
+      "id": "CVE-2026-140195",
+      "published": "2026-12-08T23:18:27.070",
+      "severity": "HIGH (7.8)",
+      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+    },
+    {
+      "id": "CVE-2026-140198",
+      "published": "2026-12-08T23:18:27.230",
+      "severity": "HIGH (7.8)",
+      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+    },
+    {
+      "id": "CVE-2026-140200",
+      "published": "2026-12-08T23:18:27.430",
+      "severity": "HIGH (7.8)",
+      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+    },
+    {
+      "id": "CVE-2026-140203",
+      "published": "2026-12-08T23:18:27.593",
+      "severity": "HIGH (7.8)",
+      "description": "Acrobat Reader is affected by a Stack-based Buffer Overflow vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+    },
+    {
+      "id": "CVE-2026-140206",
+      "published": "2026-12-08T23:18:27.753",
       "severity": "MEDIUM (4.3)",
-      "description": "Trudesk through 1.2.11 contains a missing authorization vulnerability that allows any authenticated user to list all groups by calling GET /api/v2/groups with type=all. Attackers with the low-privilege 'User' role can bypass per-group scoping to retrieve every member's username, full name, email, role, and title."
+      "description": "Acrobat Reader is affected by an Improper Verification of Cryptographic Signature vulnerability that could result in a security feature bypass. An attacker could exploit this vulnerability over the network to bypass security measures and make limited changes to data. Exploitation of this issue requires user interaction."
     },
     {
-      "id": "CVE-2026-147509",
-      "published": "2026-12-08T17:17:38.083",
-      "severity": "MEDIUM (4.9)",
-      "description": "Cloudpods through 4.1.0-rc.4 contains an insecure direct object reference vulnerability in SGuest.PerformAttachnetwork that allows authenticated project users to attach other tenants' private networks to their servers. Attackers can pass another tenant's network id to the attach-network action, obtaining an address in the victim's subnet and gaining layer-2 adjacency to victim hosts."
+      "id": "CVE-2026-140208",
+      "published": "2026-12-08T23:18:27.920",
+      "severity": "HIGH (7.8)",
+      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
     },
     {
-      "id": "CVE-2026-147510",
-      "published": "2026-12-08T17:17:38.280",
-      "severity": "MEDIUM (5.9)",
-      "description": "OpenC3 COSMOS before 7.4.0 contains a memory exhaustion vulnerability in LengthProtocol#reduce_to_single_packet that lets interface peers exhaust memory via an unbounded packet length field. Attackers acting as a tcpip_client or tcpip_server peer can declare a huge length and stream data indefinitely, causing an OOM-kill and dropped command/telemetry links."
+      "id": "CVE-2026-140209",
+      "published": "2026-12-08T23:18:28.080",
+      "severity": "HIGH (8.6)",
+      "description": "Acrobat Reader is affected by an Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue requires user interaction in that a victim must open a malicious file. Scope is changed."
     },
     {
-      "id": "CVE-2026-147524",
-      "published": "2026-12-08T17:17:38.490",
-      "severity": "CRITICAL (9.8)",
-      "description": "yt-dlp-web-ui through 4.0.0 contains an argument injection vulnerability in PlaylistDetect that allows unauthenticated attackers to inject yt-dlp options via the params array. Attackers can send crafted POST requests to /api/v1/execPlaylist, bypassing the argsSanitizer allowlist, to write files and execute OS commands as the server user."
+      "id": "CVE-2026-140210",
+      "published": "2026-12-08T23:18:28.237",
+      "severity": "HIGH (7.3)",
+      "description": "Acrobat Reader is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain limited read access and modify data. Exploitation of this issue does not require user interaction. Scope is changed."
     },
     {
-      "id": "CVE-2026-147525",
-      "published": "2026-12-08T17:17:38.707",
-      "severity": "MEDIUM (4.9)",
-      "description": "OpenC3 COSMOS before 7.4.0 contains a path traversal vulnerability in ConfigParser#read_file that allows administrators to read arbitrary files by referencing absolute or '..' paths in plugin configurations. Attackers able to install plugins can use TEMPLATE_FILE or ERB render partials to load credential and key files readable by the COSMOS process user into packet templates."
+      "id": "CVE-2026-140212",
+      "published": "2026-12-08T23:18:28.393",
+      "severity": "MEDIUM (5.5)",
+      "description": "Acrobat Reader is affected by a NULL Pointer Dereference vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
     },
     {
-      "id": "CVE-2026-147526",
-      "published": "2026-12-08T17:17:38.910",
-      "severity": "MEDIUM (4.9)",
-      "description": "OpenC3 COSMOS before 7.4.0 contains a path traversal vulnerability in Secrets#setup that allows administrators to read arbitrary files by supplying unrestricted paths in SECRET FILE directives. Attackers able to install plugins can specify absolute or '..' paths to load database credentials, SSH keys, and cloud tokens into the secret store."
+      "id": "CVE-2026-140213",
+      "published": "2026-12-08T23:18:28.553",
+      "severity": "MEDIUM (5.5)",
+      "description": "Acrobat Reader is affected by an out-of-bounds read vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
     },
     {
-      "id": "CVE-2026-147535",
-      "published": "2026-12-08T17:17:39.117",
-      "severity": "N/A",
-      "description": "XWiki OpenID Connect is a set of extensions that make XWiki an OpenID Connect provider or let it authenticate its users with an external OpenID Connect provider.\n\nImpact\n\nThe OpenID Connect Provider extension does not validate the redirect_uri parameter of authorization requests against any value registered for the given client_id. It also does not enforce confidential client authentication (no client_secret is required at the token endpoint), nor does it enforce client registration. This allows an attacker to craft an authorization URL that, when clicked and approved by an authenticated XWiki user, redirects the resulting authorization code to an attacker-controlled server. The attacker can then exchange this code for an access token and gain unauthorized access to the victim's identity. If the token authenticator is enabled, the token gives access to any endpoint of the XWiki instance, allowing the attacker to access and modify any data the victim has access to.\n\nRoot causes  *  The /oidc/authorization endpoint accepts any redirect_uri value, whatever was registered for the client_id (for example through the /oidc/register endpoint), so an attacker can substitute their own server.\n  *  The provider does not require a client_secret when exchanging an authorization code for a token, so a stolen code can be exchanged by anyone, not only the legitimate client.\n  *  Unregistered clients are accepted by default, with no way for administrators to restrict authorization to pre-registered clients.\n\n\nPatches\n\nThis has been patched in version 2.21.0 of the OpenID Connect Provider extension."
+      "id": "CVE-2026-140214",
+      "published": "2026-12-08T23:18:28.713",
+      "severity": "MEDIUM (5.5)",
+      "description": "Acrobat Reader is affected by a Heap-based Buffer Overflow vulnerability that could lead to application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
     },
     {
-      "id": "CVE-2026-147545",
-      "published": "2026-12-08T17:17:39.277",
-      "severity": "N/A",
-      "description": "XWiki Commons is a set of generic libraries and components used by XWiki Platform and other XWiki projects.\n\nImpact\n\nThe sanitizer in xwiki-commons-xml currently doesn't protect against DOM clobbering attacks. This can disrupt the execution of JavaScript code and lead to vulnerabilities. The worst impact we're currently aware of can be a disruption of the availability of the wiki, denying access to the navigation and disabling many buttons in the UI by creating an image with the name getElementById either in the page content or a comment.\n\nPatches\n\nThe vulnerability has been patched in XWiki 17.10.10, 18.4.2 and 18.6.0RC1 by disallowing the name attribute on all elements except a and map.\n\nWorkarounds\n\nThe name attribute can be completely forbidden by setting xml.htmlElementSanitizer.forbidAttributes = name in xwiki.properties. This breaks legacy anchors and image maps, but these should be rarely used features."
+      "id": "CVE-2026-140215",
+      "published": "2026-12-08T23:18:28.880",
+      "severity": "HIGH (7.8)",
+      "description": "Acrobat Reader is affected by an Uncontrolled Search Path Element vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction."
     },
     {
-      "id": "CVE-2026-147561",
-      "published": "2026-12-08T17:17:39.477",
-      "severity": "HIGH (7.2)",
-      "description": "HID Global Mercury EP1502 door controller firmware through 1.24.1 contains a format string vulnerability that allows authenticated users to read and write memory via the comments parameter of ~hnotes_handler. Attackers can bypass client-side percent filtering with a crafted HTTP POST containing format specifiers to leak stack memory and potentially execute code on the controller."
+      "id": "CVE-2026-146838",
+      "published": "2026-12-08T23:18:29.590",
+      "severity": "HIGH (7.4)",
+      "description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale."
     },
     {
-      "id": "CVE-2026-15987",
-      "published": "2026-12-08T17:17:39.687",
-      "severity": "N/A",
-      "description": "An improper input validation vulnerability in WatchGuard Fireware OS's configuration process (wgagent) allows an authenticated administrator to crash the management process by submitting a malformed configuration through the management interface."
+      "id": "CVE-2026-147375",
+      "published": "2026-12-08T23:18:29.950",
+      "severity": "MEDIUM (6.3)",
+      "description": "A flaw has been found in oblien OpenShip up to 0.9.12. Affected by this issue is the function roleAllowsResourceType of the file packages/platform/src/authorization.ts of the component Authorization Engine. Executing a manipulation can lead to incorrect authorization. The attack can be executed remotely. The exploit has been published and may be used. Upgrading to version 1.0.0 can resolve this issue. This patch is called e7c4fcf32221dd369a34d59184bb33959f526ee5. The affected component should be upgraded."
     },
     {
-      "id": "CVE-2026-5945",
-      "published": "2026-12-08T17:17:41.643",
-      "severity": "N/A",
-      "description": "On Arm C1-Pro, unprivileged software may infer data belonging to a higher privilege level within the same translation regime."
+      "id": "CVE-2026-147376",
+      "published": "2026-12-08T23:18:30.257",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability has been found in dmellok tesserae up to 0.513.0. This affects the function _claim_device_by_mac of the file app/rest_api.py of the component REST API Device Discovery. The manipulation of the argument mac leads to authentication bypass by spoofing. The attack can only be initiated within the local network. The exploit has been disclosed to the public and may be used. Upgrading to version 0.514.0 is able to mitigate this issue. The identifier of the patch is 783cc3a790015f7e5e4b4cc7bceebfacc7693b9f. It is suggested to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-6021",
-      "published": "2026-12-08T17:17:41.920",
-      "severity": "N/A",
-      "description": "Under certain microarchitectural conditions, PSTATE.SSBS can lose its protective effect on Arm C2-Ultra, C1-Ultra and C1-Premium CPUs. Speculative Store Bypass may then allow an attacker to read stale or sensitive data from memory."
+      "id": "CVE-2026-147377",
+      "published": "2026-12-08T23:18:30.550",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was found in dmellok tesserae up to 0.512.0. This vulnerability affects the function _fetch_via_urllib of the file plugins/news_rss/server.py of the component news_rss Widget. The manipulation of the argument url results in server-side request forgery. The attack may be performed from remote. The exploit has been made public and could be used. Upgrading to version 0.513.0 is able to resolve this issue. The patch is identified as 3b851f747b583f05ceeb9ffc6472dfa4e7d7a281. Upgrading the affected component is recommended."
     },
     {
-      "id": "CVE-2026-76636",
-      "published": "2026-12-08T17:17:42.177",
-      "severity": "CRITICAL (9.8)",
-      "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an authentication bypass vulnerability in the API getConnection() function that allows unauthenticated remote attackers to perform any application action by sending requests without a User-Agent header. The token and session check is skipped when the User-Agent header is absent, allowing attackers to read site configuration, create administrator accounts and roles, and alter fuel loading gantry parameters and safety interlocks."
+      "id": "CVE-2026-147378",
+      "published": "2026-12-08T23:18:30.810",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was determined in PHPGurukul Online Library Management System 1.0. This issue affects the function UPDATE_CATEGORY_DETAILS of the file olms/olms/adminviews.py of the component Admin Views. This manipulation causes missing authentication. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized."
     },
     {
-      "id": "CVE-2026-76637",
-      "published": "2026-12-08T17:17:42.370",
-      "severity": "HIGH (8.8)",
-      "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.10.0 on later release lines, contain an unrestricted file upload vulnerability in the api/pages/company/upload.php and api/pages/product_asset/upload.php endpoints that allows authenticated attackers to execute arbitrary code by uploading PHP files. The upload handlers retain client-supplied filenames without extension, MIME type or content validation and store files in a web-served directory where the global PHP handler executes them as the omega operating system user."
+      "id": "CVE-2026-48400",
+      "published": "2026-12-08T23:18:31.083",
+      "severity": "MEDIUM (5.3)",
+      "description": "Adobe Experience Manager Forms JEE is affected by an Information Exposure vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to gain limited read access to sensitive information. Exploitation of this issue does not require user interaction."
     },
     {
-      "id": "CVE-2026-76638",
-      "published": "2026-12-08T17:17:42.547",
-      "severity": "HIGH (8.1)",
-      "description": "Diamond Key International Omega 5000 versions prior to 10.8.2, and versions prior to 10.11.0 on later release lines, contain an OS command injection vulnerability in the api/session/fa_auth.php two-factor authentication endpoint that allows unauthenticated remote attackers to execute arbitrary commands when SMS two-factor authentication is configured. The endpoint performs no token or session check and passes the phone and two_factor_code JSON values to shell_exec() without sanitization, executing injected commands as the omega operating system user."
-    },
-    {
-      "id": "CVE-2026-77576",
-      "published": "2026-12-08T17:17:42.730",
-      "severity": "HIGH (8.2)",
-      "description": "pygeoapi is a Python server implementation of the OGC API suite of standards. From 0.23.0 until 0.23.5, the OGRProvider in pygeoapi.provider.ogr constructs OGRLayer.SetAttributeFilter() expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item identifiers. For collections whose OGR data source is SQLite, GeoPackage, or a relational database, an attacker can inject SQL into the underlying database engine through a property filter value or a feature item identifier. This issue is fixed in version 0.23.5."
-    },
-    {
-      "id": "CVE-2026-85282",
-      "published": "2026-12-08T17:17:42.923",
-      "severity": "CRITICAL (10.0)",
-      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, createSecureProxy in libs/core/src/double-vm/parent-vm-bootstrap.ts re-wrapped values obtained through its get trap but defined no apply trap, so the return value of a call to a wrapped function reached the sandbox without being wrapped. Calling .then() on the secure proxy returned by callTool() therefore yielded a raw host Promise. By walking the prototype chain of that object, with property names assembled at runtime to evade the static metaprogramming and constructor access rules, a sandboxed script could reach the host Function constructor and execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0."
-    },
-    {
-      "id": "CVE-2026-85283",
-      "published": "2026-12-08T17:17:43.103",
-      "severity": "CRITICAL (10.0)",
-      "description": "Enclave is a secure JavaScript sandbox designed for safe AI agent code execution. Prior to 2.15.0, sanitizeValue in libs/core/src/value-sanitizer.ts handled an array returned by sandboxed code by calling .map() on the untrusted value with a callback from the host realm. A script could return a Proxy over an empty array, which still passes Array.isArray, whose map trap receives the host callback and reads its constructor property to obtain the host Function constructor. Because the property name can be assembled at runtime, the static rule against constructor access does not block this. A sandboxed script can therefore execute arbitrary code in the host realm with the privileges of the Node.js process. This issue is fixed in version 2.15.0."
-    },
-    {
-      "id": "CVE-2026-88936",
-      "published": "2026-12-08T17:17:43.287",
-      "severity": "N/A",
-      "description": "A session disclosure vulnerability in WatchGuard Fireware OS's Access Portal allows an attacker who can observe or control HTTPS traffic to a sibling subdomain of the portal's parent domain to obtain an authenticated user's Access Portal session token, because the portal scopes the reverse-proxy session cookie to the parent domain rather than the portal host itself. An attacker who captures the disclosed cookie can replay it to hijack the victim's authenticated session without re-authenticating."
-    },
-    {
-      "id": "CVE-2026-93887",
-      "published": "2026-12-08T17:17:43.430",
-      "severity": "N/A",
-      "description": "A heap overflow vulnerability in Fireware OS's IKEv2 EAP-MSCHAPv2 authentication process allows a remote, unauthenticated attacker to execute arbitrary code by sending specially crafted network traffic."
+      "id": "CVE-2026-71359",
+      "published": "2026-12-08T23:18:31.250",
+      "severity": "MEDIUM (5.4)",
+      "description": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed."
     }
   ]
 }
