@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-09T05:27:33.811951+00:00",
+  "updated_at": "2026-12-09T20:30:10.730674+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-140192",
-      "published": "2026-12-08T23:18:26.910",
-      "severity": "MEDIUM (5.5)",
-      "description": "Acrobat Reader is affected by a Use After Free vulnerability that could lead to disclosure of sensitive memory. An attacker could leverage this vulnerability to disclose sensitive information. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+      "id": "CVE-2026-77513",
+      "published": "2026-12-09T20:29:12.687",
+      "severity": "N/A",
+      "description": "Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, POST /api/invitations in backend/src/modules/invitations/invitations.controller.ts and createInvitation in backend/src/modules/invitations/invitations.service.ts do not authorize the inviter's membership or administrative role in the target organizationId, workspaceId, or projectId. The controller relies on JwtAuthGuard without RolesGuard, and backend/src/modules/invitations/dto/create-invitation.dto.ts accepts role as an uncapped string. Any authenticated low-privilege user who knows a target scope UUID can invite the same account's email address with OWNER privileges and accept through PATCH /:token/accept. The acceptInvitation method applies the requested role and invokes OrganizationMembersService.create without requestUserId, bypassing its permission checks; inviting the attacker's own email satisfies the email-match check. When the invitee is already an organization member, addExistingOrgMemberDirectly instead creates the requested workspace or project membership synchronously, also without authorizing the inviter. Invitation creation requires NODE_ENV=development or SMTP configured with SMTP_HOST, SMTP_USER, and SMTP_PASS through database settings or the environment. No victim interaction is needed, and the resulting OWNER membership permits cross-tenant access to data, role changes, and member removal. This issue is fixed in version 0.1.1."
     },
     {
-      "id": "CVE-2026-140195",
-      "published": "2026-12-08T23:18:27.070",
-      "severity": "HIGH (7.8)",
-      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
+      "id": "CVE-2026-77514",
+      "published": "2026-12-09T20:29:12.807",
+      "severity": "MEDIUM (6.5)",
+      "description": "Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, GET /notifications/user/:userId/organization/:orgId in backend/src/modules/notifications/notifications.controller.ts does not verify that the path userId matches the authenticated caller. The getNotificationsByUserAndOrganization method forwards the selected identity to backend/src/modules/notifications/notifications.service.ts, which queries notifications using userId and organizationId without establishing caller ownership. An authenticated organization member who knows a co-member's UUID can therefore read that member's full notification feed within the same organization. The required identifiers are available through normal organization membership information without brute force. The disclosed feed includes task-assignment titles, comment content or context, status-change messages, and actionUrl values identifying private tasks and projects. The issue affects confidentiality only and does not modify or delete data. This issue is fixed in version 0.1.1."
     },
     {
-      "id": "CVE-2026-140198",
-      "published": "2026-12-08T23:18:27.230",
-      "severity": "HIGH (7.8)",
-      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140200",
-      "published": "2026-12-08T23:18:27.430",
-      "severity": "HIGH (7.8)",
-      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140203",
-      "published": "2026-12-08T23:18:27.593",
-      "severity": "HIGH (7.8)",
-      "description": "Acrobat Reader is affected by a Stack-based Buffer Overflow vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140206",
-      "published": "2026-12-08T23:18:27.753",
-      "severity": "MEDIUM (4.3)",
-      "description": "Acrobat Reader is affected by an Improper Verification of Cryptographic Signature vulnerability that could result in a security feature bypass. An attacker could exploit this vulnerability over the network to bypass security measures and make limited changes to data. Exploitation of this issue requires user interaction."
-    },
-    {
-      "id": "CVE-2026-140208",
-      "published": "2026-12-08T23:18:27.920",
-      "severity": "HIGH (7.8)",
-      "description": "Acrobat Reader is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140209",
-      "published": "2026-12-08T23:18:28.080",
-      "severity": "HIGH (8.6)",
-      "description": "Acrobat Reader is affected by an Improperly Controlled Modification of Object Prototype Attributes ('Prototype Pollution') vulnerability that could result in arbitrary code execution in the context of the current user. An attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue requires user interaction in that a victim must open a malicious file. Scope is changed."
-    },
-    {
-      "id": "CVE-2026-140210",
-      "published": "2026-12-08T23:18:28.237",
-      "severity": "HIGH (7.3)",
-      "description": "Acrobat Reader is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulnerability to gain limited read access and modify data. Exploitation of this issue does not require user interaction. Scope is changed."
-    },
-    {
-      "id": "CVE-2026-140212",
-      "published": "2026-12-08T23:18:28.393",
-      "severity": "MEDIUM (5.5)",
-      "description": "Acrobat Reader is affected by a NULL Pointer Dereference vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140213",
-      "published": "2026-12-08T23:18:28.553",
-      "severity": "MEDIUM (5.5)",
-      "description": "Acrobat Reader is affected by an out-of-bounds read vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140214",
-      "published": "2026-12-08T23:18:28.713",
-      "severity": "MEDIUM (5.5)",
-      "description": "Acrobat Reader is affected by a Heap-based Buffer Overflow vulnerability that could lead to application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victim must open a malicious file."
-    },
-    {
-      "id": "CVE-2026-140215",
-      "published": "2026-12-08T23:18:28.880",
-      "severity": "HIGH (7.8)",
-      "description": "Acrobat Reader is affected by an Uncontrolled Search Path Element vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction."
-    },
-    {
-      "id": "CVE-2026-146838",
-      "published": "2026-12-08T23:18:29.590",
-      "severity": "HIGH (7.4)",
-      "description": "MB_CUR_MAX is incorrectly set to 1 for the CP1255 character set, due to which calling wcrtomb or wcsrtombs with an input encoded this charset in the GNU C Library version 2.0 to 2.44 may result in a buffer overflow when the output buffer is calculated using MB_CUR_MAX.\n\nThis character set is only used by the yi_US locale.  The CP1258 character set also has the same issue, but is not supported by any locale."
-    },
-    {
-      "id": "CVE-2026-147375",
-      "published": "2026-12-08T23:18:29.950",
-      "severity": "MEDIUM (6.3)",
-      "description": "A flaw has been found in oblien OpenShip up to 0.9.12. Affected by this issue is the function roleAllowsResourceType of the file packages/platform/src/authorization.ts of the component Authorization Engine. Executing a manipulation can lead to incorrect authorization. The attack can be executed remotely. The exploit has been published and may be used. Upgrading to version 1.0.0 can resolve this issue. This patch is called e7c4fcf32221dd369a34d59184bb33959f526ee5. The affected component should be upgraded."
-    },
-    {
-      "id": "CVE-2026-147376",
-      "published": "2026-12-08T23:18:30.257",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability has been found in dmellok tesserae up to 0.513.0. This affects the function _claim_device_by_mac of the file app/rest_api.py of the component REST API Device Discovery. The manipulation of the argument mac leads to authentication bypass by spoofing. The attack can only be initiated within the local network. The exploit has been disclosed to the public and may be used. Upgrading to version 0.514.0 is able to mitigate this issue. The identifier of the patch is 783cc3a790015f7e5e4b4cc7bceebfacc7693b9f. It is suggested to upgrade the affected component."
-    },
-    {
-      "id": "CVE-2026-147377",
-      "published": "2026-12-08T23:18:30.550",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was found in dmellok tesserae up to 0.512.0. This vulnerability affects the function _fetch_via_urllib of the file plugins/news_rss/server.py of the component news_rss Widget. The manipulation of the argument url results in server-side request forgery. The attack may be performed from remote. The exploit has been made public and could be used. Upgrading to version 0.513.0 is able to resolve this issue. The patch is identified as 3b851f747b583f05ceeb9ffc6472dfa4e7d7a281. Upgrading the affected component is recommended."
-    },
-    {
-      "id": "CVE-2026-147378",
-      "published": "2026-12-08T23:18:30.810",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was determined in PHPGurukul Online Library Management System 1.0. This issue affects the function UPDATE_CATEGORY_DETAILS of the file olms/olms/adminviews.py of the component Admin Views. This manipulation causes missing authentication. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized."
-    },
-    {
-      "id": "CVE-2026-48400",
-      "published": "2026-12-08T23:18:31.083",
-      "severity": "MEDIUM (5.3)",
-      "description": "Adobe Experience Manager Forms JEE is affected by an Information Exposure vulnerability that could result in privilege escalation. An attacker could exploit this vulnerability to gain limited read access to sensitive information. Exploitation of this issue does not require user interaction."
-    },
-    {
-      "id": "CVE-2026-71359",
-      "published": "2026-12-08T23:18:31.250",
+      "id": "CVE-2026-77515",
+      "published": "2026-12-09T20:29:12.973",
       "severity": "MEDIUM (5.4)",
-      "description": "Adobe Experience Manager Forms JEE is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed."
+      "description": "Laravel Forum is a forum package for integration in Laravel projects. From 7.0.3 until 7.0.4 and 8.0.2, content submitted to a moderated category using the blade-tailwind preset is stored without sanitization and displayed without escaping in the moderator's Pending Approval queue. The views ui-presets/blade-tailwind/views/post/pending-approval.blade.php and ui-presets/blade-tailwind/views/thread/pending-approval.blade.php render $post->content and $thread->firstPost->content directly instead of using the Forum::render() helper used by other package views. A regular user who can post in a category with requiresPostApproval() enabled can store JavaScript that executes in a moderator's browser when the moderator opens /pending-approval/posts or /pending-approval/threads to review the submission. For existing deployments using previously published blade-tailwind views, updating the dependency alone is insufficient; the affected approval views must also be republished with replacement or manually updated. This issue is fixed in versions 7.0.4 and 8.0.2."
+    },
+    {
+      "id": "CVE-2026-77623",
+      "published": "2026-12-09T20:29:13.557",
+      "severity": "N/A",
+      "description": "Kargo manages and automates the promotion of software artifacts. From 0.1.0 until 1.9.10, 1.10.9, 1.11.12, and 1.12.0, the generic POST /v1beta1/resources and PUT /v1beta1/resources creation and upsert endpoints, including legacy gRPC counterparts backing kargo create -f and kargo apply -f, enforce standard create permission on Promotion resources without checking the custom promote permission on the target Stage. An authenticated user permitted to create Promotions in a Project can submit a manifest targeting a Stage outside the user's permitted promotion targets, including when no Stage promotion permission was granted. The dedicated promotion endpoints were corrected separately under GHSA-5vvm-67pj-72g4, but the generic creation paths remained affected. The bypass is bounded to the Project where Promotion creation is permitted and does not grant cross-Project access. Otherwise legitimate Freight can pass promotion-policy gates and cause downstream deployment of incorrect artifact revisions, but the bypass does not permit arbitrary Freight content injection, disclose control-plane or downstream data, or introduce an independent resource-exhaustion capability. This issue is fixed in versions 1.9.10, 1.10.9, 1.11.12, and 1.12.0."
+    },
+    {
+      "id": "CVE-2026-77624",
+      "published": "2026-12-09T20:29:13.823",
+      "severity": "N/A",
+      "description": "Kargo manages and automates the promotion of software artifacts. From 0.1.0 until 1.9.10, 1.10.9, 1.11.12, and 1.12.0, the generic POST /v1beta1/resources and PUT /v1beta1/resources endpoints and legacy gRPC equivalents backing kargo create -f and kargo apply -f check only coarse resource-kind create or update permission, then write Kubernetes RBAC resources using the Kargo API server's broadly privileged credentials. Kubernetes escalation prevention consequently evaluates the server identity rather than the requester, and the dedicated Role-management checks introduced for GHSA-wp4p-hr79-q4g8 are not reached. An authenticated user with custom delegated RBAC-management rights can create or replace Role rules granting unavailable permissions, create or update a RoleBinding referring to a more powerful Role or ClusterRole, or create or update ServiceAccount OIDC claim annotations matching rbac.kargo.akuity.io/claim.* to map identities onto an already privileged account. The generic path does not require the resources to carry Kargo's manageable annotation. Project-scoped delegation permits Project-administrator access, including Secrets and credentials, but does not by itself grant cross-Project access. Exposed Git, container-registry or Helm-registry credentials can extend the impact to external systems. The same generic paths accept cluster-scoped ClusterRole and ClusterRoleBinding resources and claim mappings onto cluster-bound ServiceAccounts, allowing cluster-wide escalation only when cluster-scoped RBAC-management rights were granted outside Kargo; Kargo's role model never grants those rights. Default non-admin roles lack the required RBAC-management permissions and are unaffected. This issue is fixed in versions 1.9.10, 1.10.9, 1.11.12, and 1.12.0."
+    },
+    {
+      "id": "CVE-2026-81191",
+      "published": "2026-12-09T20:29:25.803",
+      "severity": "HIGH (7.5)",
+      "description": "Micronaut gRPC provides integration between Micronaut and gRPC. From 4.11.0 to before 4.13.0 and 5.0.1, the JSON-to-gRPC proxy in the protobuff-json-support module collects server-streaming responses in memory without any limit on message count or size before returning the HTTP response. GrpcProxyController exposes POST /{serviceName}/{methodName} under the configurable grpc-json path and forwards the caller-selected service, method, and JSON body to GrpcProxyService. GrpcProxyService appends every streamed message to a list, converts each message to a second list of JSON strings, and joins them into one JSON array. The proxy path performs no authentication, authorization, or quota checks before these allocations. A remote unauthenticated attacker who can reach an exposed proxy and invoke a method that emits many or large streaming messages can exhaust the JVM heap and cause a denial of service. This issue is fixed in versions 4.13.0 and 5.0.1."
+    },
+    {
+      "id": "CVE-2026-81329",
+      "published": "2026-12-09T20:29:26.620",
+      "severity": "N/A",
+      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
+    },
+    {
+      "id": "CVE-2026-81502",
+      "published": "2026-12-09T20:29:30.477",
+      "severity": "MEDIUM (6.5)",
+      "description": "4gaBoards is a boards system for realtime project management. Prior to 3.3.13, authenticated multipart uploads use maxBytes: null at POST /api/users/:id/avatar in server/api/controllers/users/update-avatar.js, POST /api/projects/:id/background-image in server/api/controllers/projects/update-background-image.js, POST /api/cards/:cardId/attachments in server/api/controllers/attachments/create.js, and POST /api/projects/:projectId/boards with importType in server/api/controllers/boards/create.js. Missing application-level size limits allow arbitrarily large bodies to consume temporary upload space and private attachment storage. Any logged-in user can reach the avatar upload, a card editor can store attachments without administrator privileges, and a project manager can submit an unbounded board-import archive before validation or extraction. Default local registration can allow an attacker to obtain the required account unless registration is disabled. server/api/helpers/attachments/process-uploaded-file.js copies uploaded files into private storage without size enforcement. The avatar and background helpers server/api/helpers/users/process-uploaded-avatar-file.js and server/api/helpers/projects/process-uploaded-background-image-file.js pass accepted files to sharp, making large or crafted images a potential CPU and memory exhaustion source as well. Rejecting a non-image after accepting the body does not prevent disk exhaustion, and the resulting resource consumption can make the instance unavailable. This issue is fixed in version 3.3.13."
+    },
+    {
+      "id": "CVE-2026-81510",
+      "published": "2026-12-09T20:29:30.677",
+      "severity": "HIGH (8.0)",
+      "description": "Tiny Tiny RSS is a free, flexible, open-source, web-based news feed reader and aggregator. Prior to 20260715-174933, an untrusted feed item can execute JavaScript in the authenticated application origin when the victim enables af_youtube_embed and opens the item. In classes/Sanitizer.php, iframe_whitelisted() accepts a frame's src host using the YouTube whitelist in plugins/af_youtube_embed/init.php, then grants allow-scripts and allow-same-origin sandbox permissions while the attribute filter retains feed-controlled srcdoc. The browser prefers the supplied srcdoc document over the whitelisted source URL, enabling attacker-controlled markup to run with the authenticated origin's authority. The output of Sanitizer::sanitize is inserted by js/Article.js during ordinary article rendering without a later filter removing srcdoc. Earlier iframe sandbox changes did not remove this attribute. Script execution can disclose the ttrss_sid session cookie or perform actions available to the victim account. This issue is fixed in build 20260715-174933."
+    },
+    {
+      "id": "CVE-2026-81512",
+      "published": "2026-12-09T20:29:30.880",
+      "severity": "MEDIUM (6.7)",
+      "description": "Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, the --webhook listener passes a push event's repository.clone_url without URL-scheme validation through sync_one_repo to _ensure_local_mirror in src/holocron/mirror.py, where the value is used by git clone. An attacker able to supply a crafted accepted webhook can select Git's ext:: transport to execute arbitrary commands on the host. A leading hyphen in the clone URL also permits Git argument injection. The affected Docker image runs as root, making command execution occur as root inside the container. This issue is fixed in version 1.4.1."
+    },
+    {
+      "id": "CVE-2026-81513",
+      "published": "2026-12-09T20:29:31.093",
+      "severity": "MEDIUM (4.9)",
+      "description": "Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, a crafted repository.name received in --webhook mode is used without validation as a filesystem path component by os.path.join in src/holocron/mirror.py. A name containing parent-directory traversal or an absolute path escapes the configured storage directory and causes Git to write a mirror, and optionally a sidecar checkout of attacker-controlled repository content, to an attacker-chosen location. An attacker able to supply such an accepted webhook can write controlled files outside the intended storage directory. Writing to a sensitive writable location, such as a startup-script location, cron directory, or served web root, can lead to code execution. This issue is fixed in version 1.4.1."
+    },
+    {
+      "id": "CVE-2026-81514",
+      "published": "2026-12-09T20:29:31.290",
+      "severity": "MEDIUM (4.9)",
+      "description": "Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, GitHubProvider.get_remote_url in src/holocron/providers/github.py inserts the configured GitHub OAuth token into a repository's clone_url without verifying the destination host. In --webhook mode, an attacker able to supply a crafted accepted webhook can direct an HTTPS clone URL to an attacker-controlled server, causing the configured GITHUB_TOKEN to be sent to that server as a clone credential. The exposed token can be a repository-scoped personal access token granting read and write access to private repositories, depending on the configured token's permissions. This issue is fixed in version 1.4.1."
+    },
+    {
+      "id": "CVE-2026-81857",
+      "published": "2026-12-09T20:29:31.487",
+      "severity": "HIGH (7.5)",
+      "description": "A denial of service vulnerability was discovered in the S7 protocol parsing functionality due to insufficient validation of the item counts declared in a request. An unauthenticated attacker who can inject traffic on a monitored network segment can send a single crafted S7 request that makes the traffic analysis engine allocate an excessive amount of memory, which is retained until the engine is restarted. Repeated requests can exhaust the appliance memory and disrupt traffic analysis."
+    },
+    {
+      "id": "CVE-2026-82366",
+      "published": "2026-12-09T20:29:34.193",
+      "severity": "HIGH (7.8)",
+      "description": "An incorrect permission assignment vulnerability was discovered in the Linux container deployment of Guardian/CMC, where internal service accounts were granted unrestricted sudo rights on a scheduling utility. A local attacker who controls one of the affected service accounts can leverage the unrestricted sudo grant to execute arbitrary commands as root and fully compromise the container."
+    },
+    {
+      "id": "CVE-2026-82400",
+      "published": "2026-12-09T20:29:34.393",
+      "severity": "HIGH (8.1)",
+      "description": "OpenA2A AIM provides cryptographic identity, capability authorization, and audit trails for AI agents. From 1.0.0 to before 1.0.3, the verifyDelegation and verifyDelegationChain functions in the @opena2a/aim-sdk npm package checked a delegation's Ed25519 signature, delegator identity binding, and scope narrowing. They did not evaluate the signed createdAt and expiresAt validity window. As a result, expired delegations still verified as valid, and a chain could validate a child delegation after the parent delegation had expired. An actor holding a previously legitimate but expired delegation could keep passing verification indefinitely in applications that use these functions to authorize agent-to-agent actions. This issue is fixed in version 1.0.3."
+    },
+    {
+      "id": "CVE-2026-82687",
+      "published": "2026-12-09T20:29:34.573",
+      "severity": "HIGH (7.5)",
+      "description": "A denial of service vulnerability was discovered in the MMS protocol parsing functionality due to insufficient validation of the decoded protocol elements. An unauthenticated attacker who can inject traffic on a monitored network segment can send a single specifically crafted MMS message and crash the traffic analysis engine. The engine restarts automatically, but repeated packets can keep the sensor blind to network traffic."
+    },
+    {
+      "id": "CVE-2026-82711",
+      "published": "2026-12-09T20:29:34.783",
+      "severity": "HIGH (7.5)",
+      "description": "A denial of service vulnerability was discovered in the DeltaV protocol parsing functionality due to insufficient validation of the parameter table carried in a response message. An unauthenticated attacker who can inject traffic on a monitored network segment can send a single crafted UDP datagram and crash the traffic analysis engine. The engine restarts automatically, but repeated datagrams can keep the sensor blind to network traffic."
+    },
+    {
+      "id": "CVE-2026-83552",
+      "published": "2026-12-09T20:29:38.077",
+      "severity": "N/A",
+      "description": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate."
+    },
+    {
+      "id": "CVE-2026-83553",
+      "published": "2026-12-09T20:29:38.143",
+      "severity": "N/A",
+      "description": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate."
+    },
+    {
+      "id": "CVE-2026-83554",
+      "published": "2026-12-09T20:29:38.203",
+      "severity": "N/A",
+      "description": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate."
     }
   ]
 }
