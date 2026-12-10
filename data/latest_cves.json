@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-09T20:30:10.730674+00:00",
+  "updated_at": "2026-12-10T09:20:51.056189+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-77513",
-      "published": "2026-12-09T20:29:12.687",
+      "id": "CVE-2026-129476",
+      "published": "2026-12-10T09:17:34.743",
       "severity": "N/A",
-      "description": "Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, POST /api/invitations in backend/src/modules/invitations/invitations.controller.ts and createInvitation in backend/src/modules/invitations/invitations.service.ts do not authorize the inviter's membership or administrative role in the target organizationId, workspaceId, or projectId. The controller relies on JwtAuthGuard without RolesGuard, and backend/src/modules/invitations/dto/create-invitation.dto.ts accepts role as an uncapped string. Any authenticated low-privilege user who knows a target scope UUID can invite the same account's email address with OWNER privileges and accept through PATCH /:token/accept. The acceptInvitation method applies the requested role and invokes OrganizationMembersService.create without requestUserId, bypassing its permission checks; inviting the attacker's own email satisfies the email-match check. When the invitee is already an organization member, addExistingOrgMemberDirectly instead creates the requested workspace or project membership synchronously, also without authorizing the inviter. Invitation creation requires NODE_ENV=development or SMTP configured with SMTP_HOST, SMTP_USER, and SMTP_PASS through database settings or the environment. No victim interaction is needed, and the resulting OWNER membership permits cross-tenant access to data, role changes, and member removal. This issue is fixed in version 0.1.1."
+      "description": "An authentication bypass vulnerability in Avaya Aura® Device Services may enable unauthorized issuance of a token for a specific Keycloak client."
     },
     {
-      "id": "CVE-2026-77514",
-      "published": "2026-12-09T20:29:12.807",
+      "id": "CVE-2026-129842",
+      "published": "2026-12-10T09:17:34.917",
+      "severity": "CRITICAL (9.8)",
+      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01."
+    },
+    {
+      "id": "CVE-2026-141195",
+      "published": "2026-12-10T09:17:35.580",
+      "severity": "HIGH (7.5)",
+      "description": "The viewer inserts the file name from server file-transfer packets into a\nlocal path without any check. A hostile or compromised TightGate server writes files to arbitrary paths on the workstation, for example .bashrc, which leads to command execution as the user."
+    },
+    {
+      "id": "CVE-2026-141196",
+      "published": "2026-12-10T09:17:35.790",
+      "severity": "HIGH (7.6)",
+      "description": "The viewer sends the user's standing PulseAudio cookie to\nthe server, also with sound disabled, and tunnels server bytes unchecked into the local sound daemon. A hostile or compromised TightGate server holds an authenticated PulseAudio session on the workstation."
+    },
+    {
+      "id": "CVE-2026-145923",
+      "published": "2026-12-10T09:17:35.967",
+      "severity": "N/A",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/events: take xenbus device reference for events\n\nA concurrent spurious event for a device which is just being torn down\nmight access the already freed per-device data when incrementing the\nspurious event counter.\n\nIn order to avoid UAF, take a device reference when allocating a xenbus\nevent and put the reference only when freeing the event.\n\nThis is part of XSA-544."
+    },
+    {
+      "id": "CVE-2026-145924",
+      "published": "2026-12-10T09:17:36.080",
+      "severity": "N/A",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/pciback: fix config space access validation\n\nThe validation of config space accesses regarding especially the offset\nof the access is broken, as the offset should be within the config\nspace page, but it is checked to only be properly aligned.\n\nThis is XSA-545."
+    },
+    {
+      "id": "CVE-2026-145925",
+      "published": "2026-12-10T09:17:36.183",
+      "severity": "N/A",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: serialise multicast filter list updates across queues\n\nThe frontend adds and removes multicast filter addresses with\nXEN_NETIF_EXTRA_TYPE_MCAST_ADD/DEL extra info segments, which it can\nsend on any of its transmit queues. xenvif_tx_build_gops() handles them\nby calling xenvif_mcast_add() and xenvif_mcast_del(). These update the\nper-vif fe_mcast_addr list and fe_mcast_count without a lock, based on\nthe assumption that they \"are only ever invoked from NAPI poll\".\n\nWith a multi-queue frontend, each queue has its own NAPI instance, and\nthe polls of different queues can run at the same time on different\nCPUs. Two queues can then update the shared list concurrently: two\ndeletions of the same address can both unlink the entry and queue it\nfor kfree_rcu(), concurrent additions and deletions can corrupt the\nlist, and several concurrent additions can all pass the\nXEN_NETBK_MCAST_MAX check.\n\nSerialise the updates with a per-vif spinlock. xenvif_mcast_match()\nstill walks the list under RCU. Both update functions only run from\nNAPI poll, so a plain spin_lock() is sufficient.\n\nThis is XSA-546."
+    },
+    {
+      "id": "CVE-2026-145926",
+      "published": "2026-12-10T09:17:36.290",
+      "severity": "N/A",
+      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: reset the hash configuration when the control ring goes away\n\nThe hash configuration (algorithm, hash types, key and mapping size) is\nset up by the frontend through the control ring, but it is kept when the\ncontrol ring is disconnected. xenvif_disconnect_ctrl() only flushes the\nhash cache, and only if a control ring was connected.\n\nWhether to provide a control ring is up to the frontend on every\nconnection: connect_ctrl_ring() simply skips it when the frontend has\nnot published \"ctrl-ring-ref\". If the frontend connects again without a\ncontrol ring and with more than one queue, xenvif_select_queue() keeps\nhashing packets with the old algorithm and hash types and populates the\nhash cache. Nothing flushes the cache when that connection goes away,\nbecause there is no control ring. When the frontend later connects with\na control ring again, xenvif_init_hash() finds a non-empty cache and\nhits BUG_ON(vif->hash.cache.count).\n\nThe configuration has outlived the control ring since the control\nprotocol was added. Commit c0fcded2e687 (\"xen-netback: only\ndeinitialized hash if it was initialized\") made the flush conditional on\na connected control ring, and commit a2288d4e3559 (\"xen-netback: don't\npopulate the hash cache on XenBus disconnect\") added the BUG_ON() that\nnow fires. With the stale algorithm, the backend also keeps passing hash\nvalues to a frontend that has not enabled hashing on the new connection.\n\nReset the hash configuration in xenvif_deinit_hash(), right after the\ncache has been flushed. In xenvif_disconnect_ctrl(), unbind the control\ninterrupt before calling xenvif_deinit_hash(), so that no control\nrequest still being handled can set the configuration again. A\nconnection without a control ring then no longer hashes packets into\nthe cache, and the cache is empty when the next control ring is\nconnected.\n\nThis is XSA-547."
+    },
+    {
+      "id": "CVE-2026-146709",
+      "published": "2026-12-10T09:17:36.400",
+      "severity": "HIGH (7.5)",
+      "description": "A flaw was found in librelp. An attacker on the network can bypass peer authentication to inject forged log entries or intercept sensitive log data. This issue occurs when Transport Layer Security (TLS) is configured with a list of permitted peers but no authentication mode is explicitly set, causing the system to accept unverified anonymous connections. An attacker can exploit this weakness to impersonate trusted log senders or receivers operating over the Reliable Event Logging Protocol (RELP)."
+    },
+    {
+      "id": "CVE-2026-146710",
+      "published": "2026-12-10T09:17:36.597",
+      "severity": "MEDIUM (5.3)",
+      "description": "This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section."
+    },
+    {
+      "id": "CVE-2026-146711",
+      "published": "2026-12-10T09:17:36.793",
+      "severity": "MEDIUM (5.3)",
+      "description": "This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section."
+    },
+    {
+      "id": "CVE-2026-147301",
+      "published": "2026-12-10T09:17:37.143",
       "severity": "MEDIUM (6.5)",
-      "description": "Taskosaur is an open source project management platform with conversational AI for task execution in-app. Prior to 0.1.1, GET /notifications/user/:userId/organization/:orgId in backend/src/modules/notifications/notifications.controller.ts does not verify that the path userId matches the authenticated caller. The getNotificationsByUserAndOrganization method forwards the selected identity to backend/src/modules/notifications/notifications.service.ts, which queries notifications using userId and organizationId without establishing caller ownership. An authenticated organization member who knows a co-member's UUID can therefore read that member's full notification feed within the same organization. The required identifiers are available through normal organization membership information without brute force. The disclosed feed includes task-assignment titles, comment content or context, status-change messages, and actionUrl values identifying private tasks and projects. The issue affects confidentiality only and does not modify or delete data. This issue is fixed in version 0.1.1."
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WordLift Srl WordLift wordlift allows Stored XSS.This issue affects WordLift: from n/a before 3.54.19."
     },
     {
-      "id": "CVE-2026-77515",
-      "published": "2026-12-09T20:29:12.973",
-      "severity": "MEDIUM (5.4)",
-      "description": "Laravel Forum is a forum package for integration in Laravel projects. From 7.0.3 until 7.0.4 and 8.0.2, content submitted to a moderated category using the blade-tailwind preset is stored without sanitization and displayed without escaping in the moderator's Pending Approval queue. The views ui-presets/blade-tailwind/views/post/pending-approval.blade.php and ui-presets/blade-tailwind/views/thread/pending-approval.blade.php render $post->content and $thread->firstPost->content directly instead of using the Forum::render() helper used by other package views. A regular user who can post in a category with requiresPostApproval() enabled can store JavaScript that executes in a moderator's browser when the moderator opens /pending-approval/posts or /pending-approval/threads to review the submission. For existing deployments using previously published blade-tailwind views, updating the dependency alone is insufficient; the affected approval views must also be republished with replacement or manually updated. This issue is fixed in versions 7.0.4 and 8.0.2."
+      "id": "CVE-2026-147725",
+      "published": "2026-12-10T09:17:37.323",
+      "severity": "MEDIUM (5.9)",
+      "description": "A flaw was found in the TFTP client. The client fails to validate the source network address or Transfer Identifier (TID) of incoming User Datagram Protocol (UDP) packets during an active transfer. An unauthenticated remote attacker can exploit this issue by sending forged packets to the client's active transfer port. Successful exploitation allows the attacker to corrupt transferred file contents or disrupt the transfer session."
     },
     {
-      "id": "CVE-2026-77623",
-      "published": "2026-12-09T20:29:13.557",
-      "severity": "N/A",
-      "description": "Kargo manages and automates the promotion of software artifacts. From 0.1.0 until 1.9.10, 1.10.9, 1.11.12, and 1.12.0, the generic POST /v1beta1/resources and PUT /v1beta1/resources creation and upsert endpoints, including legacy gRPC counterparts backing kargo create -f and kargo apply -f, enforce standard create permission on Promotion resources without checking the custom promote permission on the target Stage. An authenticated user permitted to create Promotions in a Project can submit a manifest targeting a Stage outside the user's permitted promotion targets, including when no Stage promotion permission was granted. The dedicated promotion endpoints were corrected separately under GHSA-5vvm-67pj-72g4, but the generic creation paths remained affected. The bypass is bounded to the Project where Promotion creation is permitted and does not grant cross-Project access. Otherwise legitimate Freight can pass promotion-policy gates and cause downstream deployment of incorrect artifact revisions, but the bypass does not permit arbitrary Freight content injection, disclose control-plane or downstream data, or introduce an independent resource-exhaustion capability. This issue is fixed in versions 1.9.10, 1.10.9, 1.11.12, and 1.12.0."
+      "id": "CVE-2026-148635",
+      "published": "2026-12-10T09:17:37.523",
+      "severity": "MEDIUM (4.3)",
+      "description": "Missing Authorization vulnerability in Webdeclic WPMasterToolKit wpmastertoolkit allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPMasterToolKit: from n/a before 2.26.4."
     },
     {
-      "id": "CVE-2026-77624",
-      "published": "2026-12-09T20:29:13.823",
-      "severity": "N/A",
-      "description": "Kargo manages and automates the promotion of software artifacts. From 0.1.0 until 1.9.10, 1.10.9, 1.11.12, and 1.12.0, the generic POST /v1beta1/resources and PUT /v1beta1/resources endpoints and legacy gRPC equivalents backing kargo create -f and kargo apply -f check only coarse resource-kind create or update permission, then write Kubernetes RBAC resources using the Kargo API server's broadly privileged credentials. Kubernetes escalation prevention consequently evaluates the server identity rather than the requester, and the dedicated Role-management checks introduced for GHSA-wp4p-hr79-q4g8 are not reached. An authenticated user with custom delegated RBAC-management rights can create or replace Role rules granting unavailable permissions, create or update a RoleBinding referring to a more powerful Role or ClusterRole, or create or update ServiceAccount OIDC claim annotations matching rbac.kargo.akuity.io/claim.* to map identities onto an already privileged account. The generic path does not require the resources to carry Kargo's manageable annotation. Project-scoped delegation permits Project-administrator access, including Secrets and credentials, but does not by itself grant cross-Project access. Exposed Git, container-registry or Helm-registry credentials can extend the impact to external systems. The same generic paths accept cluster-scoped ClusterRole and ClusterRoleBinding resources and claim mappings onto cluster-bound ServiceAccounts, allowing cluster-wide escalation only when cluster-scoped RBAC-management rights were granted outside Kargo; Kargo's role model never grants those rights. Default non-admin roles lack the required RBAC-management permissions and are unaffected. This issue is fixed in versions 1.9.10, 1.10.9, 1.11.12, and 1.12.0."
+      "id": "CVE-2026-148656",
+      "published": "2026-12-10T09:17:37.710",
+      "severity": "MEDIUM (5.3)",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Code Injection.This issue affects Salon booking system: from n/a before 10.31.20."
     },
     {
-      "id": "CVE-2026-81191",
-      "published": "2026-12-09T20:29:25.803",
-      "severity": "HIGH (7.5)",
-      "description": "Micronaut gRPC provides integration between Micronaut and gRPC. From 4.11.0 to before 4.13.0 and 5.0.1, the JSON-to-gRPC proxy in the protobuff-json-support module collects server-streaming responses in memory without any limit on message count or size before returning the HTTP response. GrpcProxyController exposes POST /{serviceName}/{methodName} under the configurable grpc-json path and forwards the caller-selected service, method, and JSON body to GrpcProxyService. GrpcProxyService appends every streamed message to a list, converts each message to a second list of JSON strings, and joins them into one JSON array. The proxy path performs no authentication, authorization, or quota checks before these allocations. A remote unauthenticated attacker who can reach an exposed proxy and invoke a method that emits many or large streaming messages can exhaust the JVM heap and cause a denial of service. This issue is fixed in versions 4.13.0 and 5.0.1."
+      "id": "CVE-2026-148660",
+      "published": "2026-12-10T09:17:37.893",
+      "severity": "MEDIUM (5.3)",
+      "description": "Missing Authorization vulnerability in 10up Simple Podcasting simple-podcasting allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Simple Podcasting: from n/a before 2.2.0."
     },
     {
-      "id": "CVE-2026-81329",
-      "published": "2026-12-09T20:29:26.620",
-      "severity": "N/A",
-      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
-    },
-    {
-      "id": "CVE-2026-81502",
-      "published": "2026-12-09T20:29:30.477",
+      "id": "CVE-2026-148663",
+      "published": "2026-12-10T09:17:38.073",
       "severity": "MEDIUM (6.5)",
-      "description": "4gaBoards is a boards system for realtime project management. Prior to 3.3.13, authenticated multipart uploads use maxBytes: null at POST /api/users/:id/avatar in server/api/controllers/users/update-avatar.js, POST /api/projects/:id/background-image in server/api/controllers/projects/update-background-image.js, POST /api/cards/:cardId/attachments in server/api/controllers/attachments/create.js, and POST /api/projects/:projectId/boards with importType in server/api/controllers/boards/create.js. Missing application-level size limits allow arbitrarily large bodies to consume temporary upload space and private attachment storage. Any logged-in user can reach the avatar upload, a card editor can store attachments without administrator privileges, and a project manager can submit an unbounded board-import archive before validation or extraction. Default local registration can allow an attacker to obtain the required account unless registration is disabled. server/api/helpers/attachments/process-uploaded-file.js copies uploaded files into private storage without size enforcement. The avatar and background helpers server/api/helpers/users/process-uploaded-avatar-file.js and server/api/helpers/projects/process-uploaded-background-image-file.js pass accepted files to sharp, making large or crafted images a potential CPU and memory exhaustion source as well. Rejecting a non-image after accepting the body does not prevent disk exhaustion, and the resulting resource consumption can make the instance unavailable. This issue is fixed in version 3.3.13."
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Speedo Team Members wps-team allows Stored XSS.This issue affects Team Members: from n/a before 4.2.4."
     },
     {
-      "id": "CVE-2026-81510",
-      "published": "2026-12-09T20:29:30.677",
-      "severity": "HIGH (8.0)",
-      "description": "Tiny Tiny RSS is a free, flexible, open-source, web-based news feed reader and aggregator. Prior to 20260715-174933, an untrusted feed item can execute JavaScript in the authenticated application origin when the victim enables af_youtube_embed and opens the item. In classes/Sanitizer.php, iframe_whitelisted() accepts a frame's src host using the YouTube whitelist in plugins/af_youtube_embed/init.php, then grants allow-scripts and allow-same-origin sandbox permissions while the attribute filter retains feed-controlled srcdoc. The browser prefers the supplied srcdoc document over the whitelisted source URL, enabling attacker-controlled markup to run with the authenticated origin's authority. The output of Sanitizer::sanitize is inserted by js/Article.js during ordinary article rendering without a later filter removing srcdoc. Earlier iframe sandbox changes did not remove this attribute. Script execution can disclose the ttrss_sid session cookie or perform actions available to the victim account. This issue is fixed in build 20260715-174933."
+      "id": "CVE-2026-148842",
+      "published": "2026-12-10T09:17:38.257",
+      "severity": "MEDIUM (5.3)",
+      "description": "A flaw was found in the client policy engine of Keycloak, an open-source identity and access management solution. When multiple client policies are configured to apply to the same request, a subsequent policy that changes the authentication flow may incorrectly retain the Level of Assurance (LoA) value from a previous policy. This can allow an attacker with a users password to bypass multi-factor authentication requirements and receive a token that falsely claims a higher level of security was used."
     },
     {
-      "id": "CVE-2026-81512",
-      "published": "2026-12-09T20:29:30.880",
-      "severity": "MEDIUM (6.7)",
-      "description": "Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, the --webhook listener passes a push event's repository.clone_url without URL-scheme validation through sync_one_repo to _ensure_local_mirror in src/holocron/mirror.py, where the value is used by git clone. An attacker able to supply a crafted accepted webhook can select Git's ext:: transport to execute arbitrary commands on the host. A leading hyphen in the clone URL also permits Git argument injection. The affected Docker image runs as root, making command execution occur as root inside the container. This issue is fixed in version 1.4.1."
+      "id": "CVE-2026-148844",
+      "published": "2026-12-10T09:17:38.440",
+      "severity": "MEDIUM (6.8)",
+      "description": "A flaw was found in the refresh token handling logic of keycloak-services, the core component of the Keycloak identity provider. The issue occurs when the system's refresh token reuse detection is bypassed because it only invalidates the client-level session while leaving the main user SSO session active. This allows an attacker with a stolen token to continue accessing the user's account if the victim's browser automatically re-authenticates."
     },
     {
-      "id": "CVE-2026-81513",
-      "published": "2026-12-09T20:29:31.093",
-      "severity": "MEDIUM (4.9)",
-      "description": "Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, a crafted repository.name received in --webhook mode is used without validation as a filesystem path component by os.path.join in src/holocron/mirror.py. A name containing parent-directory traversal or an absolute path escapes the configured storage directory and causes Git to write a mirror, and optionally a sidecar checkout of attacker-controlled repository content, to an attacker-chosen location. An attacker able to supply such an accepted webhook can write controlled files outside the intended storage directory. Writing to a sensitive writable location, such as a startup-script location, cron directory, or served web root, can lead to code execution. This issue is fixed in version 1.4.1."
-    },
-    {
-      "id": "CVE-2026-81514",
-      "published": "2026-12-09T20:29:31.290",
-      "severity": "MEDIUM (4.9)",
-      "description": "Holocron is a tool for syncing GitHub repositories to GitLab. Prior to 1.4.1, GitHubProvider.get_remote_url in src/holocron/providers/github.py inserts the configured GitHub OAuth token into a repository's clone_url without verifying the destination host. In --webhook mode, an attacker able to supply a crafted accepted webhook can direct an HTTPS clone URL to an attacker-controlled server, causing the configured GITHUB_TOKEN to be sent to that server as a clone credential. The exposed token can be a repository-scoped personal access token granting read and write access to private repositories, depending on the configured token's permissions. This issue is fixed in version 1.4.1."
-    },
-    {
-      "id": "CVE-2026-81857",
-      "published": "2026-12-09T20:29:31.487",
-      "severity": "HIGH (7.5)",
-      "description": "A denial of service vulnerability was discovered in the S7 protocol parsing functionality due to insufficient validation of the item counts declared in a request. An unauthenticated attacker who can inject traffic on a monitored network segment can send a single crafted S7 request that makes the traffic analysis engine allocate an excessive amount of memory, which is retained until the engine is restarted. Repeated requests can exhaust the appliance memory and disrupt traffic analysis."
-    },
-    {
-      "id": "CVE-2026-82366",
-      "published": "2026-12-09T20:29:34.193",
-      "severity": "HIGH (7.8)",
-      "description": "An incorrect permission assignment vulnerability was discovered in the Linux container deployment of Guardian/CMC, where internal service accounts were granted unrestricted sudo rights on a scheduling utility. A local attacker who controls one of the affected service accounts can leverage the unrestricted sudo grant to execute arbitrary commands as root and fully compromise the container."
-    },
-    {
-      "id": "CVE-2026-82400",
-      "published": "2026-12-09T20:29:34.393",
-      "severity": "HIGH (8.1)",
-      "description": "OpenA2A AIM provides cryptographic identity, capability authorization, and audit trails for AI agents. From 1.0.0 to before 1.0.3, the verifyDelegation and verifyDelegationChain functions in the @opena2a/aim-sdk npm package checked a delegation's Ed25519 signature, delegator identity binding, and scope narrowing. They did not evaluate the signed createdAt and expiresAt validity window. As a result, expired delegations still verified as valid, and a chain could validate a child delegation after the parent delegation had expired. An actor holding a previously legitimate but expired delegation could keep passing verification indefinitely in applications that use these functions to authorize agent-to-agent actions. This issue is fixed in version 1.0.3."
-    },
-    {
-      "id": "CVE-2026-82687",
-      "published": "2026-12-09T20:29:34.573",
-      "severity": "HIGH (7.5)",
-      "description": "A denial of service vulnerability was discovered in the MMS protocol parsing functionality due to insufficient validation of the decoded protocol elements. An unauthenticated attacker who can inject traffic on a monitored network segment can send a single specifically crafted MMS message and crash the traffic analysis engine. The engine restarts automatically, but repeated packets can keep the sensor blind to network traffic."
-    },
-    {
-      "id": "CVE-2026-82711",
-      "published": "2026-12-09T20:29:34.783",
-      "severity": "HIGH (7.5)",
-      "description": "A denial of service vulnerability was discovered in the DeltaV protocol parsing functionality due to insufficient validation of the parameter table carried in a response message. An unauthenticated attacker who can inject traffic on a monitored network segment can send a single crafted UDP datagram and crash the traffic analysis engine. The engine restarts automatically, but repeated datagrams can keep the sensor blind to network traffic."
-    },
-    {
-      "id": "CVE-2026-83552",
-      "published": "2026-12-09T20:29:38.077",
-      "severity": "N/A",
-      "description": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate."
-    },
-    {
-      "id": "CVE-2026-83553",
-      "published": "2026-12-09T20:29:38.143",
-      "severity": "N/A",
-      "description": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate."
-    },
-    {
-      "id": "CVE-2026-83554",
-      "published": "2026-12-09T20:29:38.203",
-      "severity": "N/A",
-      "description": "Rejected reason: Automated static analysis finding rejected during triage due to a low true-positive rate."
+      "id": "CVE-2026-148848",
+      "published": "2026-12-10T09:17:38.623",
+      "severity": "MEDIUM (4.2)",
+      "description": "A flaw was found in the Keycloak identity and access management server. The Minimum ACR Value setting, which is intended to enforce a specific level of authentication (such as multi-factor authentication) for a client, is not correctly checked when a login completes. If a user without a configured second factor logs in through a flow that skips the multi-factor step, Keycloak incorrectly allows the login to succeed at a lower security level. This could allow an attacker with a user's password to access applications that were intended to be protected by a higher level of security."
     }
   ]
 }
