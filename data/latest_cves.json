@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-11T05:42:02.093347+00:00",
+  "updated_at": "2026-12-11T23:11:45.033940+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-149759",
-      "published": "2026-12-11T03:20:23.703",
-      "severity": "HIGH (7.0)",
-      "description": "A flaw was found in the DVI backend of Evince. When decoding packed glyphs from a PK font, attacker-controlled run counts can overflow a signed integer and cause a heap out-of-bounds write. Opening a crafted DVI document with a crafted PK font available on the font search path can lead to a crash or arbitrary code execution."
-    },
-    {
-      "id": "CVE-2026-150016",
-      "published": "2026-12-11T03:20:25.260",
-      "severity": "MEDIUM (6.5)",
-      "description": "Teleport 17.2.0 before 19.0.0 buffers git push data without a size limit when auditing git commands sent through its Git proxy. The push command recorder in lib/srv/git/audit.go appends every write of the git-receive-pack stream to an in-memory buffer and only stops once a write ends with a flush-pkt. Writes are arbitrary chunks of the stream, so a client that sends the flush-pkt together with the start of the packfile, or sends a large amount of data before the flush-pkt, makes the recorder keep the whole push in memory. An authenticated user who is allowed to push through the Git proxy can exhaust the memory of the Teleport process."
-    },
-    {
-      "id": "CVE-2026-150017",
-      "published": "2026-12-11T03:20:25.450",
-      "severity": "MEDIUM (4.9)",
-      "description": "Teleport 15.0.0 before 19.0.0 does not enforce admin action MFA when GitHub, OIDC and SAML auth connectors are read with their secrets. With admin action MFA enabled, Teleport requires a fresh MFA check for sensitive operations such as reading certificate authority secrets, but the connector read endpoints in lib/auth/auth_with_roles.go return connectors including OIDC and GitHub client secrets and SAML signing keys without one. An attacker who holds an administrator's session or credentials, but not the administrator's MFA device, can read these secrets, for example with tctl get --with-secrets."
-    },
-    {
-      "id": "CVE-2026-150024",
-      "published": "2026-12-11T03:20:25.640",
-      "severity": "MEDIUM (4.8)",
-      "description": "Teleport 17.5.0 and later, including 19.0.2 and 18.11.14, keeps the hardware key agent's Unix socket and certificate in a fixed directory under the system temporary directory ($TMPDIR/.Teleport-PIV, which is /tmp/.Teleport-PIV when TMPDIR is unset) without checking who owns it. The agent creates the directory with os.MkdirAll, which accepts an existing directory, and writes cert.pem there without symlink protection, and Teleport clients trust the certificate they find in that directory. On a host where users share the temporary directory, a local user who creates the directory first can put their own socket and certificate there and intercept or block the victim's agent requests, or point cert.pem at another file so that the victim's agent overwrites it."
-    },
-    {
-      "id": "CVE-2026-150025",
-      "published": "2026-12-11T03:20:25.883",
-      "severity": "MEDIUM (6.5)",
-      "description": "Teleport 15.0.0 and later, including 19.0.2 and 18.11.14, does not bound the size of Teleport Desktop Protocol (TDP) messages that desktop clients send to the Proxy Service. The proxy decodes the legacy TDP messages a client sends (in 19.x, whenever the client does not request the newer TDPB protocol), and decodeRDPResponsePDU allocates a buffer of whatever 32-bit length the client declares. The desktop WebSocket is also read without a read limit. An authenticated user with access to a Windows desktop can make the proxy allocate and buffer arbitrarily large messages and exhaust its memory, affecting every user of that proxy."
-    },
-    {
-      "id": "CVE-2026-150026",
-      "published": "2026-12-11T03:20:26.123",
-      "severity": "MEDIUM (6.5)",
-      "description": "Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a size limit when a user joins a Kubernetes session. The session stream in lib/kube/proxy/streamproto/proto.go calls ReadMessage() on a gorilla/websocket connection with no read limit set, so each message is buffered whole in memory. An authenticated user who can join a Kubernetes session can send oversized messages and exhaust the memory of the Teleport process that serves Kubernetes access."
-    },
-    {
-      "id": "CVE-2026-150030",
-      "published": "2026-12-11T03:20:26.323",
-      "severity": "HIGH (7.6)",
-      "description": "Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that member was still part of the organization, and removing a member did not revoke the tokens they had approved.\n\nA member who was removed or disabled could therefore keep using a token they had approved, with administrator rights, to read, create, change and delete posts and other organization data. The OAuth applications feature is available on every installation."
-    },
-    {
-      "id": "CVE-2026-150031",
-      "published": "2026-12-11T03:20:26.510",
+      "id": "CVE-2026-149166",
+      "published": "2026-12-11T22:18:18.967",
       "severity": "MEDIUM (5.4)",
-      "description": "Postiz checks the content of directly uploaded media to make sure it is an image or a video. Media that Postiz downloaded from a URL, such as imported files, was saved through a different path that trusted the name and type the remote server gave and did not look at the content. A registered user could store an HTML or SVG file with script in the media library, served from the Postiz domain, and the script ran in the session of anyone who opened the file's link.\n\nThis affected installations using local storage, the default of the provided configuration. Self-registration is open unless DISABLE_REGISTRATION is set."
+      "description": "Apollo is a reliable configuration management system suitable for microservice configuration management scenarios. Prior to 2.5.3 and 3.0.0, the legacy Portal WebAPI endpoint POST /apps/{appId}/envs/{env}/clusters authorizes cluster creation using the URL path appId but creates the cluster using the appId in the request body's ClusterDTO through cluster.getAppId(). An authenticated Portal user with cluster creation permission in at least one application and knowledge of a target application's appId can submit inconsistent identifiers to create a persistent unauthorized cluster in the target application and occupy a cluster name. The issue does not itself disclose configuration values, grant target-application membership, or grant namespace permissions. The newer OpenAPI v1 create-cluster endpoint validates path and payload appId consistency and is not affected. Cleanup of unauthorized clusters may require an Apollo administrator. This issue is fixed in versions 2.5.3 and 3.0.0."
     },
     {
-      "id": "CVE-2026-150032",
-      "published": "2026-12-11T03:20:26.683",
+      "id": "CVE-2026-149916",
+      "published": "2026-12-11T22:18:19.610",
+      "severity": "HIGH (7.5)",
+      "description": "A remote, unauthenticated peer can cause an s2n-quic server built with the FIPS TLS provider feature to drop all of its QUIC connections and stop accepting new ones until the server is restarted, by sending a key update after a normal handshake. s2n-quic clients built with the same FIPS TLS provider feature can fail in the same way if a server sends them a retry packet and one of their resent packets is lost. By default, s2n-quic servers do not send retry packets.\n\n\n\nTo remediate this issue, users who build with the FIPS TLS provider feature should upgrade s2n-quic to 1.93.0 or later, which includes s2n-quic-crypto 0.93.0. Builds without this feature are not affected."
+    },
+    {
+      "id": "CVE-2026-150127",
+      "published": "2026-12-11T22:18:20.823",
+      "severity": "HIGH (7.5)",
+      "description": "Missing limit on tracked data fragments in the frame reassembler in AWS s2n-quic before v1.93.0 might allow a remote unauthenticated actor to exhaust memory and CPU on a QUIC endpoint by sending crafted QUIC frames, causing a denial of service for all connections on that endpoint.\n\n\n\nTo remediate this issue, users should upgrade to version v1.93.0 or later."
+    },
+    {
+      "id": "CVE-2026-150284",
+      "published": "2026-12-11T22:18:22.200",
       "severity": "MEDIUM (4.3)",
-      "description": "Postiz can import media from connected third-party services into the media library. The service answers with the addresses of the files, and Postiz downloaded each one without checking that it pointed to a public address. A registered user who connected a service they controlled could return addresses on the internal network, such as a cloud metadata service, and Postiz requested them from the server and stored the responses in the media library.\n\nThe import needs an account, and self-registration is open unless DISABLE_REGISTRATION is set."
+      "description": "A security flaw has been discovered in Imou LC-TA4D 3.010.0000000.1.R.250704. This impacts an unknown function of the component RTSP Service. Performing a manipulation results in improper authentication. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-150033",
-      "published": "2026-12-11T03:20:26.887",
-      "severity": "MEDIUM (4.3)",
-      "description": "Postiz offers Auto Post, which publishes new items of an RSS feed automatically, on some subscription plans only. The web interface hid it on other plans, but the backend checked whether the plan allowed webhooks rather than whether it included Auto Post. On a plan that allows webhooks but not Auto Post, a member could create, change and turn on Auto Post feeds by calling the API directly.\n\nThis affects installations with billing configured, such as the hosted service. Installations without billing make every feature available and are not affected."
-    },
-    {
-      "id": "CVE-2026-18913",
-      "published": "2026-12-11T03:20:27.060",
+      "id": "CVE-2026-150488",
+      "published": "2026-12-11T22:18:22.640",
       "severity": "N/A",
-      "description": "Software installed and run as a non-privileged user may conduct improper GPU system calls through the kernel module interface. Under misuse of the interface, concurrent destruction of related driver resources can corrupt a shared reference count, leading to a double-free of kernel memory and potential kernel memory corruption.\n\n\n\nThe product contains a concurrent code sequence that requires temporary, exclusive access to a shared resource, but a timing window exists in which the shared resource can be modified by another code sequence operating concurrently. This allows a shared reference count to be decremented incorrectly, resulting in the same memory being released twice and leading to memory corruption."
+      "description": "Postiz lets members of an organization comment on its posts. The endpoint that stored a comment took the post named in the request and did not check that the post belonged to the caller's organization, so a signed-in user who knew the identifier of another organization's post could attach comments to it.\n\nv2.25.0 removed that endpoint and moved comments to the post preview. The comment route that replaced it had the same gap: from v2.25.0 to v2.26.3, a signed-in user of another organization could still comment on a post through its preview. v2.26.4 checks the organization on every comment.\n\nPost identifiers are long random values, so the attacker needs to learn one first. Any registered user can make the request, and self-registration is open unless DISABLE_REGISTRATION is set."
     },
     {
-      "id": "CVE-2026-57591",
-      "published": "2026-12-11T03:20:27.210",
-      "severity": "CRITICAL (9.1)",
-      "description": "There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker with valid credentials could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution."
-    },
-    {
-      "id": "CVE-2026-57592",
-      "published": "2026-12-11T03:20:27.393",
-      "severity": "CRITICAL (9.1)",
-      "description": "There is an Access Control Vulnerability in some HikCentral Professional versions. An unauthenticated user could exploit this vulnerability to access unauthorized resources, thereby obtaining admin permission."
-    },
-    {
-      "id": "CVE-2026-57593",
-      "published": "2026-12-11T03:20:27.590",
-      "severity": "CRITICAL (9.0)",
-      "description": "There is a Command Injection Vulnerability in the backup function of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution."
-    },
-    {
-      "id": "CVE-2026-57594",
-      "published": "2026-12-11T03:20:27.740",
-      "severity": "MEDIUM (6.4)",
-      "description": "There is a Local Privilege Escalation Vulnerability in some HikCentral Professional versions. An attacker who logs into the server with administrator privileges could obtain SYSTEM privileges through file hijacking."
-    },
-    {
-      "id": "CVE-2026-78700",
-      "published": "2026-12-11T03:20:27.953",
-      "severity": "MEDIUM (6.5)",
-      "description": "The eSCL interface in affected Toshiba e-STUDIO multifunction printers does not require authentication when the product is operated with its default settings. \n\nAn attacker on the same network segment as the device can initiate scan jobs and retrieve scanned data without requiring user authentication, which may result in disclosure of the contents of documents placed on the scanner. Successful exploitation requires the eSCL service to be reachable, authentication for the function to remain disabled, and a document to be available for scanning."
-    },
-    {
-      "id": "CVE-2026-104481",
-      "published": "2026-12-11T04:17:46.430",
+      "id": "CVE-2026-150489",
+      "published": "2026-12-11T22:18:22.757",
       "severity": "N/A",
-      "description": "A web page that contains unusual GPU shader code is loaded into the GPU compiler process and can trigger an  write on use-after-free in the GPU shader compiler library. On certain platforms, when the compiler process has system privileges this could enable further exploits on the device."
+      "description": "Postiz checked a member's role only when Stripe billing was configured. On installations without STRIPE_PUBLISHABLE_KEY, which is the default of the provided configuration, the permission check granted every requested permission, so actions that require the administrator role, such as inviting a member as administrator or managing billing, were available to members with the user role.\n\nInstallations with a Stripe key, such as the hosted service, were not affected."
     },
     {
-      "id": "CVE-2026-115945",
-      "published": "2026-12-11T04:17:46.550",
+      "id": "CVE-2026-62366",
+      "published": "2026-12-11T22:18:23.093",
+      "severity": "HIGH (7.5)",
+      "description": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the LDAP search-filter BER decoder processes nested AND, OR and NOT components without a depth limit, while the existing nesting limit applies only during later filter evaluation. An unauthenticated client with network access to LDAP or LDAPS can send a small SearchRequest with a deeply nested filter that causes StackOverflowError before authorization; no pre-existing directory data is required. Because StackOverflowError is an Error rather than an Exception, normal catch blocks do not intercept the failure and the shared request-handler thread terminates. A few requests can take the LDAP/LDAPS listener offline until the server is restarted. The impact is limited to availability, without disclosure or modification of directory data. This issue is fixed in version 5.1.2."
+    },
+    {
+      "id": "CVE-2026-63327",
+      "published": "2026-12-11T22:18:23.273",
+      "severity": "MEDIUM (6.1)",
+      "description": "e107 is a content management system (CMS). Prior to 2.3.8, the enabled Download plugin permits an unauthenticated attacker to redirect visitors to arbitrary external sites through /e107_plugins/download/request.php. When the raw e_QUERY value begins with an HTTP, HTTPS or FTP protocol prefix, the handler places that user-controlled destination directly in the Location header without a same-origin restriction or trusted-domain allowlist. A victim who follows an attacker-crafted link on the trusted e107 site is redirected off site, enabling phishing, credential harvesting, malicious-content delivery, domain-reputation filter bypass, or use in a larger redirect-abuse chain. This issue is fixed in version 2.3.8."
+    },
+    {
+      "id": "CVE-2026-63347",
+      "published": "2026-12-11T22:18:23.450",
+      "severity": "HIGH (8.1)",
+      "description": "Suricata-Update is a tool for updating Suricata rules. Prior to 1.3.8, embedded-file handling for downloaded tar and zip rule archives does not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1 and filesha256. A malicious rule archive can reference members containing parent-directory traversal components and cause attacker-controlled files to be written outside the configured rules directory with the updater's filesystem privileges. Root-running deployments expose a broader writable filesystem; running the updater under a dedicated account and avoiding untrusted ruleset archives reduce exposure. This issue is fixed in 1.3.8."
+    },
+    {
+      "id": "CVE-2026-63504",
+      "published": "2026-12-11T22:18:23.617",
+      "severity": "HIGH (7.1)",
+      "description": "Flowsint is an open-source OSINT graph exploration tool designed for cybersecurity investigation, transparency, and verification. Prior to 1.2.14, the enricher template test path used TemplateEnricher to pass the user-controlled request.url host through validate_url_safe and is_ip_blocked, which classified IP literals without unwrapping IPv4-mapped IPv6 addresses. An authenticated user could create an enricher template whose request.url used an IPv4-mapped IPv6 form of an internal or loopback address, then run the template test endpoint to make the Flowsint API server fetch that destination. The fetched response body was mapped into the template output and returned to the caller, making the issue an information-disclosure SSRF rather than a blind request. This issue is fixed in version 1.2.14."
+    },
+    {
+      "id": "CVE-2026-63661",
+      "published": "2026-12-11T22:18:23.793",
+      "severity": "MEDIUM (6.3)",
+      "description": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, UpdateGroup at PUT /api/group/{groupId} in internal/handlers/groups.go requires only the generic group.update permission before accepting a complete client-supplied membership list. Each member's groupRoleId in UpsertGroupMemberCommand, defined in internal/commands/upsert_group_memeber_command.go, reaches the membership replacement in internal/repositories/groups.go without a check against the caller's authority to assign the role. A group member permitted to edit group settings can set the member's own role to Owner, gain full control of that group, and remove the legitimate owner by omitting the owner from the submitted groupMembers array. The escalation does not require a separate member-management permission or app.roles.read; group.view can disclose the existing owner's role identifier but is not the authorization gate for the update. Resulting privileges allow deletion of the group, receipts and dashboards and removal of other members. This issue is fixed in 7.1.0."
+    },
+    {
+      "id": "CVE-2026-63665",
+      "published": "2026-12-11T22:18:23.960",
+      "severity": "MEDIUM (6.8)",
+      "description": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, the category and tag name-count endpoints GET /api/category/{categoryName} and GET /api/tag/{tagName}, implemented in internal/handlers/categories.go and internal/handlers/tags.go, interpolate the supplied name with fmt.Sprintf into an SQL predicate passed to GetCount in internal/repositories/base_repository.go. GORM executes the predicate through .Where() without parameter binding. An authenticated account with app.categories.read or app.tags.read can manipulate the predicate and use count-based Boolean inference to read arbitrary application database rows. By default, app.categories.read is held only by the Legacy Admin role, not the baseline Legacy User role. Exposed information can include other users' password hashes, system email credentials and API key material from tables unrelated to categories or tags. The demonstrated injection does not require the route to decode percent-encoded characters, and the reported impact is data disclosure rather than database modification. This issue is fixed in 7.1.0."
+    },
+    {
+      "id": "CVE-2026-77279",
+      "published": "2026-12-11T22:18:24.127",
+      "severity": "CRITICAL (9.4)",
+      "description": "OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the DSMLv2 SOAP gateway, opendj-dsml-servlet, dereferences attacker-supplied xsd:anyURI values server-side without a scheme allowlist, egress filtering or a size cap, and is reachable without authentication by default. A remote unauthenticated attacker can submit a DSML add or modify request containing a URI that causes server-side requests to internal services and cloud metadata endpoints. The same dereferencing operation permits local file disclosure through file: URIs and memory-exhaustion denial of service through unbounded response reads. This issue is fixed in version 5.1.2."
+    },
+    {
+      "id": "CVE-2026-86021",
+      "published": "2026-12-11T22:18:24.620",
+      "severity": "HIGH (8.3)",
+      "description": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, POST /api/group/ accepts an unsanitized group name that internal/utils/files.go incorporates into a storage path using filepath.Join. Relative traversal components can move the group directory outside the data directory. Any authenticated account with app.groups.create, granted to the default Legacy User role, can create directories and cause group receipt image or PDF uploads to be written outside the intended storage tree. The group row is committed before directory creation, so a failed creation attempt targeting an existing directory can leave a persisted group. Group deletion invokes Group.AfterDelete in internal/models/group.go, which calls os.RemoveAll on the same name-derived path and can recursively delete the targeted directory. An attacker can destroy every group's stored receipts or delete application files and render the container service unavailable; file writes retain receipt-generated names and readback is limited to the uploaded files. This issue is fixed in 7.1.0."
+    },
+    {
+      "id": "CVE-2026-86037",
+      "published": "2026-12-11T22:18:24.790",
+      "severity": "CRITICAL (9.8)",
+      "description": "Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, IMAP attachment handling in api/imap-client/imap_client.py uses the raw MIME Content-Disposition filename in os.path.join without restricting the result to the temporary directory. When an administrator has enabled email integration for a group, an unauthenticated sender able to email the monitored inbox can supply relative traversal components or an absolute attachment path and cause attacker-controlled attachment bytes to overwrite files accessible to the API process. Only the declared image or PDF MIME type is checked, and empty sender and subject allow-lists accept all messages by default. The same unsanitized filename also reaches downstream Go path construction in api/internal/wranglerasynq/email.go and the stored FileData.Name. Unlike HTTP multipart uploads, email attachment filenames do not receive basename normalization. Overwriting an imported Python module can execute attacker-controlled code on the next poll; the shipped root-running images permit full container compromise, while non-root deployments limit reachable files but can still expose process-owned executable code. This issue is fixed in 7.1.0."
+    },
+    {
+      "id": "CVE-2026-97382",
+      "published": "2026-12-11T22:18:25.080",
+      "severity": "HIGH (8.6)",
+      "description": "e107 is a content management system (CMS). From 2.0.0 until 2.3.8, the item action in e107_plugins/news/news.php permits unauthenticated SQL injection through a public news item's identifier. The action computes an integer form of the identifier but interpolates the raw $this->subAction value into an unquoted n.news_id condition instead. The e107::getParser()->filter() HTML-entity sanitizer does not protect this numeric SQL context, allowing boolean- or time-based expressions to change the database lookup without user interaction. An attacker can infer and exfiltrate arbitrary database data, including credentials and session material, and may modify data or escalate further depending on database privileges. The development branch's live query-builder lookup already uses an integer cast and is not affected; a raw form retained only in disabled trackback code is not an executable sink. This issue is fixed in version 2.3.8."
+    },
+    {
+      "id": "CVE-2026-97383",
+      "published": "2026-12-11T22:18:25.263",
       "severity": "N/A",
-      "description": "An OS command injection vulnerability in the Archer AX73 speed-test functionality allows an adjacent authenticated attacker to inject arbitrary shell commands due to insufficient input validation. \n\nSuccessful exploitation could result in arbitrary command execution and full control of the affected device."
+      "description": "AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P authentication path writes a valid authentication token in plaintext to both stdout and the log file when the affected production authentication scenarios occur. An attacker with access to either output can extract valid tokens. The exposure occurs during agent authentication, not merely in a separate debug example. SSL-based authentication and rate limiting do not redact credentials already recorded in these outputs. This issue is fixed in version 0.8.2."
     },
     {
-      "id": "CVE-2026-84102",
-      "published": "2026-12-11T04:17:46.920",
+      "id": "CVE-2026-97384",
+      "published": "2026-12-11T22:18:25.397",
       "severity": "N/A",
-      "description": "Software installed and run as a non-privileged user may conduct improper GPU system calls to cause GPU page table memory to be released before the GPU has stopped using it. This can lead to a write use-after-free of physical memory through the GPU, which may allow kernel memory to be read or corrupted.\n\n\n\nThe code vulnerability is a race condition in which memory is freed after a timeout while a hardware cache may still hold references to it, allowing the freed memory to be reused and accessed after it has been released."
+      "description": "AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket listener binds to 0.0.0.0 without IP restrictions at the bind level, exposing the listener on every network interface rather than restricting network reachability. This exposure is distinct from the separate empty-allowlist and unsafe-deserialization vulnerabilities. SSL-based authentication and rate limiting are separate controls and do not change the listener's bind address. This issue is fixed in version 0.8.2."
     },
     {
-      "id": "CVE-2026-150049",
-      "published": "2026-12-11T05:18:13.690",
-      "severity": "MEDIUM (5.3)",
-      "description": "express-restify-mongoose before 8.0.0 allows disclosure of possibly sensitive information because its default onError middleware does not remove enough error details."
+      "id": "CVE-2026-97385",
+      "published": "2026-12-11T22:18:25.530",
+      "severity": "N/A",
+      "description": "AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P IP access check treats an empty allowed_ips set, the default configuration, as allowing every source IP. The conditional membership check is skipped when the set is empty, allowing external peers through the intended IP restriction. In conjunction with the separately reported unsafe-deserialization vulnerability, this behavior makes that vulnerable socket path reachable from any IP. SSL-based authentication and rate limiting are separate controls and do not correct the empty-allowlist policy. This issue is fixed in version 0.8.2."
+    },
+    {
+      "id": "CVE-2026-97386",
+      "published": "2026-12-11T22:18:25.660",
+      "severity": "N/A",
+      "description": "AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls pickle.loads on untrusted peer data before _verify_signature checks the message signature. An attacker able to reach the socket can supply crafted pickle data that executes arbitrary code before signature verification occurs. Message-signature authentication therefore cannot protect the deserialization step. Network reachability remains a prerequisite; SSL-based authentication and rate limiting are separate deployment controls, not a correction of the unsafe ordering. This issue is fixed in version 0.8.2."
     }
   ]
 }
