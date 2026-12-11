@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-10T09:20:51.056189+00:00",
+  "updated_at": "2026-12-11T05:42:02.093347+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-129476",
-      "published": "2026-12-10T09:17:34.743",
-      "severity": "N/A",
-      "description": "An authentication bypass vulnerability in Avaya Aura® Device Services may enable unauthorized issuance of a token for a specific Keycloak client."
+      "id": "CVE-2026-149759",
+      "published": "2026-12-11T03:20:23.703",
+      "severity": "HIGH (7.0)",
+      "description": "A flaw was found in the DVI backend of Evince. When decoding packed glyphs from a PK font, attacker-controlled run counts can overflow a signed integer and cause a heap out-of-bounds write. Opening a crafted DVI document with a crafted PK font available on the font search path can lead to a crash or arbitrary code execution."
     },
     {
-      "id": "CVE-2026-129842",
-      "published": "2026-12-10T09:17:34.917",
-      "severity": "CRITICAL (9.8)",
-      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Signum Teknoloji Tanıtım ve Eğitim windesk.fm allows SQL Injection.\n\nThis issue affects windesk.fm: from 2026-02-27 through 2026-12-01."
+      "id": "CVE-2026-150016",
+      "published": "2026-12-11T03:20:25.260",
+      "severity": "MEDIUM (6.5)",
+      "description": "Teleport 17.2.0 before 19.0.0 buffers git push data without a size limit when auditing git commands sent through its Git proxy. The push command recorder in lib/srv/git/audit.go appends every write of the git-receive-pack stream to an in-memory buffer and only stops once a write ends with a flush-pkt. Writes are arbitrary chunks of the stream, so a client that sends the flush-pkt together with the start of the packfile, or sends a large amount of data before the flush-pkt, makes the recorder keep the whole push in memory. An authenticated user who is allowed to push through the Git proxy can exhaust the memory of the Teleport process."
     },
     {
-      "id": "CVE-2026-141195",
-      "published": "2026-12-10T09:17:35.580",
-      "severity": "HIGH (7.5)",
-      "description": "The viewer inserts the file name from server file-transfer packets into a\nlocal path without any check. A hostile or compromised TightGate server writes files to arbitrary paths on the workstation, for example .bashrc, which leads to command execution as the user."
+      "id": "CVE-2026-150017",
+      "published": "2026-12-11T03:20:25.450",
+      "severity": "MEDIUM (4.9)",
+      "description": "Teleport 15.0.0 before 19.0.0 does not enforce admin action MFA when GitHub, OIDC and SAML auth connectors are read with their secrets. With admin action MFA enabled, Teleport requires a fresh MFA check for sensitive operations such as reading certificate authority secrets, but the connector read endpoints in lib/auth/auth_with_roles.go return connectors including OIDC and GitHub client secrets and SAML signing keys without one. An attacker who holds an administrator's session or credentials, but not the administrator's MFA device, can read these secrets, for example with tctl get --with-secrets."
     },
     {
-      "id": "CVE-2026-141196",
-      "published": "2026-12-10T09:17:35.790",
+      "id": "CVE-2026-150024",
+      "published": "2026-12-11T03:20:25.640",
+      "severity": "MEDIUM (4.8)",
+      "description": "Teleport 17.5.0 and later, including 19.0.2 and 18.11.14, keeps the hardware key agent's Unix socket and certificate in a fixed directory under the system temporary directory ($TMPDIR/.Teleport-PIV, which is /tmp/.Teleport-PIV when TMPDIR is unset) without checking who owns it. The agent creates the directory with os.MkdirAll, which accepts an existing directory, and writes cert.pem there without symlink protection, and Teleport clients trust the certificate they find in that directory. On a host where users share the temporary directory, a local user who creates the directory first can put their own socket and certificate there and intercept or block the victim's agent requests, or point cert.pem at another file so that the victim's agent overwrites it."
+    },
+    {
+      "id": "CVE-2026-150025",
+      "published": "2026-12-11T03:20:25.883",
+      "severity": "MEDIUM (6.5)",
+      "description": "Teleport 15.0.0 and later, including 19.0.2 and 18.11.14, does not bound the size of Teleport Desktop Protocol (TDP) messages that desktop clients send to the Proxy Service. The proxy decodes the legacy TDP messages a client sends (in 19.x, whenever the client does not request the newer TDPB protocol), and decodeRDPResponsePDU allocates a buffer of whatever 32-bit length the client declares. The desktop WebSocket is also read without a read limit. An authenticated user with access to a Windows desktop can make the proxy allocate and buffer arbitrarily large messages and exhaust its memory, affecting every user of that proxy."
+    },
+    {
+      "id": "CVE-2026-150026",
+      "published": "2026-12-11T03:20:26.123",
+      "severity": "MEDIUM (6.5)",
+      "description": "Teleport 9.0.0 and later, including 19.0.2 and 18.11.14, reads WebSocket messages without a size limit when a user joins a Kubernetes session. The session stream in lib/kube/proxy/streamproto/proto.go calls ReadMessage() on a gorilla/websocket connection with no read limit set, so each message is buffered whole in memory. An authenticated user who can join a Kubernetes session can send oversized messages and exhaust the memory of the Teleport process that serves Kubernetes access."
+    },
+    {
+      "id": "CVE-2026-150030",
+      "published": "2026-12-11T03:20:26.323",
       "severity": "HIGH (7.6)",
-      "description": "The viewer sends the user's standing PulseAudio cookie to\nthe server, also with sound disabled, and tunnels server bytes unchecked into the local sound daemon. A hostile or compromised TightGate server holds an authenticated PulseAudio session on the workstation."
+      "description": "Postiz lets members approve OAuth applications, such as automation tools and MCP clients, which then act on the organization through the public API. The backend accepted such a token as long as it had not been revoked, and gave it administrator rights in the organization regardless of the role of the member who approved it. It did not check whether that member was still part of the organization, and removing a member did not revoke the tokens they had approved.\n\nA member who was removed or disabled could therefore keep using a token they had approved, with administrator rights, to read, create, change and delete posts and other organization data. The OAuth applications feature is available on every installation."
     },
     {
-      "id": "CVE-2026-145923",
-      "published": "2026-12-10T09:17:35.967",
-      "severity": "N/A",
-      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/events: take xenbus device reference for events\n\nA concurrent spurious event for a device which is just being torn down\nmight access the already freed per-device data when incrementing the\nspurious event counter.\n\nIn order to avoid UAF, take a device reference when allocating a xenbus\nevent and put the reference only when freeing the event.\n\nThis is part of XSA-544."
+      "id": "CVE-2026-150031",
+      "published": "2026-12-11T03:20:26.510",
+      "severity": "MEDIUM (5.4)",
+      "description": "Postiz checks the content of directly uploaded media to make sure it is an image or a video. Media that Postiz downloaded from a URL, such as imported files, was saved through a different path that trusted the name and type the remote server gave and did not look at the content. A registered user could store an HTML or SVG file with script in the media library, served from the Postiz domain, and the script ran in the session of anyone who opened the file's link.\n\nThis affected installations using local storage, the default of the provided configuration. Self-registration is open unless DISABLE_REGISTRATION is set."
     },
     {
-      "id": "CVE-2026-145924",
-      "published": "2026-12-10T09:17:36.080",
-      "severity": "N/A",
-      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen/pciback: fix config space access validation\n\nThe validation of config space accesses regarding especially the offset\nof the access is broken, as the offset should be within the config\nspace page, but it is checked to only be properly aligned.\n\nThis is XSA-545."
-    },
-    {
-      "id": "CVE-2026-145925",
-      "published": "2026-12-10T09:17:36.183",
-      "severity": "N/A",
-      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: serialise multicast filter list updates across queues\n\nThe frontend adds and removes multicast filter addresses with\nXEN_NETIF_EXTRA_TYPE_MCAST_ADD/DEL extra info segments, which it can\nsend on any of its transmit queues. xenvif_tx_build_gops() handles them\nby calling xenvif_mcast_add() and xenvif_mcast_del(). These update the\nper-vif fe_mcast_addr list and fe_mcast_count without a lock, based on\nthe assumption that they \"are only ever invoked from NAPI poll\".\n\nWith a multi-queue frontend, each queue has its own NAPI instance, and\nthe polls of different queues can run at the same time on different\nCPUs. Two queues can then update the shared list concurrently: two\ndeletions of the same address can both unlink the entry and queue it\nfor kfree_rcu(), concurrent additions and deletions can corrupt the\nlist, and several concurrent additions can all pass the\nXEN_NETBK_MCAST_MAX check.\n\nSerialise the updates with a per-vif spinlock. xenvif_mcast_match()\nstill walks the list under RCU. Both update functions only run from\nNAPI poll, so a plain spin_lock() is sufficient.\n\nThis is XSA-546."
-    },
-    {
-      "id": "CVE-2026-145926",
-      "published": "2026-12-10T09:17:36.290",
-      "severity": "N/A",
-      "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxen-netback: reset the hash configuration when the control ring goes away\n\nThe hash configuration (algorithm, hash types, key and mapping size) is\nset up by the frontend through the control ring, but it is kept when the\ncontrol ring is disconnected. xenvif_disconnect_ctrl() only flushes the\nhash cache, and only if a control ring was connected.\n\nWhether to provide a control ring is up to the frontend on every\nconnection: connect_ctrl_ring() simply skips it when the frontend has\nnot published \"ctrl-ring-ref\". If the frontend connects again without a\ncontrol ring and with more than one queue, xenvif_select_queue() keeps\nhashing packets with the old algorithm and hash types and populates the\nhash cache. Nothing flushes the cache when that connection goes away,\nbecause there is no control ring. When the frontend later connects with\na control ring again, xenvif_init_hash() finds a non-empty cache and\nhits BUG_ON(vif->hash.cache.count).\n\nThe configuration has outlived the control ring since the control\nprotocol was added. Commit c0fcded2e687 (\"xen-netback: only\ndeinitialized hash if it was initialized\") made the flush conditional on\na connected control ring, and commit a2288d4e3559 (\"xen-netback: don't\npopulate the hash cache on XenBus disconnect\") added the BUG_ON() that\nnow fires. With the stale algorithm, the backend also keeps passing hash\nvalues to a frontend that has not enabled hashing on the new connection.\n\nReset the hash configuration in xenvif_deinit_hash(), right after the\ncache has been flushed. In xenvif_disconnect_ctrl(), unbind the control\ninterrupt before calling xenvif_deinit_hash(), so that no control\nrequest still being handled can set the configuration again. A\nconnection without a control ring then no longer hashes packets into\nthe cache, and the cache is empty when the next control ring is\nconnected.\n\nThis is XSA-547."
-    },
-    {
-      "id": "CVE-2026-146709",
-      "published": "2026-12-10T09:17:36.400",
-      "severity": "HIGH (7.5)",
-      "description": "A flaw was found in librelp. An attacker on the network can bypass peer authentication to inject forged log entries or intercept sensitive log data. This issue occurs when Transport Layer Security (TLS) is configured with a list of permitted peers but no authentication mode is explicitly set, causing the system to accept unverified anonymous connections. An attacker can exploit this weakness to impersonate trusted log senders or receivers operating over the Reliable Event Logging Protocol (RELP)."
-    },
-    {
-      "id": "CVE-2026-146710",
-      "published": "2026-12-10T09:17:36.597",
-      "severity": "MEDIUM (5.3)",
-      "description": "This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section."
-    },
-    {
-      "id": "CVE-2026-146711",
-      "published": "2026-12-10T09:17:36.793",
-      "severity": "MEDIUM (5.3)",
-      "description": "This flaw entry was automatically created by SACI, an agentic triage system using AI. You should REVIEW all the information carefully and edit as necessary BEFORE creating trackers or making it public. You can find the investigation notes in the internal comments section."
-    },
-    {
-      "id": "CVE-2026-147301",
-      "published": "2026-12-10T09:17:37.143",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WordLift Srl WordLift wordlift allows Stored XSS.This issue affects WordLift: from n/a before 3.54.19."
-    },
-    {
-      "id": "CVE-2026-147725",
-      "published": "2026-12-10T09:17:37.323",
-      "severity": "MEDIUM (5.9)",
-      "description": "A flaw was found in the TFTP client. The client fails to validate the source network address or Transfer Identifier (TID) of incoming User Datagram Protocol (UDP) packets during an active transfer. An unauthenticated remote attacker can exploit this issue by sending forged packets to the client's active transfer port. Successful exploitation allows the attacker to corrupt transferred file contents or disrupt the transfer session."
-    },
-    {
-      "id": "CVE-2026-148635",
-      "published": "2026-12-10T09:17:37.523",
+      "id": "CVE-2026-150032",
+      "published": "2026-12-11T03:20:26.683",
       "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in Webdeclic WPMasterToolKit wpmastertoolkit allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPMasterToolKit: from n/a before 2.26.4."
+      "description": "Postiz can import media from connected third-party services into the media library. The service answers with the addresses of the files, and Postiz downloaded each one without checking that it pointed to a public address. A registered user who connected a service they controlled could return addresses on the internal network, such as a cloud metadata service, and Postiz requested them from the server and stored the responses in the media library.\n\nThe import needs an account, and self-registration is open unless DISABLE_REGISTRATION is set."
     },
     {
-      "id": "CVE-2026-148656",
-      "published": "2026-12-10T09:17:37.710",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Code Injection.This issue affects Salon booking system: from n/a before 10.31.20."
+      "id": "CVE-2026-150033",
+      "published": "2026-12-11T03:20:26.887",
+      "severity": "MEDIUM (4.3)",
+      "description": "Postiz offers Auto Post, which publishes new items of an RSS feed automatically, on some subscription plans only. The web interface hid it on other plans, but the backend checked whether the plan allowed webhooks rather than whether it included Auto Post. On a plan that allows webhooks but not Auto Post, a member could create, change and turn on Auto Post feeds by calling the API directly.\n\nThis affects installations with billing configured, such as the hosted service. Installations without billing make every feature available and are not affected."
     },
     {
-      "id": "CVE-2026-148660",
-      "published": "2026-12-10T09:17:37.893",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in 10up Simple Podcasting simple-podcasting allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Simple Podcasting: from n/a before 2.2.0."
+      "id": "CVE-2026-18913",
+      "published": "2026-12-11T03:20:27.060",
+      "severity": "N/A",
+      "description": "Software installed and run as a non-privileged user may conduct improper GPU system calls through the kernel module interface. Under misuse of the interface, concurrent destruction of related driver resources can corrupt a shared reference count, leading to a double-free of kernel memory and potential kernel memory corruption.\n\n\n\nThe product contains a concurrent code sequence that requires temporary, exclusive access to a shared resource, but a timing window exists in which the shared resource can be modified by another code sequence operating concurrently. This allows a shared reference count to be decremented incorrectly, resulting in the same memory being released twice and leading to memory corruption."
     },
     {
-      "id": "CVE-2026-148663",
-      "published": "2026-12-10T09:17:38.073",
+      "id": "CVE-2026-57591",
+      "published": "2026-12-11T03:20:27.210",
+      "severity": "CRITICAL (9.1)",
+      "description": "There is a Command Injection Vulnerability in the ISAPI protocol of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker with valid credentials could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution."
+    },
+    {
+      "id": "CVE-2026-57592",
+      "published": "2026-12-11T03:20:27.393",
+      "severity": "CRITICAL (9.1)",
+      "description": "There is an Access Control Vulnerability in some HikCentral Professional versions. An unauthenticated user could exploit this vulnerability to access unauthorized resources, thereby obtaining admin permission."
+    },
+    {
+      "id": "CVE-2026-57593",
+      "published": "2026-12-11T03:20:27.590",
+      "severity": "CRITICAL (9.0)",
+      "description": "There is a Command Injection Vulnerability in the backup function of some HikCentral Professional versions. Due to insufficient validation of input parameters, an attacker could exploit this vulnerability by sending messages containing malicious commands to affected platforms, resulting in arbitrary command execution."
+    },
+    {
+      "id": "CVE-2026-57594",
+      "published": "2026-12-11T03:20:27.740",
+      "severity": "MEDIUM (6.4)",
+      "description": "There is a Local Privilege Escalation Vulnerability in some HikCentral Professional versions. An attacker who logs into the server with administrator privileges could obtain SYSTEM privileges through file hijacking."
+    },
+    {
+      "id": "CVE-2026-78700",
+      "published": "2026-12-11T03:20:27.953",
       "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Speedo Team Members wps-team allows Stored XSS.This issue affects Team Members: from n/a before 4.2.4."
+      "description": "The eSCL interface in affected Toshiba e-STUDIO multifunction printers does not require authentication when the product is operated with its default settings. \n\nAn attacker on the same network segment as the device can initiate scan jobs and retrieve scanned data without requiring user authentication, which may result in disclosure of the contents of documents placed on the scanner. Successful exploitation requires the eSCL service to be reachable, authentication for the function to remain disabled, and a document to be available for scanning."
     },
     {
-      "id": "CVE-2026-148842",
-      "published": "2026-12-10T09:17:38.257",
+      "id": "CVE-2026-104481",
+      "published": "2026-12-11T04:17:46.430",
+      "severity": "N/A",
+      "description": "A web page that contains unusual GPU shader code is loaded into the GPU compiler process and can trigger an  write on use-after-free in the GPU shader compiler library. On certain platforms, when the compiler process has system privileges this could enable further exploits on the device."
+    },
+    {
+      "id": "CVE-2026-115945",
+      "published": "2026-12-11T04:17:46.550",
+      "severity": "N/A",
+      "description": "An OS command injection vulnerability in the Archer AX73 speed-test functionality allows an adjacent authenticated attacker to inject arbitrary shell commands due to insufficient input validation. \n\nSuccessful exploitation could result in arbitrary command execution and full control of the affected device."
+    },
+    {
+      "id": "CVE-2026-84102",
+      "published": "2026-12-11T04:17:46.920",
+      "severity": "N/A",
+      "description": "Software installed and run as a non-privileged user may conduct improper GPU system calls to cause GPU page table memory to be released before the GPU has stopped using it. This can lead to a write use-after-free of physical memory through the GPU, which may allow kernel memory to be read or corrupted.\n\n\n\nThe code vulnerability is a race condition in which memory is freed after a timeout while a hardware cache may still hold references to it, allowing the freed memory to be reused and accessed after it has been released."
+    },
+    {
+      "id": "CVE-2026-150049",
+      "published": "2026-12-11T05:18:13.690",
       "severity": "MEDIUM (5.3)",
-      "description": "A flaw was found in the client policy engine of Keycloak, an open-source identity and access management solution. When multiple client policies are configured to apply to the same request, a subsequent policy that changes the authentication flow may incorrectly retain the Level of Assurance (LoA) value from a previous policy. This can allow an attacker with a users password to bypass multi-factor authentication requirements and receive a token that falsely claims a higher level of security was used."
-    },
-    {
-      "id": "CVE-2026-148844",
-      "published": "2026-12-10T09:17:38.440",
-      "severity": "MEDIUM (6.8)",
-      "description": "A flaw was found in the refresh token handling logic of keycloak-services, the core component of the Keycloak identity provider. The issue occurs when the system's refresh token reuse detection is bypassed because it only invalidates the client-level session while leaving the main user SSO session active. This allows an attacker with a stolen token to continue accessing the user's account if the victim's browser automatically re-authenticates."
-    },
-    {
-      "id": "CVE-2026-148848",
-      "published": "2026-12-10T09:17:38.623",
-      "severity": "MEDIUM (4.2)",
-      "description": "A flaw was found in the Keycloak identity and access management server. The Minimum ACR Value setting, which is intended to enforce a specific level of authentication (such as multi-factor authentication) for a client, is not correctly checked when a login completes. If a user without a configured second factor logs in through a flow that skips the multi-factor step, Keycloak incorrectly allows the login to succeed at a lower security level. This could allow an attacker with a user's password to access applications that were intended to be protected by a higher level of security."
+      "description": "express-restify-mongoose before 8.0.0 allows disclosure of possibly sensitive information because its default onError middleware does not remove enough error details."
     }
   ]
 }
