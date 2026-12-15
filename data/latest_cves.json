@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-14T13:38:50.968062+00:00",
+  "updated_at": "2026-12-15T11:56:56.951223+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-146862",
-      "published": "2026-12-14T13:17:52.120",
-      "severity": "N/A",
-      "description": "Since Airflow 3.0, the trigger kwargs of deferred tasks were written to the metadata database in plaintext instead of being Fernet-encrypted as documented. Anyone who could read the metadata database without holding the Fernet key, such as a read-only database user or someone with access to a replica, backup or dump, could read secrets that tasks passed to their triggers. In 3.4.1, existing plaintext rows are encrypted when a triggerer picks them up or when `airflow rotate-fernet-key` is run, but backups and dumps taken before the upgrade still contain plaintext kwargs. Users are advised to upgrade to Apache Airflow 3.4.1 or later."
-    },
-    {
-      "id": "CVE-2026-146941",
-      "published": "2026-12-14T13:17:52.253",
-      "severity": "N/A",
-      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, a Faces Flow definition file (`<flowName>-flow.xml`) is accepted as a Facelets view when the FacesServlet is prefix mapped, which is the case for the default `/faces/*` mapping. A request such as `/faces/<flowName>/<flowName>-flow.xml` then renders the flow definition and evaluates every EL expression in it, so the methods of the flow initializer, finalizer and method call nodes run outside the flow, on an anonymous request. The response shows the flow definition with the results of those expressions, including flow definition files which are packaged under `META-INF/flows` in a JAR and are otherwise not reachable."
-    },
-    {
-      "id": "CVE-2026-150868",
-      "published": "2026-12-14T13:17:53.000",
-      "severity": "MEDIUM (4.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in BdThemes Pixel Gallery Addons for Elementor pixel-gallery allows Code Injection.This issue affects Pixel Gallery Addons for Elementor: from n/a before 2.3.5."
-    },
-    {
-      "id": "CVE-2026-151111",
-      "published": "2026-12-14T13:17:53.180",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was identified in oatpp 1.3.1. The affected element is the function Caret::Label::getSize of the file src/oatpp/core/parser/Caret.cpp of the component HTTP Header Parser. The manipulation leads to null pointer dereference. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-151114",
-      "published": "2026-12-14T13:17:53.477",
-      "severity": "HIGH (7.3)",
-      "description": "A security vulnerability has been detected in BeikeShop up to 2.0.0.32. This impacts the function verifyAndChangePassword of the file beike/Shop/Services/AccountService.php of the component Password Recovery. Such manipulation of the argument code leads to incorrect comparison. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The name of the patch is 1d0d946e992522b748d44818335d8a7af21708a3. Upgrading the affected component is advised."
-    },
-    {
-      "id": "CVE-2026-151115",
-      "published": "2026-12-14T13:17:53.780",
-      "severity": "CRITICAL (9.9)",
-      "description": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is possible to initiate the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-151116",
-      "published": "2026-12-14T13:17:54.030",
+      "id": "CVE-2026-151571",
+      "published": "2026-12-15T10:20:03.577",
       "severity": "CRITICAL (10.0)",
-      "description": "A flaw has been found in TRENDnet TEW-635BRM up to 20261115. Affected by this vulnerability is an unknown functionality of the component mini_httpd. Executing a manipulation can lead to out-of-bounds write. It is possible to launch the attack remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "description": "A vulnerability was determined in D-Link DIR-651 1.10NA B02. This vulnerability affects unknown code of the file /mp_mode.ccp. This manipulation of the argument resetLed causes missing authorization. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized."
     },
     {
-      "id": "CVE-2026-151419",
-      "published": "2026-12-14T13:17:54.280",
-      "severity": "MEDIUM (6.1)",
-      "description": "WWBN AVideo before 29.14.0 contains a reflected cross-site scripting vulnerability in view/include/navbar.php that allows unauthenticated attackers to inject markup via PATH_INFO. Attackers can send crafted links with a trailing path segment and the noNavbar parameter to break out of the href attribute and execute JavaScript in victims' sessions."
+      "id": "CVE-2026-151572",
+      "published": "2026-12-15T10:20:03.893",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This issue affects some unknown processing of the file /caKey.pem. Such manipulation leads to information disclosure. The attack can be launched remotely. The exploit is publicly available and might be used."
     },
     {
-      "id": "CVE-2026-151420",
-      "published": "2026-12-14T13:17:54.507",
+      "id": "CVE-2026-151615",
+      "published": "2026-12-15T10:20:04.223",
+      "severity": "MEDIUM (5.3)",
+      "description": "A flaw has been found in TOTOLINK N300RH 6.1c.1390. This impacts an unknown function of the file /cgi-bin/ExportSettings.sh of the component lighttpd. This manipulation causes missing authorization. The attack is possible to be carried out remotely. The exploit has been published and may be used."
+    },
+    {
+      "id": "CVE-2026-151616",
+      "published": "2026-12-15T10:20:04.557",
+      "severity": "CRITICAL (9.9)",
+      "description": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect authorization. The attack may be performed from remote. The exploit has been disclosed to the public and may be used."
+    },
+    {
+      "id": "CVE-2026-151617",
+      "published": "2026-12-15T10:20:04.887",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was found in D-Link DIR-300 2.14b01. Affected by this vulnerability is an unknown functionality of the component HTTP Web Server Static File Serving. Performing a manipulation results in information disclosure. It is possible to initiate the attack remotely. The exploit has been made public and could be used."
+    },
+    {
+      "id": "CVE-2026-151618",
+      "published": "2026-12-15T10:20:05.210",
       "severity": "MEDIUM (4.3)",
-      "description": "WWBN AVideo before 29.14.0 contains an information disclosure vulnerability that allows authenticated video owners to infer hidden user data by injecting unrestricted sort columns. Attackers can pass sort keys like sort[u.isAdmin] or sort[u.email] to objects/myComments.json.php and use comment row ordering as an oracle to recover commenters' admin flags and email addresses."
+      "description": "A vulnerability was determined in Linksys WRT320N 1.0.05.002. Affected by this issue is some unknown functionality of the file /hset.htm. Executing a manipulation can lead to information disclosure. It is possible to launch the attack remotely. The exploit has been publicly disclosed and may be utilized."
     },
     {
-      "id": "CVE-2026-151421",
-      "published": "2026-12-14T13:17:54.697",
-      "severity": "MEDIUM (4.3)",
-      "description": "WWBN AVideo before 29.14.1 contains a brute force vulnerability in Meet::validatePassword() that allows authenticated users to guess meeting passwords without rate limiting. Attackers can submit unlimited guesses via confirmMeetPassword.php or iframe.php, distinguishing HTTP 200 from 302 responses, to recover weak passwords and join protected meetings."
+      "id": "CVE-2026-151619",
+      "published": "2026-12-15T10:20:05.550",
+      "severity": "CRITICAL (9.1)",
+      "description": "A vulnerability was identified in D-Link DIR-651 1.10NA B02. This affects the function callback_ccp_cfg_op of the file /cfg_op.ccp?ccp_act=save of the component ncc. The manipulation of the argument ccp_act leads to incorrect authorization. The attack can be initiated remotely. The exploit is publicly available and might be used."
     },
     {
-      "id": "CVE-2026-151422",
-      "published": "2026-12-14T13:17:54.887",
-      "severity": "MEDIUM (4.3)",
-      "description": "WWBN AVideo before 29.14.0 contains a cross-site request forgery vulnerability because autoCSRFGuard() in objects/include_config.php only protects .json.php scripts, leaving six state-changing .php endpoints unprotected. Attackers can host a cross-site page that abuses victims' sessions to upload and publish videos, create live links, modify ad campaigns, or add tag types."
+      "id": "CVE-2026-151620",
+      "published": "2026-12-15T10:20:05.953",
+      "severity": "MEDIUM (5.3)",
+      "description": "A security flaw has been discovered in Linksys RE7000 2.0.15.211230. This vulnerability affects unknown code of the file /bbs/setup_complete_rp.shtml. The manipulation results in information disclosure. The attack can be launched remotely. The exploit has been released to the public and may be used for attacks."
     },
     {
-      "id": "CVE-2026-151423",
-      "published": "2026-12-14T13:17:55.087",
-      "severity": "HIGH (8.1)",
-      "description": "Wiredoor before 1.8.3 contains an nginx configuration injection vulnerability that allows non-admin node token holders to inject location directives via the skipAuthRoutes field. Attackers can send crafted lines with curly braces to POST /api/cli/expose/http, adding an unauthenticated regex catch-all location that bypasses requireAuth and hijacks other nodes' traffic."
+      "id": "CVE-2026-151621",
+      "published": "2026-12-15T10:20:06.320",
+      "severity": "CRITICAL (10.0)",
+      "description": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks."
     },
     {
-      "id": "CVE-2026-151424",
-      "published": "2026-12-14T13:17:55.280",
-      "severity": "HIGH (7.6)",
-      "description": "ProcessWire before 3.0.260 contains a stored cross-site scripting vulnerability in ProcessPageAdd::executeNavJSON() that builds Add New bookmark labels from unencoded page titles. Authenticated users who can edit a bookmarked page's title can inject event-handler HTML that executes JavaScript in an administrator's session when their Add New menu loads."
+      "id": "CVE-2026-151635",
+      "published": "2026-12-15T10:20:06.650",
+      "severity": "HIGH (7.5)",
+      "description": "The Groundhogg — AI CRM, Newsletters, and Marketing Automation plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 4.14.1 via the 'meta.template' parameter parameter. This makes it possible for authenticated attackers, with custom-level access and above, to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types can be uploaded and included."
     },
     {
-      "id": "CVE-2026-46742",
-      "published": "2026-12-14T13:17:55.480",
-      "severity": "N/A",
-      "description": "Improper Neutralization of Special Elements in Data Query Logic vulnerability.\n\n\n\nAuthenticated users could exploit a query injection issue in the Apache StreamPipes data explorer, where untrusted REST query parameters were insufficiently neutralized before being incorporated into `GROUP BY` clauses and passed to the downstream query parser.\n\n\n\n\nThis issue affects undefined: from 0.69.0 through 0.98.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue."
+      "id": "CVE-2026-152130",
+      "published": "2026-12-15T10:20:06.853",
+      "severity": "HIGH (7.2)",
+      "description": "The Directorist plugin for WordPress is vulnerable to PHP Object Injection in all versions up to and including 8.7.3, through the directorist_import_listings AJAX action. The maybe_unserialize_csv_string() method in includes/classes/class-tools.php calls maybe_unserialize twice on raw CSV cell content. It neither restricts allowed classes nor enforces a scalar-only allow-list. An authenticated attacker with Administrator-level access (the import capability) and a valid directorist_nonce can import a crafted CSV file with a serialized PHP object in any meta-mapped column. The object is instantiated, which triggers magic methods (__wakeup, __destruct). Meaningful impact such as remote code execution requires a suitable POP chain from another installed plugin or theme. On sites where DISALLOW_FILE_EDIT is set, this is an alternative path to code execution that bypasses that hardening."
     },
     {
-      "id": "CVE-2026-48002",
-      "published": "2026-12-14T13:17:55.613",
+      "id": "CVE-2026-152132",
+      "published": "2026-12-15T10:20:07.077",
       "severity": "MEDIUM (6.5)",
-      "description": "A heap out-of-bounds write vulnerability was found in QEMU. When the VNC server's lossy adaptive refresh is enabled and the display height is not a multiple of 64 pixels, the vnc_refresh_lossy_rect() function writes past the end of the VncState dirty bitmap array, leading to a denial of service (QEMU process crash)."
+      "description": "The Directorist plugin for WordPress, in versions up to and including 8.7.3, lets any authenticated user with Subscriber-level privileges retrieve the complete order database through the /wp-json/directorist/v1/orders REST endpoint. The orders controller overrides the parent controller's capability-based permission check (read_private_posts) with a bare is_user_logged_in() check. The underlying query is not restricted to the current user when the customer parameter is omitted. As a result, one GET request returns every atbdp_orders record, including other users' transaction IDs, payment amounts, currencies, payment gateways, payment statuses, customer user IDs and associated listing IDs."
     },
     {
-      "id": "CVE-2026-53443",
-      "published": "2026-12-14T13:17:55.823",
+      "id": "CVE-2026-152133",
+      "published": "2026-12-15T10:20:07.280",
+      "severity": "MEDIUM (6.5)",
+      "description": "The Directorist plugin for WordPress, in versions up to and including 8.7.3, is missing an authorization check on the POST /wp-json/directorist/v1/temp-media-upload REST endpoint. The permission callback create_item_permissions_check only validates the wp_rest nonce and never calls current_user_can() or any directory or plan membership check. includes/asset-loader/localized_data.php exposes a wp_rest nonce (window.directorist.rest_nonce) on every Directorist-enabled frontend page, so an unauthenticated visitor can get a valid nonce and upload files. Uploads are restricted by MIME type to image, audio, video and document formats, so this is not a code-execution path. However, there is no per-user quota, rate limit or cleanup routine. Files persist at predictable public URLs under /wp-content/uploads/directorist_temp_uploads/. This allows disk exhaustion (denial of service) and hosting attacker-supplied content on the victim's domain. The default installation meets all preconditions."
+    },
+    {
+      "id": "CVE-2026-152134",
+      "published": "2026-12-15T10:20:07.497",
+      "severity": "MEDIUM (5.3)",
+      "description": "The Directorist plugin for WordPress, in versions up to and including 8.7.3, has a missing authorization vulnerability in the REST API user creation endpoint. The filter callback directorist_allow_read_context_permission() overrides the promote_users capability check. This lets unauthenticated callers create subscriber accounts with attacker-chosen credentials through POST /wp-json/directorist/v1/users. Exploitation requires the WordPress 'Anyone can register' (users_can_register) option to be enabled. On such sites, the REST route bypasses protections applied to the standard wp-login.php registration form (CAPTCHA plugins, honeypots, email verification, registration_errors filters) and lets the attacker set the account password directly. Escalation beyond the subscriber role is not possible."
+    },
+    {
+      "id": "CVE-2026-152155",
+      "published": "2026-12-15T10:20:07.680",
       "severity": "N/A",
-      "description": "Non-admin users can trigger system reset via the API.\n\n\n\nThis issue affects Apache StreamPipes: from 0.69.0 through 0.98.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue."
+      "description": "XWiki Platform is a generic wiki platform.\n\n\n\nOn a wiki configured to let users request to join it, a user can put a script in the comment of their join request, and it runs in the browser of the administrator who opens the list of join requests. This stored cross-site scripting allows the attacker to perform operations with the administrator's rights. The vulnerability exists since XWiki 5.3-milestone-2.\n\n\n\nThe vulnerability has been patched in XWiki 16.10.18, 17.10.10, 18.4.1 and 18.5.0RC1.\n\n\n\nIt's possible to fix a vulnerable instance by editing the page WikiManager.WikiUsers to apply the same changes as in commit  afde76cf496d76338019264e601a87bd52fcebc1 https://github.com/xwiki/xwiki-platform/commit/afde76cf496d76338019264e601a87bd52fcebc1 ."
     },
     {
-      "id": "CVE-2026-59699",
-      "published": "2026-12-14T13:17:55.970",
+      "id": "CVE-2026-75787",
+      "published": "2026-12-15T10:20:07.853",
       "severity": "N/A",
-      "description": "Apache StreamPipes hardens method-level authorization checks on several REST resources. These allowed an authenticated low-privilege user to access operations, including function registry, mail, and shared template endpoints, that should require stronger authorization.\n\n\n\nThis issue affects Apache StreamPipes: from through 0.98.0.\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue."
+      "description": "Unescaped incident macros in command execution workflows allow authenticated remote code execution when a matching workflow is configured. Affects Pandora ITSM 5.0.109-260603."
     },
     {
-      "id": "CVE-2026-5761",
-      "published": "2026-12-14T13:17:56.107",
-      "severity": "MEDIUM (5.6)",
-      "description": "An unbounded memory allocation vulnerability was found in QEMU. When processing a VIRTIO_BLK_T_ZONE_REPORT request with a large descriptor chain, the virtio-blk handler allocates memory without an upper bound check, allowing a malicious guest to cause a denial of service by triggering an excessive allocation and process abort."
-    },
-    {
-      "id": "CVE-2026-5763",
-      "published": "2026-12-14T13:17:56.307",
-      "severity": "HIGH (7.8)",
-      "description": "A heap buffer overflow vulnerability was found in QEMU. A time-of-check-time-of-use (TOCTOU) race condition on the virtio-scsi cdb_size configuration field, when an IOThread is configured, allows a guest to overflow the SCSI request buffer by up to 211 bytes with attacker-controlled data, potentially leading to arbitrary code execution on the host."
-    },
-    {
-      "id": "CVE-2026-63049",
-      "published": "2026-12-14T13:17:56.507",
+      "id": "CVE-2026-75788",
+      "published": "2026-12-15T10:20:07.993",
       "severity": "N/A",
-      "description": "Missing object-level authorization vulnerability in Apache StreamPipes Data Lake measurement writes allows an authenticated user with dataset write privileges to write data into measurements they do not have access to.\n\n\n\n\nThis issue affects Apache StreamPipes: from 0.98.0 before 0.99.0. \n\n\n\n\nUsers are recommended to upgrade to version 0.99.0, which fixes the issue."
+      "description": "A hardcoded shared secret and missing authentication checks in the chat API allow unauthenticated access to chat data and operations. Affects Pandora ITSM 5.0.109-260603."
+    },
+    {
+      "id": "CVE-2026-75789",
+      "published": "2026-12-15T10:20:08.120",
+      "severity": "N/A",
+      "description": "Missing destination and file type validation in the file uploader, combined with an AJAX authentication bypass, allows unauthenticated arbitrary file writes and remote code execution on deployments that execute uploaded files. Affects Pandora ITSM 5.0.109-260603."
+    },
+    {
+      "id": "CVE-2026-75790",
+      "published": "2026-12-15T10:20:08.263",
+      "severity": "N/A",
+      "description": "Unvalidated SQL table identifiers in inventory data retrieval, combined with an AJAX authentication bypass, allow unauthenticated disclosure of arbitrary database tables. Affects Pandora ITSM 5.0.109-260603."
+    },
+    {
+      "id": "CVE-2026-77821",
+      "published": "2026-12-15T10:20:08.390",
+      "severity": "MEDIUM (4.3)",
+      "description": "The Seo Wordpress plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 5.0.9 This is due to the /wp-json/aiseo/v1/bulk/update REST endpoint using a permission_callback (check_permission) that only verifies the generic edit_posts capability without performing a per-post ownership check inside AISEO_Bulk_Edit::bulk_update(). This makes it possible for authenticated attackers, with Contributor-level access and above, to modify SEO metadata (meta title, meta description, focus keyword, canonical URL, robots index/follow) for arbitrary posts they do not own, including posts belonging to Administrators and Editors."
     }
   ]
 }
