@@ -1,5 +1,126 @@
 {
-  "updated_at": "2026-12-17T12:46:21.464174+00:00",
-  "count": 0,
-  "cves": []
+  "updated_at": "2026-12-17T19:38:31.926238+00:00",
+  "count": 20,
+  "cves": [
+    {
+      "id": "CVE-2026-143945",
+      "published": "2026-12-17T19:18:16.647",
+      "severity": "CRITICAL (9.8)",
+      "description": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x."
+    },
+    {
+      "id": "CVE-2026-148670",
+      "published": "2026-12-17T19:18:23.460",
+      "severity": "HIGH (8.7)",
+      "description": "IBM WebSphere Application Server - Liberty 17.0.0.3 through 26.0.0.11 and IBM WebSphere Application Server 8.5, and 9.0 could allow a remote attacker to bypass security restrictions due to a server-side request forgery vulnerability."
+    },
+    {
+      "id": "CVE-2026-150954",
+      "published": "2026-12-17T19:18:28.733",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Path Traversal.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+    },
+    {
+      "id": "CVE-2026-150955",
+      "published": "2026-12-17T19:18:28.983",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Stored XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+    },
+    {
+      "id": "CVE-2026-150956",
+      "published": "2026-12-17T19:18:29.193",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Reflected XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+    },
+    {
+      "id": "CVE-2026-150957",
+      "published": "2026-12-17T19:18:29.430",
+      "severity": "HIGH (8.8)",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Cross Site Request Forgery.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+    },
+    {
+      "id": "CVE-2026-150958",
+      "published": "2026-12-17T19:18:29.687",
+      "severity": "MEDIUM (6.5)",
+      "description": "Missing Authorization vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+    },
+    {
+      "id": "CVE-2026-152689",
+      "published": "2026-12-17T19:18:31.287",
+      "severity": "HIGH (8.2)",
+      "description": "A missing authentication vulnerability exists in an internal Tenable Security Center service. An unauthenticated, remote attacker could read service metrics, and could send oversized request bodies that are parsed before authentication, which could degrade availability."
+    },
+    {
+      "id": "CVE-2026-152695",
+      "published": "2026-12-17T19:18:31.460",
+      "severity": "HIGH (7.1)",
+      "description": "An improper access control vulnerability exists in Tenable Security Center. An authenticated, remote Security Manager in one organization could view log entries that belong to another organization."
+    },
+    {
+      "id": "CVE-2026-152696",
+      "published": "2026-12-17T19:18:31.637",
+      "severity": "HIGH (8.8)",
+      "description": "A missing authorization vulnerability exists in Tenable Security Center in the function that switches the current user's organization context. The function does not check the caller's role, so an authenticated, remote user without administrative rights could obtain an Administrator token for the default organization."
+    },
+    {
+      "id": "CVE-2026-152699",
+      "published": "2026-12-17T19:18:31.793",
+      "severity": "HIGH (8.1)",
+      "description": "An improper privilege management vulnerability exists in Tenable Security Center in the user update API. Role changes are validated against the request instead of the resulting role, so an authenticated, remote user could reassign roles of other users."
+    },
+    {
+      "id": "CVE-2026-152700",
+      "published": "2026-12-17T19:18:31.950",
+      "severity": "MEDIUM (6.6)",
+      "description": "An incorrect authorization vulnerability exists in Tenable Security Center. An Administrator of the default organization could create an account whose name matches a linked user, which could then be reached through the organization switch function, allowing access beyond the administrator's intended scope."
+    },
+    {
+      "id": "CVE-2026-152701",
+      "published": "2026-12-17T19:18:32.107",
+      "severity": "HIGH (8.1)",
+      "description": "An incorrect authorization vulnerability exists in Tenable Security Center in the function that switches the current user's organization context. An authenticated, remote user without administrative rights could obtain Security Manager tokens for other organizations without supplying a password."
+    },
+    {
+      "id": "CVE-2026-155066",
+      "published": "2026-12-17T19:18:38.760",
+      "severity": "N/A",
+      "description": "Source review identified potential unauthorized hardware and managed-cluster actions in ORAN O2 IMS. Tenant-created AllocatedNode references can select a BareMetalHost in another namespace, with deletion potentially powering off and wiping the host. A separate NodeAllocationRequest name-based association can attach a tenant resource to another provisioning request and trigger managed-cluster credentials, RBAC or node operations."
+    },
+    {
+      "id": "CVE-2026-155223",
+      "published": "2026-12-17T19:18:39.383",
+      "severity": "MEDIUM (5.3)",
+      "description": "Krayin CRM before 2.2.7 contains a mass assignment vulnerability that allows unauthenticated attackers to control lead ownership by injecting an arbitrary leads[user_id] parameter into the public web-form submission endpoint. Attackers can submit a crafted form request specifying a guessable internal user ID to create leads and contacts attributed to arbitrary CRM users, corrupting ownership and audit data and polluting assignment-based workflows."
+    },
+    {
+      "id": "CVE-2026-16691",
+      "published": "2026-12-17T19:18:39.693",
+      "severity": "MEDIUM (6.5)",
+      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote attacker to perform unauthorized actions due to missing Cross-Site Request Forgery (CSRF) protections."
+    },
+    {
+      "id": "CVE-2026-76912",
+      "published": "2026-12-17T19:18:40.680",
+      "severity": "N/A",
+      "description": "Power Grid Model's Python JSON model deserializer does not limit nesting depth when building its internal buffers. Starting in version 1.6.0 and prior to version 1.13.111, an attacker who can supply sufficiently deeply nested JSON to an application using the parser can exhaust memory and terminate the host process. Version 1.13.111 is listed as patched."
+    },
+    {
+      "id": "CVE-2026-94466",
+      "published": "2026-12-17T19:18:41.347",
+      "severity": "N/A",
+      "description": "ChurchCRM is an open-source church management system. Prior to version 7.4.3, ChurchCRM's kiosk check-in, check-out, and notification actions verify that a device is accepted and assigned to an event, but do not verify that the targeted person belongs to its roster. An attacker able to act as an accepted kiosk can alter attendance and timeline records for people outside the roster and trigger email or SMS notifications to their families. Version 7.4.3 is listed as patched."
+    },
+    {
+      "id": "CVE-2026-97375",
+      "published": "2026-12-17T19:18:41.473",
+      "severity": "MEDIUM (4.9)",
+      "description": "CommaFeed is a self-hosted RSS reader. The optional server-side request forgery protection in versions 7.1.0 and prior does not recognize IPv6 Unique Local Addresses or IPv4 carrier-grade NAT space as internal. An authenticated user can cause the server to make requests to reachable services in those ranges even when operators enable the protection. Version 7.2.0 is listed as patched."
+    },
+    {
+      "id": "CVE-2026-97376",
+      "published": "2026-12-17T19:18:41.657",
+      "severity": "MEDIUM (6.5)",
+      "description": "CommaFeed is a self-hosted RSS reader. Prior to version 7.2.0, CommaFeed disables XML entity expansion limits for the entire JVM, and its OPML import path does not apply the feed parser's safeguards. An authenticated user can submit an OPML document that consumes server memory during entity expansion and crashes the process, denying service to all users. Version 7.2.0 is listed as patched."
+    }
+  ]
 }
