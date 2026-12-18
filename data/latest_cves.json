@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-18T09:21:59.281710+00:00",
+  "updated_at": "2026-12-18T17:36:27.888271+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-152422",
-      "published": "2026-12-18T09:18:19.963",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Diego Versiani Fluid Checkout for WooCommerce – Lite fluid-checkout allows Code Injection.This issue affects Fluid Checkout for WooCommerce – Lite: from n/a before 5.1.1."
+      "id": "CVE-2026-141348",
+      "published": "2026-12-18T17:17:58.487",
+      "severity": "LOW (3.1)",
+      "description": "In Progress® Kendo® UI for jQuery, versions prior to 2026.4.1214, an Improper Neutralization of Special Elements in Data Query Logic vulnerability exists, where the OData data source transports do not properly neutralize filter and sort settings, which can allow a remote attacker to alter the query results returned to a user who opens a crafted link, when the application builds these settings from untrusted input."
     },
     {
-      "id": "CVE-2026-152434",
-      "published": "2026-12-18T09:18:20.150",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in bPlugins Lottie Player block - Implement Lottie animations. embed-lottie-player allows Stored XSS.This issue affects Lottie Player block - Implement Lottie animations.: from n/a before 1.5.0."
+      "id": "CVE-2026-152680",
+      "published": "2026-12-18T17:18:10.287",
+      "severity": "HIGH (8.3)",
+      "description": "In JetBrains IntelliJ IDEA before 2025.2.6.6, 2025.3.6.4, 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Gradle JVM configuration"
     },
     {
-      "id": "CVE-2026-152436",
-      "published": "2026-12-18T09:18:20.330",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Kaliforms Kali Forms kali-forms allows Code Injection.This issue affects Kali Forms: from n/a before 2.4.36."
+      "id": "CVE-2026-152683",
+      "published": "2026-12-18T17:18:10.450",
+      "severity": "HIGH (8.3)",
+      "description": "In JetBrains IntelliJ IDEA before 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Maven toolchains configuration"
     },
     {
-      "id": "CVE-2026-152438",
-      "published": "2026-12-18T09:18:20.507",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP EasyCart WP EasyCart wp-easycart allows Code Injection.This issue affects WP EasyCart: from n/a before 6.0.10."
+      "id": "CVE-2026-152686",
+      "published": "2026-12-18T17:18:10.613",
+      "severity": "HIGH (7.8)",
+      "description": "In JetBrains PyCharm before 2026.3.2 code execution was possible via a crafted settings archive during settings import"
     },
     {
-      "id": "CVE-2026-152439",
-      "published": "2026-12-18T09:18:20.697",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in Kaliforms Kali Forms kali-forms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Kali Forms: from n/a before 2.4.36."
+      "id": "CVE-2026-152687",
+      "published": "2026-12-18T17:18:10.773",
+      "severity": "HIGH (7.8)",
+      "description": "In JetBrains DataGrip before 2026.1.4.3, 2026.2.9, 2026.3.2 code execution was possible in untrusted projects via SQL data source settings"
     },
     {
-      "id": "CVE-2026-152440",
-      "published": "2026-12-18T09:18:20.877",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in wappointment Wappointment wappointment allows Stored XSS.This issue affects Wappointment: from n/a before 2.7.8."
+      "id": "CVE-2026-152688",
+      "published": "2026-12-18T17:18:10.927",
+      "severity": "HIGH (7.8)",
+      "description": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via the project interpreter during PEP 8 checks and Quick Documentation"
     },
     {
-      "id": "CVE-2026-152441",
-      "published": "2026-12-18T09:18:21.060",
-      "severity": "MEDIUM (4.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Dev4Press GD bbPress Tools gd-bbpress-tools allows Code Injection.This issue affects GD bbPress Tools: from n/a before 4.2."
+      "id": "CVE-2026-152690",
+      "published": "2026-12-18T17:18:11.093",
+      "severity": "HIGH (7.8)",
+      "description": "In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration"
     },
     {
-      "id": "CVE-2026-152442",
-      "published": "2026-12-18T09:18:21.243",
-      "severity": "MEDIUM (5.3)",
-      "description": "Generation of Error Message Containing Sensitive Information vulnerability in wappointment Wappointment wappointment allows Retrieve Embedded Sensitive Data.This issue affects Wappointment: from n/a before 2.7.8."
+      "id": "CVE-2026-152692",
+      "published": "2026-12-18T17:18:11.293",
+      "severity": "HIGH (7.8)",
+      "description": "In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server debugger tools"
     },
     {
-      "id": "CVE-2026-152445",
-      "published": "2026-12-18T09:18:21.423",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Blubrry Podcasting PowerPress Podcasting powerpress allows Stored XSS.This issue affects PowerPress Podcasting: from n/a before 11.19.0."
+      "id": "CVE-2026-152693",
+      "published": "2026-12-18T17:18:11.493",
+      "severity": "HIGH (7.0)",
+      "description": "In JetBrains IntelliJ Platform before 2026.3.2 arbitrary file write was possible via backend IDE archive installation"
     },
     {
-      "id": "CVE-2026-152446",
-      "published": "2026-12-18T09:18:21.707",
-      "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in PublishPress PublishPress Revisions revisionary allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects PublishPress Revisions: from n/a before 4.4.1."
+      "id": "CVE-2026-152702",
+      "published": "2026-12-18T17:18:11.700",
+      "severity": "HIGH (7.8)",
+      "description": "In JetBrains DataGrip before 2026.3.2 code execution was possible in Safe Mode via data source history"
     },
     {
-      "id": "CVE-2026-152448",
-      "published": "2026-12-18T09:18:21.940",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Awesomemotive Charitable charitable allows Code Injection.This issue affects Charitable: from n/a before 1.8.16."
+      "id": "CVE-2026-152703",
+      "published": "2026-12-18T17:18:11.860",
+      "severity": "HIGH (7.1)",
+      "description": "In JetBrains PyCharm before 2026.3.2, 2026.2.7, 2026.1.5.3, 2025.3.6.4, 2025.2.6.5 arbitrary file read was possible via untrusted Jupyter notebooks"
     },
     {
-      "id": "CVE-2026-152451",
-      "published": "2026-12-18T09:18:22.123",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Kaliforms Kali Forms kali-forms allows Stored XSS.This issue affects Kali Forms: from n/a before 2.4.36."
+      "id": "CVE-2026-152704",
+      "published": "2026-12-18T17:18:12.037",
+      "severity": "MEDIUM (5.5)",
+      "description": "In JetBrains PyCharm before 2026.3.2 local file disclosure was possible via the reStructuredText preview"
     },
     {
-      "id": "CVE-2026-152452",
-      "published": "2026-12-18T09:18:22.307",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Liquid Web / StellarWP Virtue/Ascend/Pinnacle Toolkit virtue-toolkit allows Stored XSS.This issue affects Virtue/Ascend/Pinnacle Toolkit: from n/a before 4.9.13."
+      "id": "CVE-2026-152705",
+      "published": "2026-12-18T17:18:12.227",
+      "severity": "HIGH (8.6)",
+      "description": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via a project virtual environment"
     },
     {
-      "id": "CVE-2026-153831",
-      "published": "2026-12-18T09:18:22.500",
+      "id": "CVE-2026-152748",
+      "published": "2026-12-18T17:18:12.390",
+      "severity": "HIGH (8.8)",
+      "description": "In JetBrains IntelliJ Platform before 2026.2.7, 2026.3.2 unauthorized plugin repository configuration was possible from a Remote Development backend"
+    },
+    {
+      "id": "CVE-2026-154229",
+      "published": "2026-12-18T17:18:18.587",
+      "severity": "MEDIUM (6.1)",
+      "description": "In JetBrains DataGrip before 2026.3.2 stored database credentials could be sent to another host via the MCP connection editing tool"
+    },
+    {
+      "id": "CVE-2026-155261",
+      "published": "2026-12-18T17:18:19.860",
+      "severity": "HIGH (7.2)",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web) versions 10.1.4 and 10.2.0 allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts."
+    },
+    {
+      "id": "CVE-2026-155269",
+      "published": "2026-12-18T17:18:20.380",
+      "severity": "LOW (1.9)",
+      "description": "A flaw was found in shim. A local attacker with elevated privileges can exploit this issue during system boot by repeatedly loading and unloading a secondary bootloader image without executing it. This action creates a use-after-free condition, where firmware protocol references remain pointing to memory that has already been released. Consequently, a subsequent system read accessing this freed memory can trigger a system crash, resulting in a denial of service."
+    },
+    {
+      "id": "CVE-2026-155749",
+      "published": "2026-12-18T17:18:23.217",
       "severity": "N/A",
-      "description": "In Eclipse Vert.x versions [4.0.0,4.5.37] or [5.0.0,5.2.4], the Vert.x HTTP client handles the `100 (Continue)` and `103 (Early Hints)` interim responses, but treats any other `1xx` response (other than `101`), for instance `102 (Processing)`, as the final response of the request.\n\n\n\nWith HTTP/1.1 the request then ends and its connection is returned to the pool while the actual response is still expected. The actual response is delivered to the next request using that connection, and every following response on the connection is delivered to the wrong request."
+      "description": "XWiki Platform is a generic wiki platform.\n\n\n\nThe LESS CSS module is bundled with XWiki Standard, so every XWiki Standard instance is affected.\n\n\n\nUsers with edit rights are able to execute scripts by creating XWiki.StyleSheetExtension.\n\n\n\nA patch has been provided in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1.\n\n\n\nThere's no direct workaround in XWiki Standard itself except upgrading."
     },
     {
-      "id": "CVE-2026-154219",
-      "published": "2026-12-18T09:18:22.637",
+      "id": "CVE-2026-155760",
+      "published": "2026-12-18T17:18:23.367",
       "severity": "N/A",
-      "description": "In Eclipse Grizzly versions before 5.0.4, the HTTP/2 server does not limit the rate at which a client resets streams. A stream that the client resets with RST_STREAM frees its slot of the maximum concurrent streams at once, although its request has already been dispatched, so a remote, unauthenticated client can open and reset streams in a loop on a single connection and make the server start an unbounded number of requests (the HTTP/2 Rapid Reset pattern, CVE-2023-44487), exhausting worker threads, the task queue and heap memory."
+      "description": "XWiki Platform is a generic wiki platform. The BlockNote integration is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected.\n\n\n\nAn attacker who has edit right on an XWiki instance with the BlockNote integration (currently still experimental) installed can create a malicious page that contains dangerous script macros that are executed when an admin views a crafted URL. It is sufficient if the URL is loaded via an image that is embedded in a page or a comment, making the admin interaction very likely. With this attack, the attacker can obtain full remote code execution, compromising the confidentiality, integrity and availability of the whole XWiki instance.\n\n\n\nThe vulnerability has been patched in XWiki 18.4.3 and 18.6.0 by executing the content of the editor on first load with the author's rights instead of the current user's rights.\n\n\n\nWe're not aware of any workarounds."
     },
     {
-      "id": "CVE-2026-155273",
-      "published": "2026-12-18T09:18:23.100",
-      "severity": "MEDIUM (6.3)",
-      "description": "A weakness has been identified in togettoyou hub-mirror up to 0a3cd37378e049a51b02edca7092fc6c670fff26. The affected element is an unknown function of the file .github/workflows/hub-mirror.yml of the component GitHub Actions Issue-Mirror Workflow. This manipulation of the argument content causes code injection. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The reported GitHub issue was closed automatically due to inactivity."
-    },
-    {
-      "id": "CVE-2026-155274",
-      "published": "2026-12-18T09:18:23.360",
-      "severity": "HIGH (7.3)",
-      "description": "A security vulnerability has been detected in vadimdemedes video-thumb up to 0.0.3. The impacted element is the function extract of the file lib/video-thumb.js. Such manipulation of the argument path/destPath/time/size leads to os command injection. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
-    },
-    {
-      "id": "CVE-2026-155275",
-      "published": "2026-12-18T09:18:23.630",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was detected in arthajonar voucher-management-system up to 91e6685736e876356f55bb427669fa022bf70799. This affects the function store of the file app/Http/Controllers/VoucherRegistrationController.php. Performing a manipulation of the argument code results in missing authentication. The attack can be initiated remotely. The exploit is now public and may be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-155276",
-      "published": "2026-12-18T09:18:23.920",
-      "severity": "HIGH (7.3)",
-      "description": "A flaw has been found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. This impacts the function check_login of the file login.php. Executing a manipulation of the argument firstname can lead to sql injection. The attack can be launched remotely. The exploit has been published and may be used. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-155504",
-      "published": "2026-12-18T09:18:24.193",
-      "severity": "N/A",
-      "description": "The convert_markdown_to_pdf expansion module in MISP misp-modules converts user-supplied Markdown to PDF via Pandoc. Prior to this patch, the sanitize_ast function only inspected top-level block nodes of the Pandoc document and did not recurse into nested structures. Raw HTML content (RawBlock and RawInline nodes) embedded within nested elements such as block quotes, bullet lists, table cells, or emphasized paragraphs was therefore passed through to the Pandoc renderer without being converted to literal/escaped code. In addition, YAML front matter was forwarded verbatim, allowing an attacker to set Pandoc metadata fields (e.g., css, header-includes) that configure the HTML template used during PDF generation. An attacker who can supply crafted Markdown to this module may inject raw HTML or manipulate template configuration, potentially leading to HTML injection or unintended template behavior in the generated output. The patch does not provide evidence of the exact rendering context, authentication requirements, or whether the intermediate HTML is exposed to a browser, so the full security impact (e.g., cross-site scripting versus content spoofing) cannot be determined from the patch alone."
+      "id": "CVE-2026-94555",
+      "published": "2026-12-18T17:18:25.373",
+      "severity": "HIGH (7.5)",
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. nfdump's nfcapd collector accepts an IPFIX template with a zero-length fixed field that can leave the data record parser unable to advance. An unauthenticated exporter whose traffic the listener accepts can cause the loop to consume CPU and repeatedly emit records, growing the collector's output file until a size limit or disk capacity is reached. Version 1.7.9 is listed as patched."
     }
   ]
 }
