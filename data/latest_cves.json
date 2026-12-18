@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-17T19:38:31.926238+00:00",
+  "updated_at": "2026-12-18T00:22:00.687274+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-143945",
-      "published": "2026-12-17T19:18:16.647",
+      "id": "CVE-2026-155369",
+      "published": "2026-12-17T23:21:14.080",
+      "severity": "HIGH (7.1)",
+      "description": "Rocket.Chat before 9.0.0 contains a NoSQL injection vulnerability that allows authenticated users with manage-own integrations permissions to modify other users' integrations by passing MongoDB operator objects as integrationId. Attackers can supply operators like $ne or $regex so the ownership check matches their own integration while findOneAndUpdate overwrites another user's token, URLs, target channel and script."
+    },
+    {
+      "id": "CVE-2026-155370",
+      "published": "2026-12-17T23:21:14.290",
+      "severity": "MEDIUM (6.8)",
+      "description": "Network UPS Tools (NUT) through 2.8.5 contains a heap out-of-bounds write vulnerability in HIDParse() in drivers/hidparser.c that fails to bound UsageSize against USAGE_TAB_SIZE. Attackers with a malicious USB device can send a HID report descriptor with over 50 Usage items to corrupt the usbhid-ups driver heap and crash it."
+    },
+    {
+      "id": "CVE-2026-155371",
+      "published": "2026-12-17T23:21:14.490",
+      "severity": "MEDIUM (6.5)",
+      "description": "SuiteCRM before 7.15.3 and 8.x before 8.10.3 contains an SQL injection vulnerability in AOR_Report::build_report_query_where() that appends unvalidated report condition field names to the WHERE clause. Authenticated users with default report-creation roles can save a condition field containing a subquery to extract administrator password hashes through time-based blind injection."
+    },
+    {
+      "id": "CVE-2026-155372",
+      "published": "2026-12-17T23:21:14.697",
+      "severity": "MEDIUM (6.5)",
+      "description": "SuiteCRM before 7.15.3 and 8.x before 8.10.3 contains an sql injection vulnerability in AOR_Report::build_report_query_where() that allows authenticated users to inject SQL through unvalidated Date condition interval values. Attackers with default report-creation rights can supply SQL expressions in parameter_date_time[] via the changeReportPage action to extract database contents, including administrator password hashes, through time-based blind techniques."
+    },
+    {
+      "id": "CVE-2026-134905",
+      "published": "2026-12-18T00:17:46.133",
       "severity": "CRITICAL (9.8)",
-      "description": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::ParseJsonValue() returns early from several syntax error paths without unwinding its continuation stack, so the per-level HandleScopes are closed out of order and a handle block that is still in use is released and later reused. The call throws a SyntaxError as expected, and catching it does not help, but the process keeps running with corrupted memory. A remote, unauthenticated attacker who can send JSON to an application, for example through a request body parsed with JSON.parse() or a framework JSON body parser, can crash the process and, as demonstrated to the project, execute arbitrary code. This vulnerability affects Node.js 26.x."
+      "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT\nships with hard-coded credentials for the administrative interface, including the super-user credential and the administrator credential. An attacker who knows or guesses these credentials can authenticate to the web management interface, or use the default super-user credential with an exposed Telnet service, to gain full administrative or root access to the device."
     },
     {
-      "id": "CVE-2026-148670",
-      "published": "2026-12-17T19:18:23.460",
+      "id": "CVE-2026-138271",
+      "published": "2026-12-18T00:17:46.317",
+      "severity": "MEDIUM (4.3)",
+      "description": "In Revive Adserver through 6.1.0, the Ad Network VAST URL of Inline Network Video Ad banners is placed in a CDATA section without escaping CDATA terminators. An advertiser user allowed to modify their own banners can inject elements into VAST responses served for a publisher's zone. A crafted TrackingEvents block can suppress the ad server's video playback event records and redirect tracking requests to an attacker-controlled endpoint. This issue exists because of an incomplete fix for CVE-2026-133206."
+    },
+    {
+      "id": "CVE-2026-138272",
+      "published": "2026-12-18T00:17:46.493",
+      "severity": "MEDIUM (5.4)",
+      "description": "In Revive Adserver through 6.1.0, a legacy code path in tracker-edit.php loads a tracker using the advertiser ID supplied in the request, while only access to that advertiser is checked. An authenticated manager can view the name, description and settings of a tracker belonging to another agency, and by saving the form, rename it and move it under one of their own advertisers. Access to conversion data of another agency was not demonstrated."
+    },
+    {
+      "id": "CVE-2026-142705",
+      "published": "2026-12-18T00:17:46.687",
       "severity": "HIGH (8.7)",
-      "description": "IBM WebSphere Application Server - Liberty 17.0.0.3 through 26.0.0.11 and IBM WebSphere Application Server 8.5, and 9.0 could allow a remote attacker to bypass security restrictions due to a server-side request forgery vulnerability."
+      "description": "Release 0.77.4 added two gRPC methods for the remote filestore, FSWriteBuffer and FSDelete. Their permission check lists READ_RESULTS next to DATASTORE_ACCESS, and checkToken treats the listed permissions as alternatives. A principal that only has READ_RESULTS, such as an API client certificate with the reader role, can therefore write, overwrite and delete files in the server's filestore."
     },
     {
-      "id": "CVE-2026-150954",
-      "published": "2026-12-17T19:18:28.733",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Path Traversal.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+      "id": "CVE-2026-142765",
+      "published": "2026-12-18T00:17:46.900",
+      "severity": "MEDIUM (5.9)",
+      "description": "Hinemos provided by NTT DATA INTELLILINK Corporation contains an improper authentication vulnerability, which may allow repository registration information for the managed node to be obtained by a remote unauthenticated attacker who can connect via network to the server where the product is running."
     },
     {
-      "id": "CVE-2026-150955",
-      "published": "2026-12-17T19:18:28.983",
+      "id": "CVE-2026-144285",
+      "published": "2026-12-18T00:17:47.107",
+      "severity": "CRITICAL (10.0)",
+      "description": "Netis Systems MW5360 Router\n contains a hidden, undocumented function in its web management interface, which could allow an unauthenticated remote attacker to gain full administrative control of the device, execute arbitrary commands, and disrupt network connectivity."
+    },
+    {
+      "id": "CVE-2026-146410",
+      "published": "2026-12-18T00:17:47.313",
       "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Stored XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
+      "description": "Tenda HG15 AX1500 Wi-Fi VoIP XPON ONT \n\ncontains an undocumented pre-authentication backdoor that allows an unauthenticated attacker on the local network to modify firewall rules and expose a root-owned telnet service. The telnet service still requires valid credentials for login. On devices retaining the factory-default super-user credential, it can be used to complete login and obtain a root shell."
     },
     {
-      "id": "CVE-2026-150956",
-      "published": "2026-12-17T19:18:29.193",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Reflected XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
-    },
-    {
-      "id": "CVE-2026-150957",
-      "published": "2026-12-17T19:18:29.430",
-      "severity": "HIGH (8.8)",
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Cross Site Request Forgery.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
-    },
-    {
-      "id": "CVE-2026-150958",
-      "published": "2026-12-17T19:18:29.687",
-      "severity": "MEDIUM (6.5)",
-      "description": "Missing Authorization vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.24."
-    },
-    {
-      "id": "CVE-2026-152689",
-      "published": "2026-12-17T19:18:31.287",
-      "severity": "HIGH (8.2)",
-      "description": "A missing authentication vulnerability exists in an internal Tenable Security Center service. An unauthenticated, remote attacker could read service metrics, and could send oversized request bodies that are parsed before authentication, which could degrade availability."
-    },
-    {
-      "id": "CVE-2026-152695",
-      "published": "2026-12-17T19:18:31.460",
-      "severity": "HIGH (7.1)",
-      "description": "An improper access control vulnerability exists in Tenable Security Center. An authenticated, remote Security Manager in one organization could view log entries that belong to another organization."
-    },
-    {
-      "id": "CVE-2026-152696",
-      "published": "2026-12-17T19:18:31.637",
-      "severity": "HIGH (8.8)",
-      "description": "A missing authorization vulnerability exists in Tenable Security Center in the function that switches the current user's organization context. The function does not check the caller's role, so an authenticated, remote user without administrative rights could obtain an Administrator token for the default organization."
-    },
-    {
-      "id": "CVE-2026-152699",
-      "published": "2026-12-17T19:18:31.793",
-      "severity": "HIGH (8.1)",
-      "description": "An improper privilege management vulnerability exists in Tenable Security Center in the user update API. Role changes are validated against the request instead of the resulting role, so an authenticated, remote user could reassign roles of other users."
-    },
-    {
-      "id": "CVE-2026-152700",
-      "published": "2026-12-17T19:18:31.950",
-      "severity": "MEDIUM (6.6)",
-      "description": "An incorrect authorization vulnerability exists in Tenable Security Center. An Administrator of the default organization could create an account whose name matches a linked user, which could then be reached through the organization switch function, allowing access beyond the administrator's intended scope."
-    },
-    {
-      "id": "CVE-2026-152701",
-      "published": "2026-12-17T19:18:32.107",
-      "severity": "HIGH (8.1)",
-      "description": "An incorrect authorization vulnerability exists in Tenable Security Center in the function that switches the current user's organization context. An authenticated, remote user without administrative rights could obtain Security Manager tokens for other organizations without supplying a password."
-    },
-    {
-      "id": "CVE-2026-155066",
-      "published": "2026-12-17T19:18:38.760",
+      "id": "CVE-2026-149223",
+      "published": "2026-12-18T00:17:47.493",
       "severity": "N/A",
-      "description": "Source review identified potential unauthorized hardware and managed-cluster actions in ORAN O2 IMS. Tenant-created AllocatedNode references can select a BareMetalHost in another namespace, with deletion potentially powering off and wiping the host. A separate NodeAllocationRequest name-based association can attach a tenant resource to another provisioning request and trigger managed-cluster credentials, RBAC or node operations."
+      "description": "Exposure of Sensitive Information to an Unauthorized Actor (CWE-200) in QCOW2 cluster offset validation (QcowState::is_refcount_addressable_cluster_offset in block/src/formats/qcow/metadata.rs) in Cloud Hypervisor versions before 54.2 allows a guest to corrupt the metadata of a writable QCOW2 disk image and read arbitrary host files accessible to the Cloud Hypervisor process when the disk is configured with backing_files=on.\n\n\n\nBecause is_refcount_addressable_cluster_offset() only verified that an L2 cluster offset was cluster-aligned and within the refcount bound without rejecting host cluster offset 0, a crafted L2 entry with only the copied flag set mapped a guest cluster onto host cluster 0 (the QCOW2 image header). Guest writes through that cluster could overwrite the QCOW2 header's backing file offset and path, causing a subsequent open with backing_files=on (off by default in v50.0 and later; always enabled prior to v50.0) to read arbitrary host files constrained only by the Cloud Hypervisor process privileges.\n\n\n\nThis issue is fixed in Cloud Hypervisor v54.2 (commit 5b8ecd4eeb30369015955604fbf2f1959b83a2d0) and v55.0 (commit 6223afe445165fe7b7b3dd9add84c0a75783b65c) by rejecting cluster offset 0 in is_refcount_addressable_cluster_offset()."
     },
     {
-      "id": "CVE-2026-155223",
-      "published": "2026-12-17T19:18:39.383",
-      "severity": "MEDIUM (5.3)",
-      "description": "Krayin CRM before 2.2.7 contains a mass assignment vulnerability that allows unauthenticated attackers to control lead ownership by injecting an arbitrary leads[user_id] parameter into the public web-form submission endpoint. Attackers can submit a crafted form request specifying a guessable internal user ID to create leads and contacts attributed to arbitrary CRM users, corrupting ownership and audit data and polluting assignment-based workflows."
+      "id": "CVE-2026-155178",
+      "published": "2026-12-18T00:17:47.677",
+      "severity": "CRITICAL (9.9)",
+      "description": "A vulnerability was found in DrayTek Vigor2960 1.5.1.6. This vulnerability affects the function app_guest_export of the file /cgi-bin/mainfunction.cgi. Performing a manipulation of the argument filename results in heap-based buffer overflow. The attack may be initiated remotely. The exploit has been made public and could be used. Upgrading to version 1.5.1.7 is able to resolve this issue. It is recommended to upgrade the affected component. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\""
     },
     {
-      "id": "CVE-2026-16691",
-      "published": "2026-12-17T19:18:39.693",
-      "severity": "MEDIUM (6.5)",
-      "description": "IBM Content Cortex 26.0.0.0 and 26.0.1.0 could allow a remote attacker to perform unauthorized actions due to missing Cross-Site Request Forgery (CSRF) protections."
-    },
-    {
-      "id": "CVE-2026-76912",
-      "published": "2026-12-17T19:18:40.680",
-      "severity": "N/A",
-      "description": "Power Grid Model's Python JSON model deserializer does not limit nesting depth when building its internal buffers. Starting in version 1.6.0 and prior to version 1.13.111, an attacker who can supply sufficiently deeply nested JSON to an application using the parser can exhaust memory and terminate the host process. Version 1.13.111 is listed as patched."
-    },
-    {
-      "id": "CVE-2026-94466",
-      "published": "2026-12-17T19:18:41.347",
-      "severity": "N/A",
-      "description": "ChurchCRM is an open-source church management system. Prior to version 7.4.3, ChurchCRM's kiosk check-in, check-out, and notification actions verify that a device is accepted and assigned to an event, but do not verify that the targeted person belongs to its roster. An attacker able to act as an accepted kiosk can alter attendance and timeline records for people outside the roster and trigger email or SMS notifications to their families. Version 7.4.3 is listed as patched."
-    },
-    {
-      "id": "CVE-2026-97375",
-      "published": "2026-12-17T19:18:41.473",
+      "id": "CVE-2026-155180",
+      "published": "2026-12-18T00:17:47.933",
       "severity": "MEDIUM (4.9)",
-      "description": "CommaFeed is a self-hosted RSS reader. The optional server-side request forgery protection in versions 7.1.0 and prior does not recognize IPv6 Unique Local Addresses or IPv4 carrier-grade NAT space as internal. An authenticated user can cause the server to make requests to reachable services in those ranges even when operators enable the protection. Version 7.2.0 is listed as patched."
+      "description": "A vulnerability was determined in DrayTek Vigor2960 1.5.1.6. This issue affects some unknown processing of the file mainfunction.cgi of the component cfgimport. Executing a manipulation can lead to stack-based buffer overflow. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. Upgrading to version 1.5.1.7 is capable of addressing this issue. Upgrading the affected component is advised. The vendor explains: \"1.5.1.6 isn't the latest version of 2960, the latest version fixes many security issues.\""
     },
     {
-      "id": "CVE-2026-97376",
-      "published": "2026-12-17T19:18:41.657",
-      "severity": "MEDIUM (6.5)",
-      "description": "CommaFeed is a self-hosted RSS reader. Prior to version 7.2.0, CommaFeed disables XML entity expansion limits for the entire JVM, and its OPML import path does not apply the feed parser's safeguards. An authenticated user can submit an OPML document that consumes server memory during entity expansion and crashes the process, denying service to all users. Version 7.2.0 is listed as patched."
+      "id": "CVE-2026-93702",
+      "published": "2026-12-18T00:17:48.390",
+      "severity": "MEDIUM (4.7)",
+      "description": "In Revive Adserver through 6.1.0, the backcolor and bordercolor request parameters are reflected without escaping in the colour swatches of the adlayer invocation settings. An attacker can craft a link to the invocation page of an interstitial zone that executes JavaScript in the administration interface when a logged-in user opens it. An existing interstitial zone is required; such zones can no longer be created through the user interface, but may exist on upgraded installations or be created through the API."
+    },
+    {
+      "id": "CVE-2026-93703",
+      "published": "2026-12-18T00:17:48.560",
+      "severity": "LOW (3.1)",
+      "description": "In Revive Adserver through 6.1.0, the channels referenced in a banner's delivery rules are not validated when saved. An authenticated manager can reference a channel belonging to another agency in the delivery rules of their own banner, and then use anonymous delivery requests to infer, one condition at a time, the targeting rules of that channel. Modification of other agencies' data is not possible."
+    },
+    {
+      "id": "CVE-2026-93704",
+      "published": "2026-12-18T00:17:48.730",
+      "severity": "MEDIUM (4.3)",
+      "description": "In Revive Adserver through 6.1.0, the website list of the report scope field is not filtered for advertiser users whose banners are not linked to any zone. Such users can see the names and identifiers of the websites of all agencies, and use them as report scope. The disclosure is limited to website names and identifiers. This issue exists because of an incomplete fix for CVE-2026-133205."
+    },
+    {
+      "id": "CVE-2026-93705",
+      "published": "2026-12-18T00:17:48.900",
+      "severity": "MEDIUM (4.3)",
+      "description": "In Revive Adserver through 6.1.0, the API does not enforce some of the permissions that managers can grant or deny to advertiser and website users. A website user can delete zones of their website while the zone deletion permission is denied, and an advertiser user allowed to modify banners can activate or deactivate them while the corresponding permissions are denied. Only objects belonging to the user's own account are affected."
+    },
+    {
+      "id": "CVE-2026-93706",
+      "published": "2026-12-18T00:17:49.063",
+      "severity": "MEDIUM (4.2)",
+      "description": "In Revive Adserver through 6.1.0, the access checks of a single request can be performed against different accounts, because the active account is automatically switched to the one owning each checked object. An authenticated manager also linked to an advertiser or website account of another agency can move banners, campaigns and zones between agencies, and copy the delivery rules of a banner onto banners and campaigns of any agency on the installation. The names of the destination campaigns are also disclosed."
+    },
+    {
+      "id": "CVE-2026-94551",
+      "published": "2026-12-18T00:17:49.240",
+      "severity": "HIGH (7.5)",
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.0.1 through 1.7.8, nfdump's nfcapd collector can free an IPFIX data-template sequencer during Options Template replacement without updating links in the sequencer ring. An unauthenticated sender who can reach the collector can induce a stale-pointer access during subsequent sub-template processing and crash the collector. Version 1.7.9 contains a patch."
     }
   ]
 }
