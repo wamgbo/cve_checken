@@ -1,5 +1,54 @@
 {
-  "updated_at": "2026-12-19T04:48:11.584790+00:00",
-  "count": 0,
-  "cves": []
+  "updated_at": "2026-12-19T11:47:49.924928+00:00",
+  "count": 8,
+  "cves": [
+    {
+      "id": "CVE-2026-128977",
+      "published": "2026-12-19T06:07:42.990",
+      "severity": "HIGH (7.8)",
+      "description": "Use-after-free in the NXP Vivante/Galcore GPU kernel\ndriver's DRM/Galcore bridge may allow a local low-privileged attacker to\nrelease video memory prematurely through the DRM interface, potentially\nresulting in arbitrary kernel memory modification and privilege escalation. The\naffected code is built only when gcdENABLE_DRM is enabled, a setting\nintended for Android configurations of NXP i.MX SoCs that integrate a Vivante\nGPU. \n\nAffected versions: 6.4.11.p3 and before. Fixed in version\n6.4.11.p4."
+    },
+    {
+      "id": "CVE-2026-150281",
+      "published": "2026-12-19T06:36:42.570",
+      "severity": "MEDIUM (5.4)",
+      "description": "a-template.js is a JavaScript template engine. In versions up to and including 0.8.1, the updateDataByString, remove, and removeDataByString helpers walk attacker-controlled paths from template data attributes without blocking prototype names such as __proto__, constructor, or prototype. When an application renders untrusted markup, this can modify Object.prototype or Function.prototype and affect later template updates and other code in the page. Version 0.8.2 fixes the issue."
+    },
+    {
+      "id": "CVE-2026-152009",
+      "published": "2026-12-19T06:38:47.637",
+      "severity": "N/A",
+      "description": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource plugin can cause its code to run with the server process's privileges, which may be root in the default container. Version 4.0.0 fixes the issue."
+    },
+    {
+      "id": "CVE-2026-155713",
+      "published": "2026-12-19T06:41:30.687",
+      "severity": "MEDIUM (6.2)",
+      "description": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) may allow an unauthorized access to protected firmware contents."
+    },
+    {
+      "id": "CVE-2026-155714",
+      "published": "2026-12-19T06:41:31.410",
+      "severity": "HIGH (8.8)",
+      "description": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) SSH configuration access controls may allow to potentially execute code\nwith elevated permissions."
+    },
+    {
+      "id": "CVE-2026-155715",
+      "published": "2026-12-19T06:41:31.583",
+      "severity": "HIGH (8.8)",
+      "description": "A security vulnerability in HPE Integrated Lights-Out\n7 (iLO 7) in webserver privilege management may allow to potentially execute code with\nelevated permissions."
+    },
+    {
+      "id": "CVE-2026-155716",
+      "published": "2026-12-19T06:41:31.747",
+      "severity": "CRITICAL (9.1)",
+      "description": "A vulnerability in HPE Integrated\nLights-Out 7 (iLO 7) Firmware Update Manager (FUM)  may allow an\nauthenticated privileged user  to cause memory corruption, potentially\nleading to arbitrary code\nexecution or denial of service through a specially crafted firmware\npackage."
+    },
+    {
+      "id": "CVE-2026-155940",
+      "published": "2026-12-19T06:41:38.533",
+      "severity": "MEDIUM (4.8)",
+      "description": "### Summary\n\nStarlette's router accepted request paths with a trailing newline (`%0A`), allowing a request such as `/admin%0A` to match the `/admin` route.\n\n### Impact\n\nApplications relying on an upstream reverse proxy, API gateway, ingress controller, or middleware to enforce exact path-based access controls can have those rules bypassed when the front layer forwards `/admin%0A` and Starlette dispatches it to `/admin` ([CWE-436](https://cwe.mitre.org/data/definitions/436.html)). Frameworks built on Starlette, such as FastAPI, are also affected.\n\nApplications that enforce authorization on endpoints or route dependencies rather than exact path matching are not affected.\n\n### Mitigation\n\nUpgrade to Starlette `1.11.1` or later. As defense in depth, do not rely solely on exact path-string comparisons in proxies or middleware for authorization."
+    }
+  ]
 }
