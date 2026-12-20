@@ -1,5 +1,126 @@
 {
-  "updated_at": "2026-12-20T17:06:52.458214+00:00",
-  "count": 0,
-  "cves": []
+  "updated_at": "2026-12-20T21:23:05.170668+00:00",
+  "count": 20,
+  "cves": [
+    {
+      "id": "CVE-2026-156173",
+      "published": "2026-12-20T21:17:16.480",
+      "severity": "LOW (3.7)",
+      "description": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 reuses the stack limit of the original native stack when a host function synchronously re-enters Wasm on a different native stack. A malicious Wasm guest can overflow the native stack to crash the host process under Cranelift or access memory on other native stacks under Winch."
+    },
+    {
+      "id": "CVE-2026-156174",
+      "published": "2026-12-20T21:17:16.723",
+      "severity": "MEDIUM (5.3)",
+      "description": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 copies resource translation state into nested component instantiations, compiling a component exported from a nested instance with an abstract instead of concrete resource type. A malicious component can instantiate that exported component, pass it a resource, and transfer an own handle to trigger an assertion panic that crashes the host."
+    },
+    {
+      "id": "CVE-2026-156175",
+      "published": "2026-12-20T21:17:16.950",
+      "severity": "HIGH (7.5)",
+      "description": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 lacks Spectre bounds-check guards for the bulk memory operations memory.copy and memory.fill when explicit bounds-checking is enabled. A malicious Wasm guest with high-precision timing can trigger misspeculated out-of-bounds bulk memory operations to read an adjacent guest's memory or host memory at a relatively high bit-rate."
+    },
+    {
+      "id": "CVE-2026-156176",
+      "published": "2026-12-20T21:17:17.163",
+      "severity": "MEDIUM (5.3)",
+      "description": "Wasmtime 46.0.0 before 48.0.11 and 49.0.0 before 50.0.4 allows the GuestTask behind a Component Model subtask to be reused after the subtask is canceled with subtask.cancel, even though the guest has not dropped the subtask. A malicious guest can cancel an async subtask, get its GuestTask reused for a sync call that yields, then call subtask.cancel again, causing a host panic (denial of service)."
+    },
+    {
+      "id": "CVE-2026-156177",
+      "published": "2026-12-20T21:17:17.363",
+      "severity": "MEDIUM (5.3)",
+      "description": "Wasmtime 46.0.0 before 48.0.11 and 49.0.0 before 50.0.4 mishandles internal stream state when a partially read pending stream write is cancelled, so an .unwrap() in DirectSource::remaining panics. A malicious component-model-async guest with WASI access can partially read its own write, pass the readable end to a host consumer such as stdout, and call stream.cancel-write to crash the host."
+    },
+    {
+      "id": "CVE-2026-156178",
+      "published": "2026-12-20T21:17:17.557",
+      "severity": "MEDIUM (5.3)",
+      "description": "Wasmtime from 50.0.0 before 50.0.4 contains a denial-of-service vulnerability that allows untrusted guest components to abort the host process by triggering internal errors in the component-model async scheduler. Attackers can return blocking synchronous calls out of order or exhaust the store's internal table with immediately-completing async calls, dropping suspended fibers improperly and crashing the host."
+    },
+    {
+      "id": "CVE-2026-156179",
+      "published": "2026-12-20T21:17:17.747",
+      "severity": "MEDIUM (5.9)",
+      "description": "web-token jwt-framework and jwt-library before 4.2.10 and 4.3.x before 4.3.1 contain a denial of service vulnerability because JWELoader, HeaderCheckerManager and JWEDecrypter reprocess the shared headers of a general JSON JWE for each recipient as unseeded PHP array keys. Unauthenticated attackers can submit a token with thousands of hash-colliding header names and many recipients, forcing quadratic processing that consumes seconds of CPU per token."
+    },
+    {
+      "id": "CVE-2026-156180",
+      "published": "2026-12-20T21:17:17.933",
+      "severity": "MEDIUM (5.9)",
+      "description": "web-token jwt-framework (and jwt-library) 4.2.7 before 4.2.10 and 4.3.0 before 4.3.1 do not check the type and curve of the static private key used in ECDH-SS key agreement, so JWEDecrypter uses the leading bits of an RSA private exponent in the key set as the elliptic curve scalar. Knowing only the application's RSA public key and its partner's EC public key, a remote attacker can submit candidate JWEs until one is decrypted and accepted as the partner's ECDH-SS token, forging content trusted as coming from that partner."
+    },
+    {
+      "id": "CVE-2026-156181",
+      "published": "2026-12-20T21:17:18.127",
+      "severity": "HIGH (8.8)",
+      "description": "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the responses, exposing internal data and credentials."
+    },
+    {
+      "id": "CVE-2026-156190",
+      "published": "2026-12-20T21:17:18.323",
+      "severity": "CRITICAL (10.0)",
+      "description": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-156191",
+      "published": "2026-12-20T21:17:18.577",
+      "severity": "CRITICAL (10.0)",
+      "description": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-156192",
+      "published": "2026-12-20T21:17:18.820",
+      "severity": "CRITICAL (10.0)",
+      "description": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-156195",
+      "published": "2026-12-20T21:17:19.070",
+      "severity": "MEDIUM (5.9)",
+      "description": "### Summary\n\nRoutes that define multiple parameters in a single path segment (such as `/date/{year}-{month}-{day}` or `/files/{page}.{lang}.html`) or consecutive `path` parameters allowed polynomial regex backtracking on crafted non-matching request paths.\n\n### Impact\n\nAn unauthenticated attacker sending a short non-matching URL to an application exposing a compound-parameter route could consume excessive CPU synchronously on the event loop and stall the worker ([CWE-1333](https://cwe.mitre.org/data/definitions/1333.html), [CWE-400](https://cwe.mitre.org/data/definitions/400.html)). Frameworks built on Starlette, such as FastAPI, are also affected when defining such routes.\n\nApplications whose routes have at most one parameter per path segment (such as `/users/{user_id}` or `/items/{id:int}`) are not affected.\n\n### Mitigation\n\nUpgrade to Starlette `1.11.2` or later, which prevents subsequent parameters in the same segment from matching their preceding separator."
+    },
+    {
+      "id": "CVE-2026-156209",
+      "published": "2026-12-20T21:17:19.253",
+      "severity": "N/A",
+      "description": "The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials."
+    },
+    {
+      "id": "CVE-2026-156210",
+      "published": "2026-12-20T21:17:19.383",
+      "severity": "N/A",
+      "description": "The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials."
+    },
+    {
+      "id": "CVE-2026-156263",
+      "published": "2026-12-20T21:17:19.493",
+      "severity": "N/A",
+      "description": "DigitalOcean do-agent before 3.18.18 does not keep root-executed files owned by root."
+    },
+    {
+      "id": "CVE-2026-156266",
+      "published": "2026-12-20T21:17:19.623",
+      "severity": "MEDIUM (6.8)",
+      "description": "Distribution before 3.1.5 sends headers such as Authorization to cross-origin redirect targets. This occurs in notifications/http.go."
+    },
+    {
+      "id": "CVE-2026-18088",
+      "published": "2026-12-20T21:22:27.167",
+      "severity": "CRITICAL (9.3)",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting."
+    },
+    {
+      "id": "CVE-2026-18138",
+      "published": "2026-12-20T21:22:31.023",
+      "severity": "MEDIUM (6.5)",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote authenticated attacker to obtain sensitive information due to SQL injection."
+    },
+    {
+      "id": "CVE-2026-18183",
+      "published": "2026-12-20T21:22:35.360",
+      "severity": "MEDIUM (6.5)",
+      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption."
+    }
+  ]
 }
