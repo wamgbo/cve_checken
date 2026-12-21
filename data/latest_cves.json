@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-20T21:23:05.170668+00:00",
+  "updated_at": "2026-12-21T05:04:15.090997+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-156173",
-      "published": "2026-12-20T21:17:16.480",
-      "severity": "LOW (3.7)",
-      "description": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 reuses the stack limit of the original native stack when a host function synchronously re-enters Wasm on a different native stack. A malicious Wasm guest can overflow the native stack to crash the host process under Cranelift or access memory on other native stacks under Winch."
+      "id": "CVE-2026-78035",
+      "published": "2026-12-20T22:51:39.457",
+      "severity": "N/A",
+      "description": "The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner. For public users and organizations, which is the default for new organizations, anonymous visitors could download the current and earlier Terraform states, which commonly contain credentials such as cloud access keys and database passwords; for owners with limited visibility, any signed-in user could. Writing and deleting states was not affected. Reading Terraform state now requires actual package access to the owner, and neither owner visibility nor `public-only` tokens grant it."
     },
     {
-      "id": "CVE-2026-156174",
-      "published": "2026-12-20T21:17:16.723",
-      "severity": "MEDIUM (5.3)",
-      "description": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 copies resource translation state into nested component instantiations, compiling a component exported from a nested instance with an abstract instead of concrete resource type. A malicious component can instantiate that exported component, pass it a resource, and transfer an own handle to trigger an assertion panic that crashes the host."
-    },
-    {
-      "id": "CVE-2026-156175",
-      "published": "2026-12-20T21:17:16.950",
+      "id": "CVE-2026-85461",
+      "published": "2026-12-20T23:04:31.250",
       "severity": "HIGH (7.5)",
-      "description": "Wasmtime before 36.0.24, 37.0.0 before 48.0.11, 49.0.0 before 50.0.4, and 51.0.0 before 51.0.1 lacks Spectre bounds-check guards for the bulk memory operations memory.copy and memory.fill when explicit bounds-checking is enabled. A malicious Wasm guest with high-precision timing can trigger misspeculated out-of-bounds bulk memory operations to read an adjacent guest's memory or host memory at a relatively high bit-rate."
+      "description": "A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view permissions or log-platform operators. An attacker with such access could read the JWT from the logs and use it to impersonate the builder, potentially gaining unauthorized access to push and pull tokens, and SSH deploy keys. This could lead to unauthorized registry operations."
     },
     {
-      "id": "CVE-2026-156176",
-      "published": "2026-12-20T21:17:17.163",
-      "severity": "MEDIUM (5.3)",
-      "description": "Wasmtime 46.0.0 before 48.0.11 and 49.0.0 before 50.0.4 allows the GuestTask behind a Component Model subtask to be reused after the subtask is canceled with subtask.cancel, even though the guest has not dropped the subtask. A malicious guest can cancel an async subtask, get its GuestTask reused for a sync call that yields, then call subtask.cancel again, causing a host panic (denial of service)."
+      "id": "CVE-2026-85462",
+      "published": "2026-12-20T23:04:31.480",
+      "severity": "HIGH (8.7)",
+      "description": "A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes."
     },
     {
-      "id": "CVE-2026-156177",
-      "published": "2026-12-20T21:17:17.363",
-      "severity": "MEDIUM (5.3)",
-      "description": "Wasmtime 46.0.0 before 48.0.11 and 49.0.0 before 50.0.4 mishandles internal stream state when a partially read pending stream write is cancelled, so an .unwrap() in DirectSource::remaining panics. A malicious component-model-async guest with WASI access can partially read its own write, pass the readable end to a host consumer such as stdout, and call stream.cancel-write to crash the host."
+      "id": "CVE-2026-85463",
+      "published": "2026-12-20T23:04:31.727",
+      "severity": "HIGH (7.6)",
+      "description": "A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could enable traffic interception or denial of service for other services or tenants within the cluster."
     },
     {
-      "id": "CVE-2026-156178",
-      "published": "2026-12-20T21:17:17.557",
-      "severity": "MEDIUM (5.3)",
-      "description": "Wasmtime from 50.0.0 before 50.0.4 contains a denial-of-service vulnerability that allows untrusted guest components to abort the host process by triggering internal errors in the component-model async scheduler. Attackers can return blocking synchronous calls out of order or exhaust the store's internal table with immediately-completing async calls, dropping suspended fibers improperly and crashing the host."
+      "id": "CVE-2026-85470",
+      "published": "2026-12-20T23:04:32.370",
+      "severity": "HIGH (7.1)",
+      "description": "A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem access could obtain this information. This vulnerability leads to unauthorized information disclosure."
     },
     {
-      "id": "CVE-2026-156179",
-      "published": "2026-12-20T21:17:17.747",
-      "severity": "MEDIUM (5.9)",
-      "description": "web-token jwt-framework and jwt-library before 4.2.10 and 4.3.x before 4.3.1 contain a denial of service vulnerability because JWELoader, HeaderCheckerManager and JWEDecrypter reprocess the shared headers of a general JSON JWE for each recipient as unseeded PHP array keys. Unauthenticated attackers can submit a token with thousands of hash-colliding header names and many recipients, forcing quadratic processing that consumes seconds of CPU per token."
+      "id": "CVE-2026-85472",
+      "published": "2026-12-20T23:04:32.673",
+      "severity": "HIGH (8.6)",
+      "description": "A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials."
     },
     {
-      "id": "CVE-2026-156180",
-      "published": "2026-12-20T21:17:17.933",
-      "severity": "MEDIUM (5.9)",
-      "description": "web-token jwt-framework (and jwt-library) 4.2.7 before 4.2.10 and 4.3.0 before 4.3.1 do not check the type and curve of the static private key used in ECDH-SS key agreement, so JWEDecrypter uses the leading bits of an RSA private exponent in the key set as the elliptic curve scalar. Knowing only the application's RSA public key and its partner's EC public key, a remote attacker can submit candidate JWEs until one is decrypted and accepted as the partner's ECDH-SS token, forging content trusted as coming from that partner."
+      "id": "CVE-2026-85754",
+      "published": "2026-12-20T23:04:59.450",
+      "severity": "HIGH (7.5)",
+      "description": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache pull component interpolates `AC_CACHE_LABEL` into shell command strings (`rm -rf`, `mkdir -p`, `unzip`, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, restrict cache labels to `[A-Za-z0-9._/-]`."
     },
     {
-      "id": "CVE-2026-156181",
-      "published": "2026-12-20T21:17:18.127",
+      "id": "CVE-2026-85755",
+      "published": "2026-12-20T23:04:59.627",
+      "severity": "HIGH (7.5)",
+      "description": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache push component interpolates `AC_CACHE_LABEL` into shell command strings (`zip`, filesystem ops, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, Restrict cache labels to `[A-Za-z0-9._/-]`."
+    },
+    {
+      "id": "CVE-2026-86036",
+      "published": "2026-12-20T23:05:27.320",
+      "severity": "CRITICAL (10.0)",
+      "description": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched."
+    },
+    {
+      "id": "CVE-2026-91974",
+      "published": "2026-12-20T23:16:05.313",
+      "severity": "CRITICAL (9.8)",
+      "description": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root."
+    },
+    {
+      "id": "CVE-2026-91975",
+      "published": "2026-12-20T23:16:05.507",
       "severity": "HIGH (8.8)",
-      "description": "BerriAI LiteLLM 1.87.0 before 1.108.25, 1.109.0 before 1.112.2, and 1.113.0.dev1 before 1.113.0rc2 contains a server-side request forgery vulnerability because the Gemini managed agents /v1beta/agents routes do not restrict caller-supplied request fields such as the provider endpoint. Any API key holder can make the proxy send requests to internal network services and read the responses, exposing internal data and credentials."
+      "description": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools."
     },
     {
-      "id": "CVE-2026-156190",
-      "published": "2026-12-20T21:17:18.323",
-      "severity": "CRITICAL (10.0)",
-      "description": "A vulnerability was determined in Symetrix Edge Audio DSP 1.26. This affects an unknown part of the component arc_mix_cgi. Executing a manipulation can lead to os command injection. The attack can be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way."
+      "id": "CVE-2026-91976",
+      "published": "2026-12-20T23:16:05.690",
+      "severity": "HIGH (8.1)",
+      "description": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges."
     },
     {
-      "id": "CVE-2026-156191",
-      "published": "2026-12-20T21:17:18.577",
-      "severity": "CRITICAL (10.0)",
-      "description": "A vulnerability was identified in Symetrix Edge Audio DSP 1.26. This vulnerability affects the function IsUserAuthenticated of the component arc_mix_cgi. The manipulation of the argument Instance leads to stack-based buffer overflow. The attack may be initiated remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "id": "CVE-2026-91977",
+      "published": "2026-12-20T23:16:05.903",
+      "severity": "MEDIUM (6.5)",
+      "description": "ZeroClaw through 0.9.0 contains a path traversal vulnerability in the shell tool's path check (SecurityPolicy::forbidden_path_argument_impl), which skips any argument containing '://' on the assumption that it is a URL. Attackers who can steer the agent can create a workspace directory such as 'x:' and run allowlisted commands like 'cat x://../../outside/o.txt' to read files outside the workspace or under forbidden_paths without an approval prompt."
     },
     {
-      "id": "CVE-2026-156192",
-      "published": "2026-12-20T21:17:18.820",
-      "severity": "CRITICAL (10.0)",
-      "description": "A security flaw has been discovered in Symetrix Edge Audio DSP 1.26. This issue affects the function IsUserAuthenticated of the component arc_mix_cgi/arc_web_cgi/dialer_cgi. The manipulation results in improper authentication. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-156195",
-      "published": "2026-12-20T21:17:19.070",
+      "id": "CVE-2026-91978",
+      "published": "2026-12-20T23:16:06.137",
       "severity": "MEDIUM (5.9)",
-      "description": "### Summary\n\nRoutes that define multiple parameters in a single path segment (such as `/date/{year}-{month}-{day}` or `/files/{page}.{lang}.html`) or consecutive `path` parameters allowed polynomial regex backtracking on crafted non-matching request paths.\n\n### Impact\n\nAn unauthenticated attacker sending a short non-matching URL to an application exposing a compound-parameter route could consume excessive CPU synchronously on the event loop and stall the worker ([CWE-1333](https://cwe.mitre.org/data/definitions/1333.html), [CWE-400](https://cwe.mitre.org/data/definitions/400.html)). Frameworks built on Starlette, such as FastAPI, are also affected when defining such routes.\n\nApplications whose routes have at most one parameter per path segment (such as `/users/{user_id}` or `/items/{id:int}`) are not affected.\n\n### Mitigation\n\nUpgrade to Starlette `1.11.2` or later, which prevents subsequent parameters in the same segment from matching their preceding separator."
+      "description": "FreeRDP 3.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_encode_ima_adpcm() because the IMA ADPCM encoder reserves output space only for the input size while writing server-controlled packet_size bytes per packet. Malicious RDP servers can offer WAVE_FORMAT_DVI_ADPCM with crafted nBlockAlign and FramesPerPacket values over the microphone channel to corrupt heap memory and crash clients built with WITH_DSP_EXPERIMENTAL and without FFmpeg."
     },
     {
-      "id": "CVE-2026-156209",
-      "published": "2026-12-20T21:17:19.253",
+      "id": "CVE-2026-92292",
+      "published": "2026-12-20T23:16:29.330",
       "severity": "N/A",
-      "description": "The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials."
+      "description": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket.\n\nWhen a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters.\n\nAn attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them."
     },
     {
-      "id": "CVE-2026-156210",
-      "published": "2026-12-20T21:17:19.383",
+      "id": "CVE-2026-94553",
+      "published": "2026-12-20T23:19:20.693",
+      "severity": "HIGH (7.5)",
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions on the 1.7.x branch prior to 1.7.9, nfdump's nfcapd collector frees an exporter's IPFIX templates on a withdraw-all record without clearing its list and cache pointers. An unauthenticated exporter whose traffic the listener accepts can cause the collector to use the freed memory and crash. Version 1.7.9 is marked as patched."
+    },
+    {
+      "id": "CVE-2026-94556",
+      "published": "2026-12-20T23:19:21.060",
+      "severity": "MEDIUM (5.5)",
+      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. Prior to version 1.7.9, nfdump trusts counts and element lengths in NBAR array records without checking that the array fits inside the enclosing record. An attacker who supplies a malformed collector file that a user or job processes with nfdump can trigger out-of-bounds reads and crash the reader. Version 1.7.9 is marked as patched."
+    },
+    {
+      "id": "CVE-2026-95677",
+      "published": "2026-12-20T23:20:02.133",
+      "severity": "MEDIUM (4.9)",
+      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive data in the B2B API."
+    },
+    {
+      "id": "CVE-2026-95681",
+      "published": "2026-12-20T23:20:02.663",
+      "severity": "HIGH (7.7)",
+      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 are vulnerable to server-side request forgery (SSRF), caused by improper validation of user inputs."
+    },
+    {
+      "id": "CVE-2026-97700",
+      "published": "2026-12-20T23:22:41.380",
       "severity": "N/A",
-      "description": "The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials."
-    },
-    {
-      "id": "CVE-2026-156263",
-      "published": "2026-12-20T21:17:19.493",
-      "severity": "N/A",
-      "description": "DigitalOcean do-agent before 3.18.18 does not keep root-executed files owned by root."
-    },
-    {
-      "id": "CVE-2026-156266",
-      "published": "2026-12-20T21:17:19.623",
-      "severity": "MEDIUM (6.8)",
-      "description": "Distribution before 3.1.5 sends headers such as Authorization to cross-origin redirect targets. This occurs in notifications/http.go."
-    },
-    {
-      "id": "CVE-2026-18088",
-      "published": "2026-12-20T21:22:27.167",
-      "severity": "CRITICAL (9.3)",
-      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to obtain sensitive information and perform unauthorized actions due to cross-site scripting."
-    },
-    {
-      "id": "CVE-2026-18138",
-      "published": "2026-12-20T21:22:31.023",
-      "severity": "MEDIUM (6.5)",
-      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote authenticated attacker to obtain sensitive information due to SQL injection."
-    },
-    {
-      "id": "CVE-2026-18183",
-      "published": "2026-12-20T21:22:35.360",
-      "severity": "MEDIUM (6.5)",
-      "description": "IBM Financial Transaction Manager (FTM) 4.0.6.0 - 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 - 4.0.11.2 could allow a remote attacker to cause a denial of service due to uncontrolled resource consumption."
+      "description": "delight-rhino-sandbox is a sandbox to execute JavaScript code with Rhino in Java. Prior to version 0.2.5, when an embedding application enables safe standard objects in delight-rhino-sandbox, scope initialization returns before installing the class access filter and safe wrapper factory. An attacker who can provide JavaScript for that sandbox to execute can access Java classes on the application's classpath and escape the intended restrictions. Version 0.2.5 patches the issue."
     }
   ]
 }
