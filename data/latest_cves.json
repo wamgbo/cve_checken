@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-21T05:04:15.090997+00:00",
+  "updated_at": "2026-12-21T14:49:46.839368+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-78035",
-      "published": "2026-12-20T22:51:39.457",
-      "severity": "N/A",
-      "description": "The Gitea Terraform state registry granted read access to a state to anyone who could see the state's owner. For public users and organizations, which is the default for new organizations, anonymous visitors could download the current and earlier Terraform states, which commonly contain credentials such as cloud access keys and database passwords; for owners with limited visibility, any signed-in user could. Writing and deleting states was not affected. Reading Terraform state now requires actual package access to the owner, and neither owner visibility nor `public-only` tokens grant it."
+      "id": "CVE-2026-156400",
+      "published": "2026-12-21T09:51:01.033",
+      "severity": "MEDIUM (5.3)",
+      "description": "FFmpeg 6.0 through 9.1 contains an out-of-bounds write vulnerability in conv_cuda_convert() in libavfilter/vf_colorspace_cuda.c that launches the range conversion kernel with the input linesize as the pitch of both the source and the destination rows. In builds with CUDA support, attackers who supply video whose CUDA frames have a larger pitch than the filter's output frames to a colorspace_cuda filter that converts the color range can make the kernel write past the output allocation in GPU memory, corrupting other GPU allocations or faulting the CUDA context and crashing the process."
     },
     {
-      "id": "CVE-2026-85461",
-      "published": "2026-12-20T23:04:31.250",
-      "severity": "HIGH (7.5)",
-      "description": "A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view permissions or log-platform operators. An attacker with such access could read the JWT from the logs and use it to impersonate the builder, potentially gaining unauthorized access to push and pull tokens, and SSH deploy keys. This could lead to unauthorized registry operations."
+      "id": "CVE-2026-156401",
+      "published": "2026-12-21T09:51:01.213",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 5.1 through 9.1 contains a stack buffer overflow vulnerability in cudachromakey_process_internal() in libavfilter/vf_chromakey_cuda.c that creates a texture object for every input plane in a three-entry stack array, although YUVA420P input has four planes. In builds with CUDA support, attackers who supply YUVA420P video to the chromakey_cuda filter can make it write a texture handle past the array and later destroy that out-of-bounds handle, corrupting the stack and crashing the process."
     },
     {
-      "id": "CVE-2026-85462",
-      "published": "2026-12-20T23:04:31.480",
-      "severity": "HIGH (8.7)",
-      "description": "A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes."
+      "id": "CVE-2026-156402",
+      "published": "2026-12-21T09:51:01.410",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 5.1 through 9.1 contains a heap buffer overflow vulnerability in audio_frame() in libavfilter/src_avsynctest.c that allocates the audio for one video frame with a 64-bit sample count narrowed to int, while the write loop runs to the full count. Attackers who can set a very low framerate option on the avsynctest source, for example in a filtergraph built from untrusted text, can make the filter write far past the allocated audio buffer, corrupting heap memory and crashing the process."
     },
     {
-      "id": "CVE-2026-85463",
-      "published": "2026-12-20T23:04:31.727",
-      "severity": "HIGH (7.6)",
-      "description": "A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could enable traffic interception or denial of service for other services or tenants within the cluster."
+      "id": "CVE-2026-156403",
+      "published": "2026-12-21T09:51:01.623",
+      "severity": "MEDIUM (5.3)",
+      "description": "FFmpeg 5.1 through 9.1 contains a heap out-of-bounds read vulnerability in filter_frame() in libavfilter/af_crossfeed.c that processes a full block of samples even when the last input frame at the end of the stream is shorter than the block. Attackers who supply audio whose length is not a multiple of the block size to a crossfeed filter configured with a non-zero block_size can make the filter read past the end of the input frame, crashing the process or mixing adjacent heap memory into the output audio."
     },
     {
-      "id": "CVE-2026-85470",
-      "published": "2026-12-20T23:04:32.370",
-      "severity": "HIGH (7.1)",
-      "description": "A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem access could obtain this information. This vulnerability leads to unauthorized information disclosure."
+      "id": "CVE-2026-156404",
+      "published": "2026-12-21T09:51:01.817",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 5.1 through 9.1 contains a heap buffer overflow vulnerability in config_input() in libavfilter/vf_siti.c that sizes the gradient and motion buffers from the frame dimensions without checking the multiplications for overflow. On builds with a 32-bit size_t, attackers who supply video of about 2^30 pixels to the siti filter can make the sizes wrap so that undersized buffers are allocated and then written past their end, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-85472",
-      "published": "2026-12-20T23:04:32.673",
-      "severity": "HIGH (8.6)",
-      "description": "A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials."
+      "id": "CVE-2026-156405",
+      "published": "2026-12-21T09:51:02.000",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg through 9.1 contains a heap buffer overflow vulnerability in init_segment() in libavfilter/af_afir.c that allocates the partition buffers with the product of the block size and the number of partitions computed in a signed int. Attackers who supply a very long impulse response at a high sample rate to an afir filter configured with large partition sizes can make the product wrap so that an undersized buffer is allocated and later written past its end, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-85754",
-      "published": "2026-12-20T23:04:59.450",
-      "severity": "HIGH (7.5)",
-      "description": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache pull component interpolates `AC_CACHE_LABEL` into shell command strings (`rm -rf`, `mkdir -p`, `unzip`, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, restrict cache labels to `[A-Za-z0-9._/-]`."
+      "id": "CVE-2026-156406",
+      "published": "2026-12-21T09:51:02.197",
+      "severity": "MEDIUM (5.3)",
+      "description": "FFmpeg 4.2 through 9.1 contains an out-of-bounds read vulnerability in filter_channel() in libavfilter/af_anlmdn.c that lets a NaN distance pass both the clamp and the smoothing check and converts it to an unsigned weight table index. Attackers who supply floating-point audio containing NaN samples to the anlmdn filter can make it read far outside the weight table on platforms where that conversion yields a large value, such as riscv64, crashing the process."
     },
     {
-      "id": "CVE-2026-85755",
-      "published": "2026-12-20T23:04:59.627",
-      "severity": "HIGH (7.5)",
-      "description": "Appcircle Cache Pull downloads cache from Appcircle and extracts files and folders to source locations. Prior to version 1.0.7, the cache push component interpolates `AC_CACHE_LABEL` into shell command strings (`zip`, filesystem ops, `curl`) executed via `system` / `run_command_with_log`. A cache label containing shell metacharacters results in OS command execution in the runner context. Version 1.0.7 contains a patch. As a workaround, Restrict cache labels to `[A-Za-z0-9._/-]`."
+      "id": "CVE-2026-156407",
+      "published": "2026-12-21T09:51:02.407",
+      "severity": "MEDIUM (6.1)",
+      "description": "FFmpeg 5.0 through 9.1 contains a heap out-of-bounds read vulnerability in the 32-bit float blur function in libavfilter/vf_varblur.c that converts each radius sample to an int without rejecting NaN, infinite or very large values. Attackers who supply a floating-point radius stream containing such values to the varblur filter can produce a radius that escapes the upper-bound clamps and indexes the summed-area table out of bounds, crashing the process or leaking heap memory into the output picture."
     },
     {
-      "id": "CVE-2026-86036",
-      "published": "2026-12-20T23:05:27.320",
-      "severity": "CRITICAL (10.0)",
-      "description": "WeeChat (Wee Enhanced Environment for Chat) is a free chat client. In versions 4.3.0 through 4.9.3, WeeChat's relay password-hash handler has no case for the plain algorithm and returns its initial success result without checking a password. An unauthenticated attacker who can reach a password-protected relay using the affected authentication configuration can obtain an authenticated relay session without knowing the password. Version 4.9.4 is patched."
+      "id": "CVE-2026-156408",
+      "published": "2026-12-21T09:51:02.633",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 4.1 through 9.1 contains a heap buffer overflow vulnerability in config_props() in libavfilter/vf_lensfun.c that sizes the distortion coordinate map with the product of the link width and height computed in a signed int. In builds configured with liblensfun, attackers who can set the frame size reaching the filter, for example through the size options of an upstream filter, so that width times height exceeds INT_MAX can make the product wrap so that liblensfun writes coordinates past the undersized heap buffer, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-91974",
-      "published": "2026-12-20T23:16:05.313",
-      "severity": "CRITICAL (9.8)",
-      "description": "xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root."
+      "id": "CVE-2026-156409",
+      "published": "2026-12-21T09:51:02.837",
+      "severity": "MEDIUM (5.3)",
+      "description": "FFmpeg 8.0 through 9.1 contains an out-of-bounds read vulnerability in the AVX2 blackdetect functions in libavfilter/x86/vf_blackdetect.asm that load a full 32-byte vector at the end of each row and mask the excess bytes only afterwards, reading up to 31 bytes past the row. On x86 CPUs with AVX2, attackers who control the width of video analyzed by the blackdetect filter in an application that supplies frames without padding after the last row can make the filter read past the frame buffer, crashing the process."
     },
     {
-      "id": "CVE-2026-91975",
-      "published": "2026-12-20T23:16:05.507",
-      "severity": "HIGH (8.8)",
-      "description": "xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools."
+      "id": "CVE-2026-156410",
+      "published": "2026-12-21T09:51:03.027",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 5.0 through 9.1 contains a heap buffer overflow vulnerability in filter_frame() in libavfilter/af_asoftclip.c that computes the oversampled output frame size as the input sample count times the oversample factor in a signed int without an overflow check. Attackers who supply very large audio frames to an asoftclip filter configured with a high oversample value can make the product wrap so that an undersized output frame is allocated and then written past its end, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-91976",
-      "published": "2026-12-20T23:16:05.690",
-      "severity": "HIGH (8.1)",
-      "description": "Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges."
+      "id": "CVE-2026-156411",
+      "published": "2026-12-21T09:51:03.220",
+      "severity": "MEDIUM (5.3)",
+      "description": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in find_block_motion() in libavfilter/vf_deshake.c that refines the less exhaustive search around the best match without clipping the candidate positions to the frame. Attackers who supply video to a deshake filter configured with search=less and a zero rx or ry search radius can make the SAD comparison read a block that starts before the luma plane, crashing the process or feeding adjacent heap memory into the motion estimate."
     },
     {
-      "id": "CVE-2026-91977",
-      "published": "2026-12-20T23:16:05.903",
-      "severity": "MEDIUM (6.5)",
-      "description": "ZeroClaw through 0.9.0 contains a path traversal vulnerability in the shell tool's path check (SecurityPolicy::forbidden_path_argument_impl), which skips any argument containing '://' on the assumption that it is a URL. Attackers who can steer the agent can create a workspace directory such as 'x:' and run allowlisted commands like 'cat x://../../outside/o.txt' to read files outside the workspace or under forbidden_paths without an approval prompt."
+      "id": "CVE-2026-156412",
+      "published": "2026-12-21T09:51:03.413",
+      "severity": "MEDIUM (6.1)",
+      "description": "FFmpeg through 9.1 contains a heap out-of-bounds read vulnerability in find_motion() in libavfilter/vf_deshake.c that ends its vertical block loop blocksize * 2 rows before the bottom of the search area while the SAD comparison reads 16 rows. Attackers who supply video to the deshake filter with default settings can make the motion search read past the end of the luma plane, crashing the process or feeding adjacent heap memory into the motion estimate."
     },
     {
-      "id": "CVE-2026-91978",
-      "published": "2026-12-20T23:16:06.137",
-      "severity": "MEDIUM (5.9)",
-      "description": "FreeRDP 3.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_encode_ima_adpcm() because the IMA ADPCM encoder reserves output space only for the input size while writing server-controlled packet_size bytes per packet. Malicious RDP servers can offer WAVE_FORMAT_DVI_ADPCM with crafted nBlockAlign and FramesPerPacket values over the microphone channel to corrupt heap memory and crash clients built with WITH_DSP_EXPERIMENTAL and without FFmpeg."
+      "id": "CVE-2026-156413",
+      "published": "2026-12-21T09:51:03.617",
+      "severity": "MEDIUM (6.1)",
+      "description": "FFmpeg 5.0 through 9.1 contains a heap out-of-bounds read vulnerability in activate() in libavfilter/f_segment.c that keeps advancing the current split point while the segment is finished without checking it against the number of points, although the last point is the INT64_MAX sentinel. Attackers who supply media with a frame timestamp of INT64_MAX to the segment or asegment filter in timestamps mode can make it read past the split point array and use an output index beyond the filter's outputs, crashing the process."
     },
     {
-      "id": "CVE-2026-92292",
-      "published": "2026-12-20T23:16:29.330",
-      "severity": "N/A",
-      "description": "Net::SSLeay::Handle versions before 2.00 for Perl allow CRLF injection into the proxy CONNECT request via the host name in make_socket.\n\nWhen a proxy is configured with $Net::SSLeay::proxyhost, make_socket interpolates the host name into the CONNECT request line without rejecting carriage return or line feed characters.\n\nAn attacker who controls the host name can make the proxy connect to arbitrary hosts and ports and send arbitrary data to them."
+      "id": "CVE-2026-156414",
+      "published": "2026-12-21T09:51:03.813",
+      "severity": "HIGH (7.8)",
+      "description": "FFmpeg 5.0 through 9.1 contains a heap out-of-bounds read and write vulnerability in compute_min_row() and compute_max_row() in libavfilter/vf_morpho.c that use the step between chord lengths of the structuring element as an offset and copy length within lookup table rows sized for the main input width. Attackers who supply a structure input wider than the main video to the morpho filter can make it read and write before the allocated lookup table rows in erosion, dilation and the derived modes, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-94553",
-      "published": "2026-12-20T23:19:20.693",
-      "severity": "HIGH (7.5)",
-      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions on the 1.7.x branch prior to 1.7.9, nfdump's nfcapd collector frees an exporter's IPFIX templates on a withdraw-all record without clearing its list and cache pointers. An unauthenticated exporter whose traffic the listener accepts can cause the collector to use the freed memory and crash. Version 1.7.9 is marked as patched."
-    },
-    {
-      "id": "CVE-2026-94556",
-      "published": "2026-12-20T23:19:21.060",
+      "id": "CVE-2026-156415",
+      "published": "2026-12-21T09:51:04.013",
       "severity": "MEDIUM (5.5)",
-      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. Prior to version 1.7.9, nfdump trusts counts and element lengths in NBAR array records without checking that the array fits inside the enclosing record. An attacker who supplies a malformed collector file that a user or job processes with nfdump can trigger out-of-bounds reads and crash the reader. Version 1.7.9 is marked as patched."
+      "description": "FFmpeg 4.0 through 9.1 contains an uncontrolled recursion vulnerability in load_colormap() in libavfilter/vf_paletteuse.c that ignores the failure of colormap_insert() when no palette entry is opaque enough, leaving a color tree whose root node refers to itself. Attackers who supply a palette in which every color is below the transparency threshold, together with video containing opaque pixels, can make colormap_nearest_node() recurse without end, exhausting the stack and crashing the process."
     },
     {
-      "id": "CVE-2026-95677",
-      "published": "2026-12-20T23:20:02.133",
-      "severity": "MEDIUM (4.9)",
-      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 could allow a remote authenticated attacker to obtain sensitive information due to exposure of sensitive data in the B2B API."
+      "id": "CVE-2026-156416",
+      "published": "2026-12-21T09:51:04.200",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 5.1 through 9.1 contains a heap out-of-bounds write vulnerability in blurdetect_config_input() in libavfilter/vf_blurdetect.c that sizes the block score array from the luma dimensions with floor division, while calculate_blur() counts chroma blocks from rounded-up plane and block sizes. Attackers who supply subsampled video with odd dimensions to a blurdetect filter configured with explicit block sizes and chroma planes can make the filter write block scores past the heap buffer, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-95681",
-      "published": "2026-12-20T23:20:02.663",
-      "severity": "HIGH (7.7)",
-      "description": "IBM Sterling B2B Integrator 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2, and IBM Sterling File Gateway 6.2.1.0 through 6.2.1.3 and 6.2.2.0 through 6.2.2.2 are vulnerable to server-side request forgery (SSRF), caused by improper validation of user inputs."
+      "id": "CVE-2026-156417",
+      "published": "2026-12-21T09:51:04.383",
+      "severity": "HIGH (7.0)",
+      "description": "FFmpeg 8.0 through 9.1 contains a heap buffer overflow vulnerability in filter_frame() in libavfilter/af_whisper.c that copies each whole input frame into the audio queue buffer, which is sized from the queue option, without checking that the frame fits. In builds configured with --enable-whisper, attackers who supply audio whose frames hold more samples than the configured queue, for example with a small queue value, can make the filter write past the heap buffer, corrupting heap memory and causing crashes or possibly code execution."
     },
     {
-      "id": "CVE-2026-97700",
-      "published": "2026-12-20T23:22:41.380",
+      "id": "CVE-2026-156418",
+      "published": "2026-12-21T09:51:04.577",
+      "severity": "LOW (2.5)",
+      "description": "FFmpeg 8.0 through 9.1 contains an improper output encoding vulnerability in run_transcription() in libavfilter/af_whisper.c that inserts the transcribed text into JSON records without escaping quotes, backslashes or control characters. In builds configured with --enable-whisper, attackers who supply speech audio to a whisper filter writing format=json output can make the transcript break out of the text string, producing malformed records or injecting forged fields and records into the output read by downstream applications."
+    },
+    {
+      "id": "CVE-2026-89291",
+      "published": "2026-12-21T11:53:50.487",
       "severity": "N/A",
-      "description": "delight-rhino-sandbox is a sandbox to execute JavaScript code with Rhino in Java. Prior to version 0.2.5, when an embedding application enables safe standard objects in delight-rhino-sandbox, scope initialization returns before installing the class access filter and safe wrapper factory. An attacker who can provide JavaScript for that sandbox to execute can access Java classes on the application's classpath and escape the intended restrictions. Version 0.2.5 patches the issue."
+      "description": "In the Eclipse iceoryx dds gateway (iceoryx-gateway-dds: main, iceoryx: release_2.0), [DDS2IceoryxGateway::forward()](https://github.com/eclipse-iceoryx/iceoryx-gateway-dds/blob/27fea32e4f412678e217919d546371d4c9ccb2ad/include/iceoryx_dds/internal/gateway/dds_to_iox.inl#L61) consumes DDS samples only when the publisher loan call succeeds. When this call fails, for instance due to a corrupted DDS sample, the gateway runs an infinite busy-loop and effectively stops forwarding samples."
     }
   ]
 }
