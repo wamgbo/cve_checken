@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-22T06:22:30.127808+00:00",
+  "updated_at": "2026-12-22T16:36:33.791852+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-95466",
-      "published": "2026-12-22T05:20:10.250",
-      "severity": "N/A",
-      "description": "In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentication bypass due to an insecure default all-zero Key Encryption Key (KEK) accepted for IEEE 802.15.4 KeyIdMode0 frames without checking whether commissioning is active or the KEK is set. This could lead to adjacent network escalation of privilege onto the Thread mesh with no additional execution privileges needed. User interaction is not needed for exploitation."
+      "id": "CVE-2026-157910",
+      "published": "2026-12-22T16:24:14.760",
+      "severity": "MEDIUM (5.4)",
+      "description": "Windmill before 1.910.0 contains an authorization bypass vulnerability in update_app_history() that allows authenticated workspace members to resolve other workspaces' apps by supplying an app id without workspace checks. Attackers can send POST requests to the apps history_update endpoint to inject attacker-controlled deployment messages into another workspace's app deployment history."
     },
     {
-      "id": "CVE-2026-135764",
-      "published": "2026-12-22T06:19:36.663",
-      "severity": "HIGH (7.3)",
-      "description": "Uncontrolled Search Path Element Vulnerability in COBOL2002 Developer Professional(64).\n\n\nThis issue affects COBOL2002 Developer Professional(64): from 04-41 before 05-10-02."
-    },
-    {
-      "id": "CVE-2026-140449",
-      "published": "2026-12-22T06:19:36.870",
+      "id": "CVE-2026-157911",
+      "published": "2026-12-22T16:24:15.920",
       "severity": "HIGH (7.5)",
-      "description": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+      "description": "WorkAdventure before 1.36.0 contains a path traversal vulnerability in the map-storage proxyFiles() handler that allows unauthenticated attackers to read private files by sending percent-encoded request paths. Attackers can request encoded paths that bypass the JWT-gated /private/files route and use decoded ../ segments to read restricted uploaded documents, including other worlds' files."
     },
     {
-      "id": "CVE-2026-140450",
-      "published": "2026-12-22T06:19:37.047",
+      "id": "CVE-2026-157912",
+      "published": "2026-12-22T16:24:16.107",
+      "severity": "MEDIUM (4.3)",
+      "description": "Bichon before 2.4.9 contains an insufficiently protected credentials vulnerability that allows authenticated non-root users to read proxy credentials via the list-proxy endpoint. Attackers can send GET requests to /api/v1/list-proxy, which skips require_permission(), to obtain upstream proxy hosts, ports, usernames and passwords."
+    },
+    {
+      "id": "CVE-2026-157913",
+      "published": "2026-12-22T16:24:16.287",
+      "severity": "MEDIUM (4.3)",
+      "description": "Audiobookshelf before 3.0.0 contains a missing authorization vulnerability in syncLocalSession() that allows authenticated non-admin users to read restricted item metadata via POST /api/session/local. Attackers can submit a nonexistent session id with a known libraryItemId, then retrieve the created session from GET /api/me/listening-sessions to read titles, authors and metadata."
+    },
+    {
+      "id": "CVE-2026-157914",
+      "published": "2026-12-22T16:24:17.410",
       "severity": "CRITICAL (9.8)",
-      "description": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+      "description": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code."
     },
     {
-      "id": "CVE-2026-140451",
-      "published": "2026-12-22T06:19:37.213",
+      "id": "CVE-2026-157915",
+      "published": "2026-12-22T16:24:17.607",
+      "severity": "HIGH (8.2)",
+      "description": "Ikaros 1.2.1 before 1.2.7 contains a missing authentication vulnerability in the Subsonic-compatible /rest/** API because DefaultSubsonicService.authenticate() accepts any credentials. Unauthenticated attackers can call getArtists, search, stream, and getCoverArt to download the media library, or createPlaylist and deletePlaylist as the administrator."
+    },
+    {
+      "id": "CVE-2026-157916",
+      "published": "2026-12-22T16:24:17.800",
+      "severity": "MEDIUM (5.9)",
+      "description": "pmacct 1.7.3 through 1.8.0 contains an out-of-bounds read vulnerability in rpki_rtr_recv_error_report() in src/rpki/rpki_msg.c due to unchecked encapsulated PDU lengths. Attackers controlling the RTR cache or its network path can send a crafted Error Report PDU to leak memory into logs and crash pmbgpd or other RPKI-enabled daemons."
+    },
+    {
+      "id": "CVE-2026-157917",
+      "published": "2026-12-22T16:24:19.067",
+      "severity": "HIGH (8.2)",
+      "description": "OpenJPEG through 2.5.4 contains an integer underflow in the OpenJPIP server's aux_streaming() function that allows remote attackers to read heap memory past the response buffer. Attackers can open a JPIP channel with auxiliary TCP transport so that remlen wraps, then receive leaked heap data or crash the server."
+    },
+    {
+      "id": "CVE-2026-157918",
+      "published": "2026-12-22T16:24:19.257",
+      "severity": "HIGH (7.5)",
+      "description": "OpenJPEG through 2.5.4 contains a NULL pointer dereference vulnerability in the OpenJPIP server's recv_ack() function that passes a NULL receive_stream() result to memcmp(). Remote attackers can open a JPIP channel using auxiliary TCP transport, send the channel ID, then reset the connection before the acknowledgement to crash the server."
+    },
+    {
+      "id": "CVE-2026-157919",
+      "published": "2026-12-22T16:24:19.427",
+      "severity": "MEDIUM (5.5)",
+      "description": "Tencent libpag through 4.5.106 contains an excessive memory allocation vulnerability in ReadEditableIndices() that allows attackers to exhaust memory by supplying unbounded editable counts in tag 83. Attackers can craft a PAG file declaring a count such as 0x7FFFFFFF to force a multi-gigabyte std::vector allocation and crash the loading application."
+    },
+    {
+      "id": "CVE-2026-157920",
+      "published": "2026-12-22T16:24:20.530",
+      "severity": "MEDIUM (5.5)",
+      "description": "Tencent libpag through 4.5.106 contains an excessive memory allocation vulnerability in ReadImageScaleModes() that allows attackers to exhaust memory via an unbounded scale mode count. Attackers can supply a crafted PAG file declaring a count such as 0x7FFFFFFF in tag 94 to force multi-gigabyte allocation and crash the application."
+    },
+    {
+      "id": "CVE-2026-157929",
+      "published": "2026-12-22T16:24:20.707",
+      "severity": "MEDIUM (4.8)",
+      "description": "Ever Gauzy before 111.336.2 contains an insufficient session expiration vulnerability in AuthService.resetPassword() that fails to sign out existing sessions or revoke access and refresh tokens after a password reset. Attackers holding a victim's stolen token can keep calling the API as the victim and use POST /api/auth/refresh-token to mint new token pairs."
+    },
+    {
+      "id": "CVE-2026-157930",
+      "published": "2026-12-22T16:24:20.963",
+      "severity": "MEDIUM (4.3)",
+      "description": "Bagisto 2.4.8 through 2.4.14 and 2.5.0 before 2.5.3 contains a cross-site request forgery vulnerability in WebMcpController::addToWishlist(), which is registered as a GET route that bypasses Laravel CSRF checks. Attackers can lure a signed-in storefront customer into following a crafted /webmcp/wishlist/add link with a product url key in the query parameter to add products to their wishlist."
+    },
+    {
+      "id": "CVE-2026-157931",
+      "published": "2026-12-22T16:24:22.100",
+      "severity": "MEDIUM (4.3)",
+      "description": "Lowcoder before 3.0.1 contains an authorization bypass vulnerability that allows authenticated users to read other workspaces' library queries because LibraryQueryApiServiceImpl.get() skips checkLibraryQueryViewPermission(). Attackers who know a library query ID can request GET /api/library-queries/{libraryQueryId} to read its libraryQueryDSL, query text, datasource ID, and creator details."
+    },
+    {
+      "id": "CVE-2026-157932",
+      "published": "2026-12-22T16:24:22.300",
+      "severity": "HIGH (7.5)",
+      "description": "libparistraceroute 0.93 before 0.94 contains a stack-based buffer overflow in whois_callback_find_server() that copies WHOIS server names into a 50-byte stack array using strcpy(). Network-positioned attackers spoofing the whois.iana.org reply during paris-traceroute -A runs can return overlong server names to crash the program or corrupt control flow."
+    },
+    {
+      "id": "CVE-2026-157933",
+      "published": "2026-12-22T16:24:22.477",
       "severity": "CRITICAL (9.1)",
-      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+      "description": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account."
     },
     {
-      "id": "CVE-2026-140452",
-      "published": "2026-12-22T06:19:37.380",
-      "severity": "CRITICAL (9.4)",
-      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+      "id": "CVE-2026-157934",
+      "published": "2026-12-22T16:24:23.613",
+      "severity": "MEDIUM (5.5)",
+      "description": "Lago 0.52.0-beta before 1.52.0 contains an sql injection vulnerability in PostgresStore#presence_condition that allows authenticated organization administrators to inject SQL through the billable metric field_name. Attackers can set a field_name containing a single quote so usage aggregation runs injected SQL, enabling blind reads of other organizations' billing data and query delays."
     },
     {
-      "id": "CVE-2026-140453",
-      "published": "2026-12-22T06:19:37.550",
-      "severity": "CRITICAL (9.8)",
-      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
-    },
-    {
-      "id": "CVE-2026-140454",
-      "published": "2026-12-22T06:19:37.753",
-      "severity": "CRITICAL (9.8)",
-      "description": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
-    },
-    {
-      "id": "CVE-2026-140455",
-      "published": "2026-12-22T06:19:37.930",
-      "severity": "CRITICAL (9.8)",
-      "description": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
-    },
-    {
-      "id": "CVE-2026-140456",
-      "published": "2026-12-22T06:19:38.103",
-      "severity": "CRITICAL (9.8)",
-      "description": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
-    },
-    {
-      "id": "CVE-2026-140457",
-      "published": "2026-12-22T06:19:38.277",
-      "severity": "CRITICAL (9.8)",
-      "description": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
-    },
-    {
-      "id": "CVE-2026-156615",
-      "published": "2026-12-22T06:19:39.127",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability has been found in HRTL 6-SoftCRM 2.6.23.272. Affected by this vulnerability is the function App_QR_Scan of the file src/www.Controllers/WeiXin.cs of the component WeiXin QR-code Login. Such manipulation of the argument Content leads to improper authentication. The attack can be launched remotely. The exploit has been disclosed to the public and may be used."
-    },
-    {
-      "id": "CVE-2026-156616",
-      "published": "2026-12-22T06:19:39.393",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was found in HRTL 6-SoftCRM 2.6.23.272. Affected by this issue is some unknown functionality of the file Upload_File.cs of the component File Upload. Performing a manipulation results in missing authentication. The attack may be initiated remotely. The exploit has been made public and could be used."
-    },
-    {
-      "id": "CVE-2026-156617",
-      "published": "2026-12-22T06:19:39.650",
+      "id": "CVE-2026-1113",
+      "published": "2026-12-22T16:24:23.800",
       "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was determined in HRTL 6-SoftCRM 2.6.23.272. This affects the function Set_Delete of the file System_Search.cs. Executing a manipulation of the argument ID can lead to sql injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized."
+      "description": "A vulnerability was determined in Keyfactor AgileSec up to 3.6.5. Affected by this issue is some unknown functionality of the file /v1/organization/users/reset-password-user of the component Built-in Authentication. Executing a manipulation can lead to weak password recovery. It is possible to launch the attack remotely. It is possible for a standard user (Org User) to request a password reset for users with higher privileges via the API. This affects the feature that, according to the documentation, is reserved exclusively for Admins and Org Admins. Using the resulting reset link, it was subsequently possible to change the password of a user with higher privileges and take over that account. The built-in Keyfactor Agilesec authentication is vulnerable, SSO is not affected. Upgrading to version 3.6.6 can resolve this issue. It is recommended to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-156618",
-      "published": "2026-12-22T06:19:39.907",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was identified in SeaCMS up to 13.5. This vulnerability affects unknown code of the file i.php. The manipulation of the argument uid leads to missing authorization. Remote exploitation of the attack is possible. The exploit is publicly available and might be used."
-    },
-    {
-      "id": "CVE-2026-86570",
-      "published": "2026-12-22T06:19:40.617",
-      "severity": "HIGH (7.3)",
-      "description": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03."
-    },
-    {
-      "id": "CVE-2026-86571",
-      "published": "2026-12-22T06:19:40.787",
-      "severity": "HIGH (7.3)",
-      "description": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03."
-    },
-    {
-      "id": "CVE-2026-86572",
-      "published": "2026-12-22T06:19:40.950",
-      "severity": "HIGH (7.0)",
-      "description": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03."
-    },
-    {
-      "id": "CVE-2026-97216",
-      "published": "2026-12-22T06:19:43.623",
+      "id": "CVE-2026-1956",
+      "published": "2026-12-22T16:24:24.077",
       "severity": "N/A",
-      "description": "The MStore API  WordPress plugin before 4.22.1 does not verify that the WooCommerce order targeted by a delivery-assignment request belongs to the requesting vendor, allowing any authenticated marketplace vendor to reassign the delivery driver of, and force the delivery status on, any order in the store, including orders that contain none of their products."
+      "description": "Novalys Visual Guard before 2024.9 grants the database role vg_BasicAccess, which is intended to provide basic access for application users, full create, read, update and delete (CRUD) permissions on sensitive tables of the Visual Guard repository database, including dbo.vg_Credentials and dbo.vg_UserProfileValues. In deployments where applications access the repository database directly (Basic Mode), any database user with this role can read the password hashes of all users and modify or delete the credentials and profile data of other users, which allows privilege escalation. Because the Data field of dbo.vg_Credentials is deserialized by the Visual Guard application, this write access can also be used to exploit CVE-2026-1955. Version 2024.9 removes direct table access, but the stored procedures that replace it do not restrict users to their own records, so a residual risk remains."
     },
     {
-      "id": "CVE-2026-97221",
-      "published": "2026-12-22T06:19:43.727",
+      "id": "CVE-2026-1957",
+      "published": "2026-12-22T16:24:24.230",
       "severity": "N/A",
-      "description": "The MStore API  WordPress plugin before 4.22.1 does not verify that a WooCommerce order belongs to the requesting vendor before changing its status, allowing any authenticated marketplace vendor (a role the MStore API  WordPress plugin before 4.22.1 lets an unauthenticated visitor self-register into on stores with open registration) to change the status of any order in the store, including orders that contain none of their products."
+      "description": "Novalys Visual Guard before 2024.8 stores user passwords in the Visual Guard repository as salted SHA-256 hashes. SHA-256 is a fast, general-purpose cryptographic hash function that is not suitable for password storage. An attacker who obtains the password hashes, which Visual Guard's architecture exposes to users through database access or remote API calls, can recover user passwords through offline brute-force and dictionary attacks."
     }
   ]
 }
