@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-22T16:36:33.791852+00:00",
+  "updated_at": "2026-12-22T22:54:24.548968+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-157910",
-      "published": "2026-12-22T16:24:14.760",
-      "severity": "MEDIUM (5.4)",
-      "description": "Windmill before 1.910.0 contains an authorization bypass vulnerability in update_app_history() that allows authenticated workspace members to resolve other workspaces' apps by supplying an app id without workspace checks. Attackers can send POST requests to the apps history_update endpoint to inject attacker-controlled deployment messages into another workspace's app deployment history."
+      "id": "CVE-2026-157090",
+      "published": "2026-12-22T21:18:09.710",
+      "severity": "MEDIUM (5.3)",
+      "description": "A weakness has been identified in Four-Faith FNR100 2.0. The affected element is the function do_ej of the file applyconn.cgi of the component Configuration Handler. Executing a manipulation of the argument next_page can lead to path traversal. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157911",
-      "published": "2026-12-22T16:24:15.920",
-      "severity": "HIGH (7.5)",
-      "description": "WorkAdventure before 1.36.0 contains a path traversal vulnerability in the map-storage proxyFiles() handler that allows unauthenticated attackers to read private files by sending percent-encoded request paths. Attackers can request encoded paths that bypass the JWT-gated /private/files route and use decoded ../ segments to read restricted uploaded documents, including other worlds' files."
-    },
-    {
-      "id": "CVE-2026-157912",
-      "published": "2026-12-22T16:24:16.107",
+      "id": "CVE-2026-157091",
+      "published": "2026-12-22T21:18:09.977",
       "severity": "MEDIUM (4.3)",
-      "description": "Bichon before 2.4.9 contains an insufficiently protected credentials vulnerability that allows authenticated non-root users to read proxy credentials via the list-proxy endpoint. Attackers can send GET requests to /api/v1/list-proxy, which skips require_permission(), to obtain upstream proxy hosts, ports, usernames and passwords."
+      "description": "A security vulnerability has been detected in mozman ezdxf up to 1.4.5. The impacted element is the function _decompress of the file src/ezdxf/addons/acadctb.py of the component Addon. The manipulation leads to highly compressed data. It is possible to initiate the attack remotely. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157913",
-      "published": "2026-12-22T16:24:16.287",
-      "severity": "MEDIUM (4.3)",
-      "description": "Audiobookshelf before 3.0.0 contains a missing authorization vulnerability in syncLocalSession() that allows authenticated non-admin users to read restricted item metadata via POST /api/session/local. Attackers can submit a nonexistent session id with a known libraryItemId, then retrieve the created session from GET /api/me/listening-sessions to read titles, authors and metadata."
+      "id": "CVE-2026-157092",
+      "published": "2026-12-22T21:18:10.243",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was detected in ahknight httpsig up to 1.3.0. This affects the function HeaderVerifier.__init__ of the file httpsig/verify.py of the component Header Verifier. The manipulation results in improper verification of cryptographic signature. It is possible to launch the attack remotely. Vendor states the project has been abandoned and archived for over two years with no further updates planned; users should migrate to another library."
     },
     {
-      "id": "CVE-2026-157914",
-      "published": "2026-12-22T16:24:17.410",
+      "id": "CVE-2026-157109",
+      "published": "2026-12-22T21:18:10.503",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in Ausland Consultoria & Informática GoldWay ERP 1.0.0. Affected by this issue is some unknown functionality of the file /API/api/info/DadosLicenciamento. Executing a manipulation can lead to missing critical step in authentication. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-158192",
+      "published": "2026-12-22T21:18:10.877",
+      "severity": "CRITICAL (9.9)",
+      "description": "Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source."
+    },
+    {
+      "id": "CVE-2026-158194",
+      "published": "2026-12-22T21:18:11.067",
+      "severity": "N/A",
+      "description": "Source review identified potential credential disclosure through Kuadrant AuthPolicy reconciliation. Policy-supplied authentication rules are copied into AuthConfig resources in the installation namespace, where Secret references and outbound URLs can be resolved with Authorino's broader permissions. A tenant who can attach an applicable policy may cause credentials outside their namespace to be sent to a selected endpoint. Additional findings involve singleton selection, certificate references and shared Gateway configuration."
+    },
+    {
+      "id": "CVE-2026-102743",
+      "published": "2026-12-22T22:19:42.867",
+      "severity": "HIGH (7.8)",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, the Fragroute-enabled tcprewrite, trules parser copies a diagnostic string into a smaller caller-provided stack buffer without checking its length. Processing an oversized untrusted rules file can corrupt stack memory and crash the program during initialization. The overflow happens before packet processing begins. Versions 4.5.5 and 4.6.0-beta2 fix the issue."
+    },
+    {
+      "id": "CVE-2026-102745",
+      "published": "2026-12-22T22:19:43.053",
+      "severity": "N/A",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, when tcprewrite processes TCP traffic with the tcp_chaff Fragroute module enabled, the module fills one byte beyond the duplicated packet's heap buffer. The resulting heap corruption can crash the process. The issue requires Fragroute support and the affected module, not a specially crafted TCP capture. Versions 4.5.5 and 4.6.0-beta2 fix the issue."
+    },
+    {
+      "id": "CVE-2026-102746",
+      "published": "2026-12-22T22:19:43.187",
+      "severity": "HIGH (8.4)",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, the Fragroute TCP segmentation and IP fragmentation modules accept negative sizes from a rules file and later use them as unsigned copy lengths. An attacker who can influence the rules supplied to a Fragroute-enabled build can cause heap corruption and a process crash when it processes applicable traffic. The fault results from the signed-to-unsigned conversion, not from malicious packet contents. Versions 4.5.5 and 4.6.0-beta2 fix the issue."
+    },
+    {
+      "id": "CVE-2026-102747",
+      "published": "2026-12-22T22:19:43.380",
+      "severity": "N/A",
+      "description": "Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.4 and earlier, and version 4.6.0-beta1, the Fragroute-enabled tcprewrite rules parser subtracts a separator length from an empty diagnostic string when an input file yields no rules. The unsigned underflow causes an out-of-bounds write during startup, corrupting process memory. The parser reaches this state after a successful parse that produces no directives. Versions 4.5.5 and 4.6.0-beta2 fix the issue."
+    },
+    {
+      "id": "CVE-2026-113805",
+      "published": "2026-12-22T22:19:44.340",
+      "severity": "N/A",
+      "description": "Deserialization of untrusted data in the LabelArchive handler (AXInterface.LabelArchive.StringToObject) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to execute arbitrary code in the context of the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 containing a base64-encoded .NET BinaryFormatter payload in the LabelArchive element, which is deserialized with no type restriction."
+    },
+    {
+      "id": "CVE-2026-113806",
+      "published": "2026-12-22T22:19:44.473",
+      "severity": "N/A",
+      "description": "Improper restriction of the destination file path in the DropLabel handler (NetworkListener.Listener.DropLabelFile) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to create or overwrite arbitrary text files at any location writable by the ScanWorkX service account via a crafted length-prefixed XML request to TCP port 20001 specifying the path in the DropLabel element and the file contents in the Contents element. The written content is text only, not byte-exact binary."
+    },
+    {
+      "id": "CVE-2026-113807",
+      "published": "2026-12-22T22:19:44.587",
+      "severity": "N/A",
+      "description": "Improper limitation of a pathname in the GetIconFiles handler (NetworkListener.Listener.GetIconFiles) in Nextworld ScanWorkX 7.13.0.1 on Windows allows an unauthenticated remote attacker to list the file names in any directory readable by the ScanWorkX service account, and to determine whether a given directory exists, via a crafted length-prefixed XML request to TCP port 20001 specifying the target directory in the GetIconFiles element. Only top-level file names are returned, with no subdirectories, recursion or file contents."
+    },
+    {
+      "id": "CVE-2026-146670",
+      "published": "2026-12-22T22:19:49.590",
       "severity": "CRITICAL (9.8)",
-      "description": "Lucee before 5.4.4.22 and 6.0 before 6.0.1.1 contains a missing authentication vulnerability in the Admin.cfc invoke() method that lets unauthenticated attackers reach the cfadmin schedule action before password checks. Attackers can call Admin.cfc invoke with any password to create a scheduled task that writes attacker-controlled .cfm files under the web root, then request them to execute code."
+      "description": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover."
     },
     {
-      "id": "CVE-2026-157915",
-      "published": "2026-12-22T16:24:17.607",
-      "severity": "HIGH (8.2)",
-      "description": "Ikaros 1.2.1 before 1.2.7 contains a missing authentication vulnerability in the Subsonic-compatible /rest/** API because DefaultSubsonicService.authenticate() accepts any credentials. Unauthenticated attackers can call getArtists, search, stream, and getCoverArt to download the media library, or createPlaylist and deletePlaylist as the administrator."
+      "id": "CVE-2026-155827",
+      "published": "2026-12-22T22:19:49.867",
+      "severity": "HIGH (7.2)",
+      "description": "Dolibarr ERP/CRM 23.0.2 prior to 24.0.5 contains an authenticated remote code execution vulnerability in the dol_eval_standard() function in htdocs/core/lib/functions.lib.php, which fails to forbid function calls made through an array access. The function-detection regex captures only the string key of an expression such as ['new User' => 'exec']['new User']('command'), which is treated as an allowed new User instantiation, so the exec() call reaches eval(). Attackers with administrator privileges can place such an expression in the computed field of an extrafield to execute arbitrary operating system commands as the web server user. This issue is a bypass of the hardening added for CVE-2026-22666."
     },
     {
-      "id": "CVE-2026-157916",
-      "published": "2026-12-22T16:24:17.800",
-      "severity": "MEDIUM (5.9)",
-      "description": "pmacct 1.7.3 through 1.8.0 contains an out-of-bounds read vulnerability in rpki_rtr_recv_error_report() in src/rpki/rpki_msg.c due to unchecked encapsulated PDU lengths. Attackers controlling the RTR cache or its network path can send a crafted Error Report PDU to leak memory into logs and crash pmbgpd or other RPKI-enabled daemons."
+      "id": "CVE-2026-157110",
+      "published": "2026-12-22T22:19:50.047",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was identified in Ausland Consultoria & Informática GoldWay ERP 1.0.0. This affects an unknown part of the file /API/api/profissional/RecuperaSenhaUsuario. The manipulation leads to weak password recovery. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157917",
-      "published": "2026-12-22T16:24:19.067",
-      "severity": "HIGH (8.2)",
-      "description": "OpenJPEG through 2.5.4 contains an integer underflow in the OpenJPIP server's aux_streaming() function that allows remote attackers to read heap memory past the response buffer. Attackers can open a JPIP channel with auxiliary TCP transport so that remlen wraps, then receive leaked heap data or crash the server."
-    },
-    {
-      "id": "CVE-2026-157918",
-      "published": "2026-12-22T16:24:19.257",
-      "severity": "HIGH (7.5)",
-      "description": "OpenJPEG through 2.5.4 contains a NULL pointer dereference vulnerability in the OpenJPIP server's recv_ack() function that passes a NULL receive_stream() result to memcmp(). Remote attackers can open a JPIP channel using auxiliary TCP transport, send the channel ID, then reset the connection before the acknowledgement to crash the server."
-    },
-    {
-      "id": "CVE-2026-157919",
-      "published": "2026-12-22T16:24:19.427",
-      "severity": "MEDIUM (5.5)",
-      "description": "Tencent libpag through 4.5.106 contains an excessive memory allocation vulnerability in ReadEditableIndices() that allows attackers to exhaust memory by supplying unbounded editable counts in tag 83. Attackers can craft a PAG file declaring a count such as 0x7FFFFFFF to force a multi-gigabyte std::vector allocation and crash the loading application."
-    },
-    {
-      "id": "CVE-2026-157920",
-      "published": "2026-12-22T16:24:20.530",
-      "severity": "MEDIUM (5.5)",
-      "description": "Tencent libpag through 4.5.106 contains an excessive memory allocation vulnerability in ReadImageScaleModes() that allows attackers to exhaust memory via an unbounded scale mode count. Attackers can supply a crafted PAG file declaring a count such as 0x7FFFFFFF in tag 94 to force multi-gigabyte allocation and crash the application."
-    },
-    {
-      "id": "CVE-2026-157929",
-      "published": "2026-12-22T16:24:20.707",
-      "severity": "MEDIUM (4.8)",
-      "description": "Ever Gauzy before 111.336.2 contains an insufficient session expiration vulnerability in AuthService.resetPassword() that fails to sign out existing sessions or revoke access and refresh tokens after a password reset. Attackers holding a victim's stolen token can keep calling the API as the victim and use POST /api/auth/refresh-token to mint new token pairs."
-    },
-    {
-      "id": "CVE-2026-157930",
-      "published": "2026-12-22T16:24:20.963",
+      "id": "CVE-2026-157111",
+      "published": "2026-12-22T22:19:50.317",
       "severity": "MEDIUM (4.3)",
-      "description": "Bagisto 2.4.8 through 2.4.14 and 2.5.0 before 2.5.3 contains a cross-site request forgery vulnerability in WebMcpController::addToWishlist(), which is registered as a GET route that bypasses Laravel CSRF checks. Attackers can lure a signed-in storefront customer into following a crafted /webmcp/wishlist/add link with a product url key in the query parameter to add products to their wishlist."
+      "description": "A security flaw has been discovered in Ausland Consultoria & Informática GoldWay ERP 1.0.0. This vulnerability affects unknown code of the file /APICore/api/AutomacaoLog/GetLogFile. The manipulation of the argument valor results in path traversal. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157931",
-      "published": "2026-12-22T16:24:22.100",
-      "severity": "MEDIUM (4.3)",
-      "description": "Lowcoder before 3.0.1 contains an authorization bypass vulnerability that allows authenticated users to read other workspaces' library queries because LibraryQueryApiServiceImpl.get() skips checkLibraryQueryViewPermission(). Attackers who know a library query ID can request GET /api/library-queries/{libraryQueryId} to read its libraryQueryDSL, query text, datasource ID, and creator details."
+      "id": "CVE-2026-157112",
+      "published": "2026-12-22T22:19:50.570",
+      "severity": "MEDIUM (5.3)",
+      "description": "A weakness has been identified in Engetron WBRC-III 7.1.13/7.1.14. This issue affects some unknown processing of the file /passwd_atua.htm. This manipulation causes direct request. The attack is possible to be carried out remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157932",
-      "published": "2026-12-22T16:24:22.300",
-      "severity": "HIGH (7.5)",
-      "description": "libparistraceroute 0.93 before 0.94 contains a stack-based buffer overflow in whois_callback_find_server() that copies WHOIS server names into a 50-byte stack array using strcpy(). Network-positioned attackers spoofing the whois.iana.org reply during paris-traceroute -A runs can return overlong server names to crash the program or corrupt control flow."
+      "id": "CVE-2026-157113",
+      "published": "2026-12-22T22:19:50.820",
+      "severity": "MEDIUM (5.3)",
+      "description": "A security vulnerability has been detected in Itaú Unibanco Itaú Mailbox up to 1.6.1. Impacted is an unknown function of the file /keys?op=download of the component Local Web Interface. Such manipulation of the argument ID leads to path traversal. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157933",
-      "published": "2026-12-22T16:24:22.477",
-      "severity": "CRITICAL (9.1)",
-      "description": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified victim email to link the identity and receive a login token for the victim's account."
-    },
-    {
-      "id": "CVE-2026-157934",
-      "published": "2026-12-22T16:24:23.613",
-      "severity": "MEDIUM (5.5)",
-      "description": "Lago 0.52.0-beta before 1.52.0 contains an sql injection vulnerability in PostgresStore#presence_condition that allows authenticated organization administrators to inject SQL through the billable metric field_name. Attackers can set a field_name containing a single quote so usage aggregation runs injected SQL, enabling blind reads of other organizations' billing data and query delays."
-    },
-    {
-      "id": "CVE-2026-1113",
-      "published": "2026-12-22T16:24:23.800",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was determined in Keyfactor AgileSec up to 3.6.5. Affected by this issue is some unknown functionality of the file /v1/organization/users/reset-password-user of the component Built-in Authentication. Executing a manipulation can lead to weak password recovery. It is possible to launch the attack remotely. It is possible for a standard user (Org User) to request a password reset for users with higher privileges via the API. This affects the feature that, according to the documentation, is reserved exclusively for Admins and Org Admins. Using the resulting reset link, it was subsequently possible to change the password of a user with higher privileges and take over that account. The built-in Keyfactor Agilesec authentication is vulnerable, SSO is not affected. Upgrading to version 3.6.6 can resolve this issue. It is recommended to upgrade the affected component."
-    },
-    {
-      "id": "CVE-2026-1956",
-      "published": "2026-12-22T16:24:24.077",
-      "severity": "N/A",
-      "description": "Novalys Visual Guard before 2024.9 grants the database role vg_BasicAccess, which is intended to provide basic access for application users, full create, read, update and delete (CRUD) permissions on sensitive tables of the Visual Guard repository database, including dbo.vg_Credentials and dbo.vg_UserProfileValues. In deployments where applications access the repository database directly (Basic Mode), any database user with this role can read the password hashes of all users and modify or delete the credentials and profile data of other users, which allows privilege escalation. Because the Data field of dbo.vg_Credentials is deserialized by the Visual Guard application, this write access can also be used to exploit CVE-2026-1955. Version 2024.9 removes direct table access, but the stored procedures that replace it do not restrict users to their own records, so a residual risk remains."
-    },
-    {
-      "id": "CVE-2026-1957",
-      "published": "2026-12-22T16:24:24.230",
-      "severity": "N/A",
-      "description": "Novalys Visual Guard before 2024.8 stores user passwords in the Visual Guard repository as salted SHA-256 hashes. SHA-256 is a fast, general-purpose cryptographic hash function that is not suitable for password storage. An attacker who obtains the password hashes, which Visual Guard's architecture exposes to users through database access or remote API calls, can recover user passwords through offline brute-force and dictionary attacks."
+      "id": "CVE-2026-158326",
+      "published": "2026-12-22T22:19:51.070",
+      "severity": "MEDIUM (5.4)",
+      "description": "Nobs / Juiz Social Post Sharer (juiz-social-post-sharer) before 2.3.8 contains a mail-header injection vulnerability that allows unauthenticated attackers to inject arbitrary BCC recipients by submitting a colon-containing value in the 'name' parameter of the jsps-email-friend AJAX endpoint, which sanitize_text_field() fails to strip before it is placed into the wp_mail() headers array. Attackers can send requests to admin-ajax.php with a crafted name value like 'Bcc: attacker@example.com' to turn the site's mail server into an open mailer that sends attacker-controlled messages to mass BCC recipients, improving phishing and spam deliverability."
     }
   ]
 }
