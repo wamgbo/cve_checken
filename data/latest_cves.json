@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-21T22:27:57.270419+00:00",
+  "updated_at": "2026-12-22T06:22:30.127808+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-130030",
-      "published": "2026-12-21T22:19:21.163",
+      "id": "CVE-2026-95466",
+      "published": "2026-12-22T05:20:10.250",
       "severity": "N/A",
-      "description": "An\nout-of-bounds read exists in the SMS PDU parser of affected routers.\nInsufficient validation of the User Data Header Length and User Data Length\nallows a remote unauthenticated attacker who knows the device SIM number to\ncrash the mobile service with a crafted binary or UCS2 SMS. \n\n\n\n\n\n\n\n\n\nSuccessful Exploitation\nmay interrupt SMS handling and LTE connection management until the device is\nrestarted."
+      "description": "In ProcessReceiveSecurity of src/core/mac/mac.cpp, there is a possible authentication bypass due to an insecure default all-zero Key Encryption Key (KEK) accepted for IEEE 802.15.4 KeyIdMode0 frames without checking whether commissioning is active or the KEK is set. This could lead to adjacent network escalation of privilege onto the Thread mesh with no additional execution privileges needed. User interaction is not needed for exploitation."
     },
     {
-      "id": "CVE-2026-130032",
-      "published": "2026-12-21T22:19:21.300",
-      "severity": "N/A",
-      "description": "Out-of-bounds\nread and write vulnerabilities exist in the SMS PDU parser of affected routers.\nInsufficient validation of SMS center address, originating address, and user\ndata length fields may allow an attacker with a rogue base station in radio\nrange to deliver a crafted SMS PDU that reads beyond received data or corrupts\na stack message structure. \n\n\n\n\n\n\n\n\n\nExploitation\nmay crash the mobile service, disrupting SMS handling and LTE connection\nmanagement until restart, and may cause limited memory corruption."
-    },
-    {
-      "id": "CVE-2026-145449",
-      "published": "2026-12-21T22:19:23.247",
-      "severity": "N/A",
-      "description": "An out-of-bounds read was addressed with improved bounds checking. This issue is fixed in macOS Sequoia 15.8.4. Processing a maliciously crafted image may lead to unexpected app termination."
-    },
-    {
-      "id": "CVE-2026-152582",
-      "published": "2026-12-21T22:19:25.350",
-      "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in Bold Grid Client Invoicing by Sprout Invoices sprout-invoices allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Client Invoicing by Sprout Invoices: from n/a before 20.8.22."
-    },
-    {
-      "id": "CVE-2026-152583",
-      "published": "2026-12-21T22:19:25.533",
-      "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in Bold Grid Client Invoicing by Sprout Invoices sprout-invoices allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Client Invoicing by Sprout Invoices: from n/a before 20.8.22."
-    },
-    {
-      "id": "CVE-2026-152584",
-      "published": "2026-12-21T22:19:25.757",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid weForms weforms allows Stored XSS.This issue affects weForms: from n/a before 1.6.32."
-    },
-    {
-      "id": "CVE-2026-152586",
-      "published": "2026-12-21T22:19:25.957",
-      "severity": "HIGH (8.5)",
-      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Bold Grid Client Invoicing by Sprout Invoices sprout-invoices allows Blind SQL Injection.This issue affects Client Invoicing by Sprout Invoices: from n/a before 20.8.22."
-    },
-    {
-      "id": "CVE-2026-152738",
-      "published": "2026-12-21T22:19:26.163",
-      "severity": "CRITICAL (9.8)",
-      "description": "Argument injection in Sitejet Builder for cPanel before 4.15.6 allows remote attackers to execute arbitrary commands as the hosting account user."
-    },
-    {
-      "id": "CVE-2026-155215",
-      "published": "2026-12-21T22:19:27.827",
-      "severity": "N/A",
-      "description": "An\nout-of-bounds read vulnerability exists in the multicast handling service\n(igmpd) of TL-MR100 v3. An unauthenticated attacker on the same local network\n(LAN or WiFi) may send a crafted IGMPv3 membership query that causes the\nservice to read beyond the received packet and crash. \n\n\n\n\n\n\n\n\n\nSuccessful\nexploitation causes denial of service of multicast handling until the device is\nrestarted. Other router functions, including routing, NAT, DHCP, WiFi, and the\nweb interface, are not affected."
-    },
-    {
-      "id": "CVE-2026-155403",
-      "published": "2026-12-21T22:19:28.020",
-      "severity": "N/A",
-      "description": "An unauthenticated configuration restore vulnerability exists in the web management interface of TP-Link M8200 v1. The configuration backup and restore functions lack appropriate authentication controls, and the backup file is protected using hard-coded cryptographic material. An attacker connected to the same Wi-Fi or local network may obtain and modify a configuration backup and restore the modified configuration without logging in to the management interface. \n\n\n\nSuccessful exploitation may allow unauthorized disclosure and modification of device settings, including Wi-Fi credentials, and may trigger a device restart, disrupting connectivity."
-    },
-    {
-      "id": "CVE-2026-155817",
-      "published": "2026-12-21T22:19:30.673",
-      "severity": "MEDIUM (6.5)",
-      "description": "Komodo Core prior to 2.4.0 contains an insecure default initialization vulnerability in its webhook listener authentication that allows unauthenticated remote attackers to forge webhook requests. The official Core container image bundles a default configuration file that sets webhook_secret to the publicly known value a_random_webhook_secret, which is loaded automatically when the operator does not set KOMODO_WEBHOOK_SECRET, and the project's example compose environment file sets it to another public value, a_random_secret. Attackers can sign requests to the /listener endpoints with the known secret to trigger webhook-enabled resources such as procedures, builds, repos, stacks, resource syncs, and actions, including the procedures Komodo creates on first startup, such as the core database backup."
-    },
-    {
-      "id": "CVE-2026-156520",
-      "published": "2026-12-21T22:19:30.870",
-      "severity": "MEDIUM (5.3)",
-      "description": "A security vulnerability has been detected in NASA Core Flight System 7.0.0/7.0.1/7.0.2-rc1. This vulnerability affects the function CFE_TIME_TaskPipe of the file cfe/modules/time/fsw/src/cfe_time_dispatch.c of the component ONEHZ_CMD Branch. The manipulation leads to improper input validation. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-156521",
-      "published": "2026-12-21T22:19:31.140",
+      "id": "CVE-2026-135764",
+      "published": "2026-12-22T06:19:36.663",
       "severity": "HIGH (7.3)",
-      "description": "A vulnerability was detected in NASA Core Flight System up to 7.0.2-rc1. This issue affects the function CFE_TIME_TaskPipe of the file cfe/modules/time/fsw/src/cfe_time_dispatch.c of the component DATA_CMD Branch. The manipulation results in out-of-bounds read. The attack may be launched remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "description": "Uncontrolled Search Path Element Vulnerability in COBOL2002 Developer Professional(64).\n\n\nThis issue affects COBOL2002 Developer Professional(64): from 04-41 before 05-10-02."
     },
     {
-      "id": "CVE-2026-73672",
-      "published": "2026-12-21T22:19:31.813",
+      "id": "CVE-2026-140449",
+      "published": "2026-12-22T06:19:36.870",
+      "severity": "HIGH (7.5)",
+      "description": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140450",
+      "published": "2026-12-22T06:19:37.047",
+      "severity": "CRITICAL (9.8)",
+      "description": "Improper Limitation of a Pathname to a Restricted Directory Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140451",
+      "published": "2026-12-22T06:19:37.213",
+      "severity": "CRITICAL (9.1)",
+      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140452",
+      "published": "2026-12-22T06:19:37.380",
+      "severity": "CRITICAL (9.4)",
+      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140453",
+      "published": "2026-12-22T06:19:37.550",
+      "severity": "CRITICAL (9.8)",
+      "description": "External Control of File Name Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140454",
+      "published": "2026-12-22T06:19:37.753",
+      "severity": "CRITICAL (9.8)",
+      "description": "Improper Neutralization of Special Elements used in an OS Command Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140455",
+      "published": "2026-12-22T06:19:37.930",
+      "severity": "CRITICAL (9.8)",
+      "description": "Stack-based Buffer Overflow Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140456",
+      "published": "2026-12-22T06:19:38.103",
+      "severity": "CRITICAL (9.8)",
+      "description": "Heap-based Buffer Overflow Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-140457",
+      "published": "2026-12-22T06:19:38.277",
+      "severity": "CRITICAL (9.8)",
+      "description": "Missing Authentication for Critical Functionality Vulnerability in Hitachi Replication Manager.\n\nThis issue affects Hitachi Replication Manager: before 9.0.3-00."
+    },
+    {
+      "id": "CVE-2026-156615",
+      "published": "2026-12-22T06:19:39.127",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability has been found in HRTL 6-SoftCRM 2.6.23.272. Affected by this vulnerability is the function App_QR_Scan of the file src/www.Controllers/WeiXin.cs of the component WeiXin QR-code Login. Such manipulation of the argument Content leads to improper authentication. The attack can be launched remotely. The exploit has been disclosed to the public and may be used."
+    },
+    {
+      "id": "CVE-2026-156616",
+      "published": "2026-12-22T06:19:39.393",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was found in HRTL 6-SoftCRM 2.6.23.272. Affected by this issue is some unknown functionality of the file Upload_File.cs of the component File Upload. Performing a manipulation results in missing authentication. The attack may be initiated remotely. The exploit has been made public and could be used."
+    },
+    {
+      "id": "CVE-2026-156617",
+      "published": "2026-12-22T06:19:39.650",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was determined in HRTL 6-SoftCRM 2.6.23.272. This affects the function Set_Delete of the file System_Search.cs. Executing a manipulation of the argument ID can lead to sql injection. The attack may be launched remotely. The exploit has been publicly disclosed and may be utilized."
+    },
+    {
+      "id": "CVE-2026-156618",
+      "published": "2026-12-22T06:19:39.907",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was identified in SeaCMS up to 13.5. This vulnerability affects unknown code of the file i.php. The manipulation of the argument uid leads to missing authorization. Remote exploitation of the attack is possible. The exploit is publicly available and might be used."
+    },
+    {
+      "id": "CVE-2026-86570",
+      "published": "2026-12-22T06:19:40.617",
+      "severity": "HIGH (7.3)",
+      "description": "Missing Authorization Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03."
+    },
+    {
+      "id": "CVE-2026-86571",
+      "published": "2026-12-22T06:19:40.787",
+      "severity": "HIGH (7.3)",
+      "description": "Integer Overflow Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03."
+    },
+    {
+      "id": "CVE-2026-86572",
+      "published": "2026-12-22T06:19:40.950",
+      "severity": "HIGH (7.0)",
+      "description": "Double Free Vulnerability in Hitachi Volume Replication Driver for Linux.\n\nThis issue affects Hitachi Volume Replication Driver for Linux: from 01-01 before 01-03."
+    },
+    {
+      "id": "CVE-2026-97216",
+      "published": "2026-12-22T06:19:43.623",
       "severity": "N/A",
-      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
+      "description": "The MStore API  WordPress plugin before 4.22.1 does not verify that the WooCommerce order targeted by a delivery-assignment request belongs to the requesting vendor, allowing any authenticated marketplace vendor to reassign the delivery driver of, and force the delivery status on, any order in the store, including orders that contain none of their products."
     },
     {
-      "id": "CVE-2026-87010",
-      "published": "2026-12-21T22:19:32.173",
+      "id": "CVE-2026-97221",
+      "published": "2026-12-22T06:19:43.727",
       "severity": "N/A",
-      "description": "rarfile is a Python module designed for RAR archive reading. In versions before 4.3, when rarfile parses an untrusted RAR3 archive, its legacy sub-block parser uses an unchecked archive-supplied size for an eager read before validating the header checksum. A malformed archive can exhaust process memory and interrupt any service that parses it. Version 4.4 fixes the issue."
-    },
-    {
-      "id": "CVE-2026-94558",
-      "published": "2026-12-21T22:19:32.543",
-      "severity": "MEDIUM (5.5)",
-      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.8 and earlier, when nfdump reads an untrusted legacy layout-v1 capture file, it treats the fixed-width identification field as a NUL-terminated string without checking for a terminator. An unterminated field can cause a stack out-of-bounds read and crash the reader. Version 1.7.9 fixes the issue."
-    },
-    {
-      "id": "CVE-2026-94559",
-      "published": "2026-12-21T22:19:32.720",
-      "severity": "MEDIUM (5.5)",
-      "description": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions 1.7.8 and earlier, when nfdump opens a malformed capture file, its appendix parser trusts the record count and sizes without verifying that the records fit in their enclosing block. A zero-length record can leave the parser cursor unchanged, causing excessive processing and repeated error logging that deny service. Version 1.7.9 fixes the issue."
-    },
-    {
-      "id": "CVE-2026-97703",
-      "published": "2026-12-21T22:19:32.897",
-      "severity": "MEDIUM (5.4)",
-      "description": "Alchemy is an open source content management system engine written in Ruby on Rails. In affected versions across release lines (before 8.3.5; before 8.2.9; before 8.1.15; before 8.0.16), Alchemy CMS enforces the SelectView option list only in the authoring interface, then marks the stored single-select value as HTML-safe at render time. An authenticated CMS author can submit an out-of-list value and cause script to execute in visitors' browsers on the published page. Versions 8.3.5, 8.2.9, 8.1.15, and 8.0.16 fix the issue."
-    },
-    {
-      "id": "CVE-2026-97709",
-      "published": "2026-12-21T22:19:33.073",
-      "severity": "MEDIUM (6.8)",
-      "description": "aiosonic is a Python asyncio http and websockets client. In versions 1.0.2 and earlier, when aiosonic follows redirects to a different network location, its credential filter leaves caller-supplied Cookie and Proxy-Authorization headers intact. A server that controls the redirect can make the client send those session cookies or proxy credentials to an attacker-controlled destination. Version 1.0.3 fixes the issue."
-    },
-    {
-      "id": "CVE-2026-97710",
-      "published": "2026-12-21T22:19:33.257",
-      "severity": "MEDIUM (5.4)",
-      "description": "aiosonic is a Python asyncio http and websockets client. In versions 1.0.2 and earlier, aiosonic serializes caller-supplied HTTP/1.1 header names and values without rejecting carriage returns or line feeds. An attacker whose input reaches those headers can insert additional headers or split the request, altering what the upstream server receives. Version 1.0.3 fixes the issue."
+      "description": "The MStore API  WordPress plugin before 4.22.1 does not verify that a WooCommerce order belongs to the requesting vendor before changing its status, allowing any authenticated marketplace vendor (a role the MStore API  WordPress plugin before 4.22.1 lets an unauthenticated visitor self-register into on stores with open registration) to change the status of any order in the store, including orders that contain none of their products."
     }
   ]
 }
