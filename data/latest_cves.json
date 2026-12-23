@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-23T13:30:27.947544+00:00",
+  "updated_at": "2026-12-23T20:32:07.809863+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-152496",
-      "published": "2026-12-23T13:18:16.917",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP ManageNinja LLC FluentCommunity fluent-community allows Stored XSS.This issue affects FluentCommunity: from n/a before 2.19.0."
+      "id": "CVE-2026-156978",
+      "published": "2026-12-23T20:19:38.637",
+      "severity": "N/A",
+      "description": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl send the one-time authentication token to an external host when certificate authentication by Ajax is enabled.\n\nAfter the certificate check, the JavaScript of the portal posts the login form, token included, to window.location.pathname. For a link such as https://auth.example.com//evil.example/ that path is `//evil.example/`, which browsers resolve as another host.\n\nAn attacker who gets a user who is not logged in to follow such a link and click the login button receives the token and can use it to log in as that user. sslByAjax is disabled by default."
     },
     {
-      "id": "CVE-2026-152505",
-      "published": "2026-12-23T13:18:17.123",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in grooni Groovy Menu groovy-menu-free allows Reflected XSS.This issue affects Groovy Menu: from n/a before 1.4.11."
+      "id": "CVE-2026-156979",
+      "published": "2026-12-23T20:19:38.750",
+      "severity": "N/A",
+      "description": "Lemonldap::NG::Handler versions from 2.0.4 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl accept OpenID Connect authorization codes and refresh tokens as access tokens on OAuth2-protected virtual hosts.\n\nAuthorization codes, refresh tokens and access tokens are stored in the same session database. The OAuth2 handler looks up the Bearer value there without checking the type of the session it finds.\n\nAn attacker who intercepts an authorization code that has not been exchanged yet can access these virtual hosts without the client secret or the PKCE verifier."
     },
     {
-      "id": "CVE-2026-152508",
-      "published": "2026-12-23T13:18:17.313",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ashan Perera EventON eventon-lite allows Stored XSS.This issue affects EventON: from n/a before 2.6.2."
+      "id": "CVE-2026-156980",
+      "published": "2026-12-23T20:19:38.860",
+      "severity": "N/A",
+      "description": "Lemonldap::NG::Manager versions from 2.0.0 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl ship example access rules that let delegated operators read the whole configuration.\n\nThe shipped configuration restricts the configuration pages of the Manager to administrators and lets other operators reach sessions and notifications through the default rule. The administrator rule does not cover /api/, /diff/ and /prx, which fall to the default rule.\n\nA delegated operator can read the whole configuration, private keys and passwords included."
     },
     {
-      "id": "CVE-2026-152511",
-      "published": "2026-12-23T13:18:17.547",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Jeroen Peters Name Directory name-directory allows Stored XSS.This issue affects Name Directory: from n/a before 1.35.0."
+      "id": "CVE-2026-156981",
+      "published": "2026-12-23T20:19:38.980",
+      "severity": "N/A",
+      "description": "Lemonldap::NG::Portal versions from 2.0.16 before 2.16.11, from 2.17.0 before 2.21.7, from 2.22.0 before 2.24.0 for Perl allow HTTP response header injection via the host of the url parameter.\n\nThe portal adds the host of the url parameter to the Content-Security-Policy header. The host is percent-decoded after the trusted domain check, so a host such as `app.example.com%2F%0D%0ARefresh:...` puts a line break in the header value. The default configuration is affected.\n\nAn attacker can inject headers into the response of the portal with a crafted link. FastCGI deployments write the line break as is, while some web servers refuse the response."
     },
     {
-      "id": "CVE-2026-152518",
-      "published": "2026-12-23T13:18:17.870",
-      "severity": "HIGH (8.8)",
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in wpWax FormGent formgent allows Cross Site Request Forgery.This issue affects FormGent: from n/a before 1.12.7."
+      "id": "CVE-2026-157200",
+      "published": "2026-12-23T20:19:39.087",
+      "severity": "N/A",
+      "description": "In the N-able MailAssure ProSpamFilter add-on for cPanel from v3.0.1797600620 and before v3.0.1798026582, the setuid-root getconfig helper verifies only that it was started beneath the cPanel service daemon and does not verify which account is calling it. Code running as an unprivileged cPanel account within a cPanel session can obtain the root WHM API token and the add-on's mail filtering cluster API credentials, resulting in root access to the server."
     },
     {
-      "id": "CVE-2026-152522",
-      "published": "2026-12-23T13:18:18.143",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Tomdever wpForo Forum wpforo allows Stored XSS.This issue affects wpForo Forum: from n/a before 3.2.7."
+      "id": "CVE-2026-157201",
+      "published": "2026-12-23T20:19:39.230",
+      "severity": "N/A",
+      "description": "In the N-able MailAssure ProSpamFilter add-on for DirectAdmin from 4.0.1797661647 and before 4.0.1798041393, the setuid-root getconfig helper verifies only that it was started beneath the DirectAdmin service daemon and does not verify which account is calling it. Code running as an unprivileged DirectAdmin account within a DirectAdmin session can obtain the add-on's DirectAdmin API credentials and its mail filtering cluster API credentials."
     },
     {
-      "id": "CVE-2026-152537",
-      "published": "2026-12-23T13:18:18.610",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ConversLabs WPSubscription subscription allows Reflected XSS.This issue affects WPSubscription: from n/a before 2.6.4."
+      "id": "CVE-2026-158426",
+      "published": "2026-12-23T20:19:39.453",
+      "severity": "N/A",
+      "description": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json.\n\nDist::AutomationPolicy generates and parses distribution automation policies.\n\nThe whole validated document is passed to the constructor, and the schema allows keys that are not part of the policy format. A filename key therefore sets the filename attribute, the path relative to the project root where the policy is saved. That path can lead outside the project root.\n\nA program that reads a policy from an untrusted source and saves it to the path in the filename attribute creates or overwrites a file at a location the policy's author chose."
     },
     {
-      "id": "CVE-2026-155801",
-      "published": "2026-12-23T13:18:19.800",
-      "severity": "HIGH (7.8)",
-      "description": "A flaw was found in Emacs. When opening a spreadsheet in Simple Emacs Spreadsheet (SES) mode, non-standard cell names are processed without proper input validation. An attacker could trick a user into opening a specially crafted spreadsheet file, resulting in arbitrary code execution with the privileges of the victim user."
+      "id": "CVE-2026-158555",
+      "published": "2026-12-23T20:19:39.623",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was identified in elunez eladmin up to 2.9. The affected element is the function Update of the file DeptServiceImpl.java. Such manipulation leads to missing authorization. The attack may be launched remotely. Upgrading to version 3.0 is sufficient to fix this issue. The name of the patch is e5e75bedd22ddd71ec0af288f52fed2900aeee26. Upgrading the affected component is recommended."
     },
     {
-      "id": "CVE-2026-158193",
-      "published": "2026-12-23T13:18:22.180",
-      "severity": "HIGH (7.1)",
-      "description": "Source review identified potential management-credential disclosure in Hawtio Operator. The controller can generate a Jolokia client certificate and copy its private key into the namespace of a tenant-created Hawtio resource. A tenant able to read that Secret may authenticate to services trusting the certificate. Legacy API versions may also allow a requester annotation to bypass a custom-host authorization check."
+      "id": "CVE-2026-158559",
+      "published": "2026-12-23T20:19:39.970",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability has been found in DefaultFuction Sales-and-Inventory-System up to 999bfdb3e1fec809e2db9d511cad13183ce04c94. Affected by this issue is some unknown functionality of the file /pages/inv_edit1.php. Such manipulation of the argument idd leads to sql injection. It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-158533",
-      "published": "2026-12-23T13:18:23.120",
-      "severity": "CRITICAL (9.9)",
-      "description": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used."
+      "id": "CVE-2026-158560",
+      "published": "2026-12-23T20:19:40.267",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was found in Infisical up to 0.161.0. This affects the function oauth2Login of the file backend/src/services/auth/auth-login-service.ts of the component SSO/OAuth. Performing a manipulation results in improper authentication. The attack can be initiated remotely. Upgrading to version 0.161.1 is able to mitigate this issue. The patch is named b0ab468d9ada791b11916b2048b08da965a76c62. Upgrading the affected component is recommended."
     },
     {
-      "id": "CVE-2026-158716",
-      "published": "2026-12-23T13:18:24.540",
-      "severity": "HIGH (8.8)",
-      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains an OS command injection vulnerability in /cgi-bin/webupg where the cmd parameter is passed to popen(). Unauthenticated attackers can send a POST with name=shell, key=twmode, and a forged Referer header to execute arbitrary commands as root."
-    },
-    {
-      "id": "CVE-2026-158750",
-      "published": "2026-12-23T13:18:25.130",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in BdThemes Ultimate Store Kit Elementor Addons ultimate-store-kit allows Code Injection.This issue affects Ultimate Store Kit Elementor Addons: from n/a before 4.1.6."
-    },
-    {
-      "id": "CVE-2026-158752",
-      "published": "2026-12-23T13:18:25.313",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cool Plugins AI Translation for Polylang automatic-translations-for-polylang allows Stored XSS.This issue affects AI Translation for Polylang: from n/a before 1.6.7."
-    },
-    {
-      "id": "CVE-2026-158753",
-      "published": "2026-12-23T13:18:25.503",
+      "id": "CVE-2026-158635",
+      "published": "2026-12-23T20:19:40.517",
       "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in YITH YITH WooCommerce Gift Cards yith-woocommerce-gift-cards allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects YITH WooCommerce Gift Cards: from n/a before 4.40.0."
+      "description": "A weakness has been identified in Windmill up to 1.887.0. This affects the function authorizeToken of the file frontend/src/routes/(root)/(logged)/user/cli/+page.svelte of the component CLI Sign-in Page. This manipulation causes cross site scripting. The attack may be initiated remotely. The exploit has been made available to the public and could be used for attacks. Upgrading to version 1.888.0 is able to mitigate this issue. Patch name: dce05fdc3b775d9930b17fdfc3eeb8c93fb389a4. It is recommended to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-158774",
-      "published": "2026-12-23T13:18:25.700",
-      "severity": "HIGH (8.8)",
-      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains a missing authentication vulnerability in the /start_telnet endpoint that allows unauthenticated attackers to enable telnet by removing the iptables rule blocking TCP port 23. Attackers who can reach the web interface can open the telnet service and log in with stock admin/admin credentials to obtain an interactive device shell."
-    },
-    {
-      "id": "CVE-2026-158775",
-      "published": "2026-12-23T13:18:25.880",
-      "severity": "MEDIUM (5.4)",
-      "description": "Krayin CRM 2.0.0 before 2.2.8 contains a stored cross-site scripting vulnerability that allows authenticated users to inject scripts by creating tags with unfiltered HTML names. Attackers with tag and mail permissions can attach a tag containing an img onerror payload to an email, which mail/index.blade.php renders via v-html, executing JavaScript in administrators' sessions."
-    },
-    {
-      "id": "CVE-2026-158778",
-      "published": "2026-12-23T13:18:26.087",
+      "id": "CVE-2026-159017",
+      "published": "2026-12-23T20:19:40.773",
       "severity": "MEDIUM (6.5)",
-      "description": "A flaw was found in cockpit-ws, the web service component of the Cockpit web console. The queue of messages waiting to be delivered to a web console client has no size limit. An authenticated user can open a channel that produces continuous output and then stop reading the responses, causing the cockpit-ws process to allocate memory without bound until the system's memory is exhausted and processes are terminated by the operating system."
+      "description": "A missing authorization check in the MongoDB MCP Server HTTP transport lets one user read data that another user exported, on a server instance they share. Any user with basic access to a multi-user deployment can list and read other users' exported database contents. This may result in unintended disclosure of data."
     },
     {
-      "id": "CVE-2026-158779",
-      "published": "2026-12-23T13:18:26.270",
-      "severity": "CRITICAL (9.8)",
-      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway."
+      "id": "CVE-2026-17127",
+      "published": "2026-12-23T20:19:41.070",
+      "severity": "HIGH (8.5)",
+      "description": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information from internal network services due to improper validation of user-supplied URLs."
     },
     {
-      "id": "CVE-2026-158780",
-      "published": "2026-12-23T13:18:26.457",
-      "severity": "MEDIUM (4.8)",
-      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a stored cross-site scripting vulnerability in the get_mqtt_settings endpoint's custom_MQTT_SERVER_input parameter. Authenticated attackers can save an HTML or JavaScript payload as the MQTT server value, which executes in browsers of users viewing the MQTT settings page."
+      "id": "CVE-2026-17224",
+      "published": "2026-12-23T20:19:41.240",
+      "severity": "MEDIUM (5.0)",
+      "description": "IBM API Connect 12.1.0.0 through 12.1.1.4 could allow a remote authenticated attacker to obtain sensitive information due to server-side request forgery."
     },
     {
-      "id": "CVE-2026-76065",
-      "published": "2026-12-23T13:18:26.820",
-      "severity": "MEDIUM (5.9)",
-      "description": "NASA CryptoLib 1.2.2 through 1.5.2 contains an improper null termination vulnerability in the KMC crypto service client that allows out-of-bounds stack reads. Attackers controlling the KMC encrypt response can supply a metadata entry of 256 bytes or longer to leave the strncpy buffer unterminated and crash the process."
+      "id": "CVE-2026-17364",
+      "published": "2026-12-23T20:19:41.413",
+      "severity": "MEDIUM (4.6)",
+      "description": "IBM API Connect 12.1.0.0 through 12.1.1.4 V12 OnPrem could allow a remote authenticated attacker to obtain sensitive information due to cross-site request forgery."
+    },
+    {
+      "id": "CVE-2026-48730",
+      "published": "2026-12-23T20:19:41.753",
+      "severity": "N/A",
+      "description": "The GLPI Inventory Plugin handles network discovery, inventory, software deployment, and data collection for GLPI agents. In versions 1.6.7 and earlier, the plugin reflects an unescaped parameter from an AJAX request. A crafted request can cause script execution in the browser of a user who receives the affected response. Version 1.6.8 fixes the issue."
+    },
+    {
+      "id": "CVE-2026-4941",
+      "published": "2026-12-23T20:19:41.900",
+      "severity": "MEDIUM (5.4)",
+      "description": "IBM Concert 1.0 through 3.0.0 is vulnerable to server-side request forgery (SSRF). This may allow an authenticated attacker to send unauthorized requests from the system, potentially leading to network enumeration or facilitating other attacks."
+    },
+    {
+      "id": "CVE-2026-50531",
+      "published": "2026-12-23T20:19:42.127",
+      "severity": "N/A",
+      "description": "Escalade GLPI plugin is a ticket escalation process helper for GLPI. In versions prior to 2.9.19 and 2.10.0 through 2.10.3, the GLPI Escalade plugin does not enforce sufficient permissions in its ticket cloning and linking handler. A signed-in user with limited access to a ticket can clone or link tickets and add actors without the required privileges. The authorization failure affects both ticket relationships and actor assignment. Versions 2.10.4 and 2.9.20 fix the issue."
+    },
+    {
+      "id": "CVE-2026-50535",
+      "published": "2026-12-23T20:19:42.280",
+      "severity": "N/A",
+      "description": "The Order GLPI plugin allows users to manage order management within GLPI. In version 2.12.7 and prior, the GLPI Orders Management plugin renders the stored Delivery Form field without HTML escaping. A privileged user who can edit the field can store JavaScript that runs in the browser of a user viewing the affected delivery information. Version 2.12.8 fixes the issue."
+    },
+    {
+      "id": "CVE-2026-6054",
+      "published": "2026-12-23T20:19:42.543",
+      "severity": "HIGH (7.5)",
+      "description": "IBM Concert 1.0 through 3.0.0 constructs all or part of a code segment using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the syntax or behavior of the intended code segment."
     }
   ]
 }
