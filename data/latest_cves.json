@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-23T05:41:59.344928+00:00",
+  "updated_at": "2026-12-23T13:30:27.947544+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-149546",
-      "published": "2026-12-23T05:19:54.993",
-      "severity": "MEDIUM (6.4)",
-      "description": "The Page Builder: Pagelayer – Drag and Drop website builder plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content (block attribute ele_css on pagelayer/pl_* block, with sibling eq)' parameter in all versions up to, and including, 2.2.4 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with contributor-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The bypass relies on a combination of HTML entity encoding to evade wp_filter_post_kses, a closing-tag anchor gap in pagelayer_xss_content's regex to smuggle </style>, and a sibling eq=\"=\" attribute to hide the literal '=' from the on*= handler check — all three are reversed by the plugin's own render-time pagelayer_parse_vars and pagelayer_unescapeHTML functions before output."
-    },
-    {
-      "id": "CVE-2026-149689",
-      "published": "2026-12-23T05:19:55.263",
-      "severity": "MEDIUM (4.9)",
-      "description": "The YML for Yandex Market plugin for WordPress is vulnerable to Path Traversal to Arbitrary File Write in versions up to, and including, 5.13.2 via the `y4ym_feed_id_for_save` parameter. This is due to insufficient sanitization of the `y4ym_feed_id_for_save` parameter in the settings POST handler: `sanitize_text_field()` fails to strip path-traversal sequences such as `../`, allowing a tainted feed ID to be stored verbatim in the `y4ym_settings_arr` database option and later interpolated directly into a filesystem path inside `Y4YM_Write_File::__construct()` via `sprintf('%1$s/feed%2$s/%3$s', $tmp_dir_name, $feed_id, $file_name)`. This makes it possible for authenticated attackers, with shop manager-level access and above, to write arbitrary files to any web-server-writable directory on the host — including the webroot — by supplying a crafted feed ID such as `1/../../../..` that resolves the destination path outside the intended upload directory, with the file subsequently created via `fopen` and `fwrite` when any product is saved. The `wp_mkdir_p()` path-traversal guard is bypassed because it returns early via `@is_dir()` when the resolved target directory already exists — a condition guaranteed by the plugin's own activator, which creates `wp-content/uploads/y4ym/feed1` on installation."
-    },
-    {
-      "id": "CVE-2026-149702",
-      "published": "2026-12-23T05:19:55.497",
-      "severity": "MEDIUM (6.4)",
-      "description": "The Awesome FAQ – answer questions before customers ask plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ba_re_ (ba_re_textarea_field_id / ba_re_text_field_id)' parameter in all versions due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is stored via WordPress's XML-RPC wp.newPost custom_fields path, as the ba_re_ key is not registered as a protected meta key, making it writable by any user with Author-level access."
-    },
-    {
-      "id": "CVE-2026-149718",
-      "published": "2026-12-23T05:19:55.737",
-      "severity": "HIGH (8.1)",
-      "description": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The comment_post hook fires unconditionally after comment insertion regardless of moderation status, and the core comment logger is active by default, meaning any site with at least one post open to public comments is reachable without authentication."
-    },
-    {
-      "id": "CVE-2026-149806",
-      "published": "2026-12-23T05:19:55.953",
-      "severity": "HIGH (7.5)",
-      "description": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present."
-    },
-    {
-      "id": "CVE-2026-149926",
-      "published": "2026-12-23T05:19:56.163",
-      "severity": "MEDIUM (4.4)",
-      "description": "The Folders – Unlimited Folders to Organize Media Library Folder, Pages, Posts, File Manager plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'first_name, description' parameter in all versions up to, and including, 3.3.1 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires a privileged user (Administrator, Editor, or Author) to independently perform the plugin's Replace Media action on an attachment whose URL appears in the attacker's stored profile payload, and the replacement filename must match the original URL's exact byte length to keep the inner serialization length prefix valid. Successful exploitation additionally requires an action by an author — the attacker cannot trigger the vulnerability on their own."
-    },
-    {
-      "id": "CVE-2026-151673",
-      "published": "2026-12-23T05:19:56.380",
-      "severity": "MEDIUM (5.4)",
-      "description": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'event_name' parameter in all versions up to, and including, 7.10.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the plugin's anonymous event submission feature to be enabled and a Guest Default User to be configured, as the nonce is publicly readable from the [event_form] shortcode page and the Guest Default User holds the necessary edit_events and upload_event_images capabilities."
-    },
-    {
-      "id": "CVE-2026-151675",
-      "published": "2026-12-23T05:19:56.650",
-      "severity": "MEDIUM (5.4)",
-      "description": "The ProfilePress – Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'review' parameter in all versions up to, and including, 4.18.2 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected payload is inert on the public course review listing (output is passed through esc_html()) but fires on the wp-admin Comments screen, where WordPress's comment_text filter re-parses the whitespace-prefixed anchor tag via wp_kses_post() and the wp-lists.js deletion handler evaluates the crafted data-wp-lists attribute value. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own."
-    },
-    {
-      "id": "CVE-2026-151684",
-      "published": "2026-12-23T05:19:56.863",
-      "severity": "MEDIUM (6.4)",
-      "description": "The eCommerce Product Catalog plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'args' parameter in all versions up to, and including, 3.7.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with author-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload survives post save because wp_kses_post permits &lt;div&gt; elements with data-* attributes, and the plugin's own footer script automatically fires the exploit against every page visitor on load by POSTing stored data-args values to the unauthenticated AJAX endpoint and assigning the unescaped response to outerHTML."
-    },
-    {
-      "id": "CVE-2026-151979",
-      "published": "2026-12-23T05:19:57.080",
-      "severity": "MEDIUM (6.4)",
-      "description": "The WP Photo Album Plus plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'wppa-user-name' parameter in all versions up to, and including, 9.3.09.001 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above, to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires that the site administrator has enabled front-end user uploads on a publicly accessible album, a condition under which any authenticated Subscriber can obtain the requisite wppa-check nonce from the public-facing shortcode page and submit the crafted photo name."
-    },
-    {
-      "id": "CVE-2026-151988",
-      "published": "2026-12-23T05:19:57.290",
-      "severity": "HIGH (7.5)",
-      "description": "The Essential Addons for Elementor – Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-based SQL Injection via the 'args' parameter in all versions up to, and including, 6.8.12 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce verification gate is rendered ineffective because the plugin publicly dispenses a valid nonce to unauthenticated visitors via its own wp_ajax_nopriv_eael_get_token endpoint and localizes it on every Elementor-built page, meaning no credentials or prior access are required to satisfy the nonce check."
-    },
-    {
-      "id": "CVE-2026-152849",
-      "published": "2026-12-23T05:19:57.493",
-      "severity": "MEDIUM (6.1)",
-      "description": "The Sunshine Photo Cart – Client Photo Gallery & Photo Proofing for Photographers plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'sunshine_stripe_log_payment' AJAX Action in versions up to, and including, 3.8.3. This is due to insufficient input sanitization and output escaping in the log_payment() function — the handler is registered for unauthenticated users, protected only by the 'sunshine_stripe' nonce which is publicly emitted on the checkout page to every visitor, and the unsanitized error message is stored via wp_insert_comment() and later rendered through wp_kses_post() which permits an <a class=\"thickbox\"> element whose entity-encoded title ThickBox decodes and injects as HTML. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation additionally requires an action by an administrator — the attacker cannot trigger the vulnerability on their own."
-    },
-    {
-      "id": "CVE-2026-154303",
-      "published": "2026-12-23T05:19:57.727",
+      "id": "CVE-2026-152496",
+      "published": "2026-12-23T13:18:16.917",
       "severity": "MEDIUM (6.5)",
-      "description": "The GEO Plugin by Squirrly SEO plugin for WordPress is vulnerable to authorization bypass in all versions up to, and including, 14.2.17 This is due to the plugin not properly verifying that a user is authorized to perform an action. This makes it possible for authenticated attackers, with contributor-level access and above, to delete the _sq_keywords and sq_keyword post meta from any post on the site, including posts authored by administrators and editors, resulting in SEO keyword data loss and content tampering on other users' posts."
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP ManageNinja LLC FluentCommunity fluent-community allows Stored XSS.This issue affects FluentCommunity: from n/a before 2.19.0."
     },
     {
-      "id": "CVE-2026-154319",
-      "published": "2026-12-23T05:19:57.960",
-      "severity": "MEDIUM (4.9)",
-      "description": "The URL Shortify – Simple and Easy URL Shortener plugin for WordPress is vulnerable to generic SQL Injection via the 'group_id' parameter in all versions up to, and including, 2.8.1 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for authenticated attackers, with administrator-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. When group_id is supplied as an array, the absint() normalization branch is bypassed entirely and the remaining sanitize_text_field() call does not strip SQL metacharacters, allowing the unsanitized value to be interpolated directly into the WHERE clause."
+      "id": "CVE-2026-152505",
+      "published": "2026-12-23T13:18:17.123",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in grooni Groovy Menu groovy-menu-free allows Reflected XSS.This issue affects Groovy Menu: from n/a before 1.4.11."
     },
     {
-      "id": "CVE-2026-155436",
-      "published": "2026-12-23T05:19:58.483",
-      "severity": "N/A",
-      "description": "Allocation of Resources Without Limits or Throttling vulnerability in turnhub expression allows an attacker who controls expression text to exhaust the BEAM atom table and stop the node.\n\nExpression.V2.Callbacks.implements/3 in lib/expression/v2/callbacks.ex converts each function name of an evaluated expression to an atom with String.to_atom/1, once as written and once with a _vargs suffix. The conversion runs before the check that the callback module exports the function. An unknown name returns the text <name> is not implemented., but both atoms stay in the atom table, which is never garbage collected. Each distinct function name in an expression passed to Expression.V2.eval/2, Expression.V2.eval_block/2, or Expression.V2.eval_as_string/2 thus adds two permanent atoms. Expression.evaluate/3 uses String.to_existing_atom/1 and is not affected.\n\nThis issue affects expression: from 2.17.0 before 2.49.2."
+      "id": "CVE-2026-152508",
+      "published": "2026-12-23T13:18:17.313",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ashan Perera EventON eventon-lite allows Stored XSS.This issue affects EventON: from n/a before 2.6.2."
     },
     {
-      "id": "CVE-2026-158144",
-      "published": "2026-12-23T05:19:58.743",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was determined in Ever Co LTD Traduora up to 0.26.0. Affected is the function forgotPassword of the file api/src/controllers/auth.controller.ts of the component Forgot Password Endpoint. Executing a manipulation of the argument email can lead to observable response discrepancy. The attack may be launched remotely. Upgrading to version 0.27.0 is able to address this issue. This patch is called 4d16e23ca051001a77e02addd9562ed361a5e85e. It is recommended to upgrade the affected component."
+      "id": "CVE-2026-152511",
+      "published": "2026-12-23T13:18:17.547",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Jeroen Peters Name Directory name-directory allows Stored XSS.This issue affects Name Directory: from n/a before 1.35.0."
     },
     {
-      "id": "CVE-2026-158145",
-      "published": "2026-12-23T05:19:59.060",
+      "id": "CVE-2026-152518",
+      "published": "2026-12-23T13:18:17.870",
+      "severity": "HIGH (8.8)",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in wpWax FormGent formgent allows Cross Site Request Forgery.This issue affects FormGent: from n/a before 1.12.7."
+    },
+    {
+      "id": "CVE-2026-152522",
+      "published": "2026-12-23T13:18:18.143",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Tomdever wpForo Forum wpforo allows Stored XSS.This issue affects wpForo Forum: from n/a before 3.2.7."
+    },
+    {
+      "id": "CVE-2026-152537",
+      "published": "2026-12-23T13:18:18.610",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in ConversLabs WPSubscription subscription allows Reflected XSS.This issue affects WPSubscription: from n/a before 2.6.4."
+    },
+    {
+      "id": "CVE-2026-155801",
+      "published": "2026-12-23T13:18:19.800",
+      "severity": "HIGH (7.8)",
+      "description": "A flaw was found in Emacs. When opening a spreadsheet in Simple Emacs Spreadsheet (SES) mode, non-standard cell names are processed without proper input validation. An attacker could trick a user into opening a specially crafted spreadsheet file, resulting in arbitrary code execution with the privileges of the victim user."
+    },
+    {
+      "id": "CVE-2026-158193",
+      "published": "2026-12-23T13:18:22.180",
+      "severity": "HIGH (7.1)",
+      "description": "Source review identified potential management-credential disclosure in Hawtio Operator. The controller can generate a Jolokia client certificate and copy its private key into the namespace of a tenant-created Hawtio resource. A tenant able to read that Secret may authenticate to services trusting the certificate. Legacy API versions may also allow a requester annotation to bypass a custom-host authorization check."
+    },
+    {
+      "id": "CVE-2026-158533",
+      "published": "2026-12-23T13:18:23.120",
       "severity": "CRITICAL (9.9)",
-      "description": "A vulnerability was identified in Panabit Smart Application Gateway TANGr7p10. Affected by this vulnerability is an unknown functionality of the file admin/cgi-bin/system/ajax_terminal. The manipulation of the argument cmd leads to os command injection. Remote exploitation of the attack is possible. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "description": "A vulnerability was identified in TOTOLINK N350RT 9.3.5u.6466_B20250825. This vulnerability affects the function setPasswordCfg of the file cstecgi.cgi. Such manipulation of the argument admpass leads to stack-based buffer overflow. The attack may be performed from remote. The exploit is publicly available and might be used."
     },
     {
-      "id": "CVE-2026-158146",
-      "published": "2026-12-23T05:19:59.443",
+      "id": "CVE-2026-158716",
+      "published": "2026-12-23T13:18:24.540",
+      "severity": "HIGH (8.8)",
+      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains an OS command injection vulnerability in /cgi-bin/webupg where the cmd parameter is passed to popen(). Unauthenticated attackers can send a POST with name=shell, key=twmode, and a forged Referer header to execute arbitrary commands as root."
+    },
+    {
+      "id": "CVE-2026-158750",
+      "published": "2026-12-23T13:18:25.130",
+      "severity": "MEDIUM (5.3)",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in BdThemes Ultimate Store Kit Elementor Addons ultimate-store-kit allows Code Injection.This issue affects Ultimate Store Kit Elementor Addons: from n/a before 4.1.6."
+    },
+    {
+      "id": "CVE-2026-158752",
+      "published": "2026-12-23T13:18:25.313",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cool Plugins AI Translation for Polylang automatic-translations-for-polylang allows Stored XSS.This issue affects AI Translation for Polylang: from n/a before 1.6.7."
+    },
+    {
+      "id": "CVE-2026-158753",
+      "published": "2026-12-23T13:18:25.503",
       "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in WayOS WS-9-A2 23.04.07V. Affected by this issue is some unknown functionality of the component jhttpd. The manipulation of the argument callback results in cross site scripting. The attack can be executed remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
+      "description": "Missing Authorization vulnerability in YITH YITH WooCommerce Gift Cards yith-woocommerce-gift-cards allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects YITH WooCommerce Gift Cards: from n/a before 4.40.0."
     },
     {
-      "id": "CVE-2026-158147",
-      "published": "2026-12-23T05:19:59.827",
-      "severity": "MEDIUM (6.5)",
-      "description": "A security vulnerability has been detected in WAYOS WS-9-A2 23.04.07. This vulnerability affects unknown code of the file upload.htm of the component jhttpd USB File Management. Such manipulation of the argument filename leads to path traversal. The attack may be performed from remote. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "id": "CVE-2026-158774",
+      "published": "2026-12-23T13:18:25.700",
+      "severity": "HIGH (8.8)",
+      "description": "D-Link DIR-819 firmware 1.06B05 through 1.06B06 contains a missing authentication vulnerability in the /start_telnet endpoint that allows unauthenticated attackers to enable telnet by removing the iptables rule blocking TCP port 23. Attackers who can reach the web interface can open the telnet service and log in with stock admin/admin credentials to obtain an interactive device shell."
     },
     {
-      "id": "CVE-2026-76567",
-      "published": "2026-12-23T05:20:00.620",
+      "id": "CVE-2026-158775",
+      "published": "2026-12-23T13:18:25.880",
+      "severity": "MEDIUM (5.4)",
+      "description": "Krayin CRM 2.0.0 before 2.2.8 contains a stored cross-site scripting vulnerability that allows authenticated users to inject scripts by creating tags with unfiltered HTML names. Attackers with tag and mail permissions can attach a tag containing an img onerror payload to an email, which mail/index.blade.php renders via v-html, executing JavaScript in administrators' sessions."
+    },
+    {
+      "id": "CVE-2026-158778",
+      "published": "2026-12-23T13:18:26.087",
       "severity": "MEDIUM (6.5)",
-      "description": "The Pods – Custom Content Types and Fields plugin for WordPress is vulnerable to blind SQL Injection via 'where' Shortcode Attribute in all versions up to, and including, 3.3.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for authenticated attackers, with contributor-level access and above, to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database."
+      "description": "A flaw was found in cockpit-ws, the web service component of the Cockpit web console. The queue of messages waiting to be delivered to a web console client has no size limit. An authenticated user can open a channel that produces continuous output and then stop reading the responses, causing the cockpit-ws process to allocate memory without bound until the system's memory is exhausted and processes are terminated by the operating system."
+    },
+    {
+      "id": "CVE-2026-158779",
+      "published": "2026-12-23T13:18:26.270",
+      "severity": "CRITICAL (9.8)",
+      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a default credentials vulnerability that allows unauthenticated remote attackers to gain administrative access through the web interface. Attackers can log in with the unchanged default admin:smartgateways credentials, which stay active after commissioning without enforced password changes, to take administrative control of the gateway."
+    },
+    {
+      "id": "CVE-2026-158780",
+      "published": "2026-12-23T13:18:26.457",
+      "severity": "MEDIUM (4.8)",
+      "description": "Smart Gateways Smart Meter Gateway firmware through 2026120201 contains a stored cross-site scripting vulnerability in the get_mqtt_settings endpoint's custom_MQTT_SERVER_input parameter. Authenticated attackers can save an HTML or JavaScript payload as the MQTT server value, which executes in browsers of users viewing the MQTT settings page."
+    },
+    {
+      "id": "CVE-2026-76065",
+      "published": "2026-12-23T13:18:26.820",
+      "severity": "MEDIUM (5.9)",
+      "description": "NASA CryptoLib 1.2.2 through 1.5.2 contains an improper null termination vulnerability in the KMC crypto service client that allows out-of-bounds stack reads. Attackers controlling the KMC encrypt response can supply a metadata entry of 256 bytes or longer to leave the strncpy buffer unterminated and crash the process."
     }
   ]
 }
