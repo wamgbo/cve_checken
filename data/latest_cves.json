@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-24T10:01:40.063872+00:00",
+  "updated_at": "2026-12-24T18:35:53.919265+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-158500",
-      "published": "2026-12-24T09:18:08.697",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in HT Plugins HT Contact Form 7 ht-contactform allows Code Injection.This issue affects HT Contact Form 7: from n/a before 2.11.4."
+      "id": "CVE-2026-159509",
+      "published": "2026-12-24T16:19:06.483",
+      "severity": "LOW (3.5)",
+      "description": "qm 0.1.2 before 0.1.15 contains an incorrect authorization vulnerability in isAdminContentRead() that fails to restrict agent-initiated admin reads of GET /v1/admin/scopes. When an org admin asks the agent to list scopes in a shared channel, listAdminScopes() leaks private direct-message previews as lastMessage, exposing them to non-admin channel members."
     },
     {
-      "id": "CVE-2026-158674",
-      "published": "2026-12-24T09:18:08.873",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Green Invoice Morning for WooCommerce wc-gateway-greeninvoice allows Code Injection.This issue affects Morning for WooCommerce: from n/a before 2.5.2."
+      "id": "CVE-2026-159510",
+      "published": "2026-12-24T16:19:06.710",
+      "severity": "HIGH (8.8)",
+      "description": "treg (tools-registry) 0.1.0 before 0.28.0 contains an argument injection vulnerability in run_tool_server() that allows authenticated org members to execute commands by bypassing catalog deny patterns. Attackers with tool-registration rights can send POST /run with subcommands like doppler run to an allow-listed CLI, launching arbitrary programs as the treg server user."
     },
     {
-      "id": "CVE-2026-158675",
-      "published": "2026-12-24T09:18:09.053",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in HTMega HT Builder – WordPress Theme Builder for Elementor ht-builder allows Code Injection.This issue affects HT Builder – WordPress Theme Builder for Elementor: from n/a before 1.3.6."
+      "id": "CVE-2026-159511",
+      "published": "2026-12-24T16:19:06.940",
+      "severity": "HIGH (7.1)",
+      "description": "Rebacklogs before 4.3.5 contains a missing authorization vulnerability in TicketsController, SprintsController, ProjectTicketStatusesController and ProjectTicketCategoriesController that allows authenticated non-members to access private projects by supplying record or project ids. Attackers can read private tickets, comments and history, list open sprints and backlog stories, and delete ticket statuses and categories."
     },
     {
-      "id": "CVE-2026-158677",
-      "published": "2026-12-24T09:18:09.223",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in CozyThemes Cozy Blocks cozy-addons allows Stored XSS.This issue affects Cozy Blocks: from n/a before 2.2.35."
+      "id": "CVE-2026-147464",
+      "published": "2026-12-24T17:18:01.983",
+      "severity": "MEDIUM (5.9)",
+      "description": "### Summary\n\nAn untrusted server can cause excessive memory and CPU use in a client streaming a `gzip` or `deflate` response, even when the application discards each decoded chunk.\n\n### Details\n\nHTTPX2 continued passing chunks to the decompressor after the compressed stream ended. The decompressor retained the trailing bytes in `unused_data` and copied the accumulated bytes each time another chunk arrived.\n\n### Impact\n\nMemory use grows with the trailing data. Across successive chunks, the total copying work can grow quadratically. Both synchronous and asynchronous clients are affected.\n\n### Patches\n\nUpgrade to `httpx2` 2.18.2 or later."
     },
     {
-      "id": "CVE-2026-158678",
-      "published": "2026-12-24T09:18:09.397",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Stiofan UsersWP &#8211; Social Login userswp-social-login allows Code Injection.This issue affects UsersWP &#8211; Social Login: from n/a before 1.5.12."
-    },
-    {
-      "id": "CVE-2026-158758",
-      "published": "2026-12-24T09:18:09.580",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in Asgaros Asgaros Forum asgaros-forum allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Asgaros Forum: from n/a before 3.6.2."
-    },
-    {
-      "id": "CVE-2026-158773",
-      "published": "2026-12-24T09:18:09.783",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in AtlasAiDev Text To Speech TTS Accessibility text-to-audio allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Text To Speech TTS Accessibility: from n/a before 2.4.5."
-    },
-    {
-      "id": "CVE-2026-158980",
-      "published": "2026-12-24T09:18:09.970",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in WP Sunshine Sunshine Photo Cart sunshine-photo-cart allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Sunshine Photo Cart: from n/a before 3.8.7."
-    },
-    {
-      "id": "CVE-2026-159024",
-      "published": "2026-12-24T09:18:10.167",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Premmerce Premmerce Product Filter for WooCommerce premmerce-woocommerce-product-filter allows Code Injection.This issue affects Premmerce Product Filter for WooCommerce: from n/a before 3.8.6."
-    },
-    {
-      "id": "CVE-2026-159103",
-      "published": "2026-12-24T09:18:10.350",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in pluginsware Advanced Classifieds & Directory Pro advanced-classifieds-and-directory-pro allows Code Injection.This issue affects Advanced Classifieds & Directory Pro: from n/a before 3.5.7."
-    },
-    {
-      "id": "CVE-2026-159112",
-      "published": "2026-12-24T09:18:10.543",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Mamunur Rashid Portfolio – WordPress Portfolio Plugin tlp-portfolio allows Stored XSS.This issue affects Portfolio – WordPress Portfolio Plugin: from n/a before 4.0.1."
-    },
-    {
-      "id": "CVE-2026-159200",
-      "published": "2026-12-24T09:18:10.760",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Mamunur Rashid Portfolio – WordPress Portfolio Plugin tlp-portfolio allows Code Injection.This issue affects Portfolio – WordPress Portfolio Plugin: from n/a before 4.0.1."
-    },
-    {
-      "id": "CVE-2026-159268",
-      "published": "2026-12-24T09:18:10.960",
+      "id": "CVE-2026-154865",
+      "published": "2026-12-24T17:18:03.343",
       "severity": "N/A",
-      "description": "Lookyloo is a web application for monitoring and analyzing web captures. In versions prior to 1.43.3, the investigator endpoints, including POST /tables/<table_name>/<value> (post_table), are accessible without authentication. When an unauthenticated user submits a request with a non-empty search[value] parameter to endpoints such as /tables/hostnameTable/<value>, the application performs an unbounded Redis index scan (zscan_iter without count or limit) to retrieve all capture UUIDs associated with the queried value. It then synchronously rebuilds the har2tree tree for each capture whose pickle is not yet cached, blocking the gunicorn sync worker for the duration of each rebuild.\n\nThe vulnerability is compounded by three factors: (1) the index scan has no pagination or limit, returning all UUIDs for the queried hostname, domain, TLD, IP, or URL; (2) tree rebuilds are performed synchronously in the request-handling worker via asyncio.run(_create_pickle()), with cost proportional to the number of uncached captures; (3) the Flask-Caching guard keys on request.path, so varying the <value> parameter always produces a cache miss. An unauthenticated attacker can identify high-capture-count hostnames through public pages and send concurrent requests to saturate the worker pool, causing denial of service. The impact is availability-only; no confidentiality or integrity loss occurs."
+      "description": "Sonatype Nexus Repository 3 versions 3.18.0 through 3.70.5 that use the OrientDB database contain an authorization bypass through a user-controlled key in the REST API. An authenticated user (an account that has supplied valid credentials; this includes the anonymous user if anonymous access is enabled and granted the required permission) can read metadata of components and assets in repositories they are not authorized to access. Versions 3.71.0 and later are not affected."
     },
     {
-      "id": "CVE-2026-159276",
-      "published": "2026-12-24T09:18:11.200",
-      "severity": "N/A",
-      "description": "Lookyloo's anonymous \"pull from another instance\" feature (website/web/__init__.py, __get_remote_capture) is intended to restrict outbound requests to a configured pull_allow_list of hostnames. The allow-list check can be bypassed in at least two ways, allowing an unauthenticated attacker to cause the Lookyloo web server to issue HTTP requests to arbitrary internal or loopback hosts that the allow-list was meant to block.\n\nFirst, the check compared urlsplit(root_url).hostname against the allow-list. Because urlsplit treats the text after the last '@' as the host while the underlying HTTP client (requests/urllib3) terminates the authority component at a backslash, a URL of the form http://INTERNAL:PORT\\@ALLOWED/ passes the hostname comparison but causes the actual HEAD/GET requests to be sent to INTERNAL:PORT. Second, the pull_capture_uuid parameter was used unsanitised to build URLs via urljoin; a value such as //INTERNAL:PORT/x is preserved as a network-path reference, so the status and export GET requests are directed to an attacker-chosen host and path regardless of the allow-listed domain.\n\nPreconditions: pull_allow_list is non-empty (the default configuration ships a placeholder entry); the attacker knows at least one allowed hostname; for the second variant the allowed host must respond to HEAD / with a success status. No authentication is required.\n\nSecurity impact: unauthenticated Server-Side Request Forgery from the Lookyloo server to internal and loopback addresses. GET redirects are followed, so an attacker-controlled server can redirect to arbitrary internal URLs. If the targeted internal service returns a Lookyloo-format export, it is imported as a new capture readable by the attacker. Error text and response timing can be used to probe whether internal ports are open, closed, or unresolvable."
+      "id": "CVE-2026-157059",
+      "published": "2026-12-24T17:18:03.597",
+      "severity": "MEDIUM (5.9)",
+      "description": "### Summary\n\nAn untrusted server can exhaust client resources when an application accepts the response charset and streams lines or server-sent events (SSE).\n\n### Details\n\nThe incremental UTF-7 decoder can retain input without emitting text. The `max_line_length` and `max_event_size` checks run on decoded text, so neither limit bounds the bytes retained by the decoder.\n\n### Impact\n\nA response can consume excessive memory and CPU before the line or event size check can reject it. HTTPX2 2.18.2 requires explicit opt-in for UTF-7 response decoding.\n\n### Patches\n\nUpgrade to `httpx2` 2.18.2 or later."
     },
     {
-      "id": "CVE-2026-159278",
-      "published": "2026-12-24T09:18:11.407",
-      "severity": "N/A",
-      "description": "PlaywrightCapture, a browser-based capture library used by Lookyloo, contains an improper access control vulnerability in its route interception logic. The library uses Playwright route handlers to block access to local files (file:// URLs) and local network resources during page capture. However, these route handlers were registered on individual pages via page.route() rather than on the browser context via page.context.route(). When a submitted HTML document opens a new window (e.g., via window.open()), the new window is a separate page that does not inherit the page-level route interception, allowing it to access local files such as /etc/passwd or configuration files containing credentials (e.g., config/generic.json with admin passwords in plain text). The captured content, including the file contents, is recorded in the HAR archive and made available for download by the submitting user via the export endpoint. This affects Lookyloo deployments that accept anonymous document submissions, as the vulnerability requires no authentication to exploit. The same bypass also allows new windows to reach web services on the internal network."
+      "id": "CVE-2026-158905",
+      "published": "2026-12-24T17:18:03.810",
+      "severity": "MEDIUM (4.8)",
+      "description": "A vulnerability was found in rsyslog package. When handling a received timestamp rsyslog doesn't limit the fractional seconds of the given timestamp, allowing a malicious actor to send a crafted log message with a overly long timestamp, leading an internal counter to overflow and resulting in one character chosen by the attacker to be included in the formatted timestamp. When rsyslog is running with `ommongodb` module load, a crafted message with a shorter number of digits may lead to a division-by-zero exception and cause the rsyslog process to crash."
     },
     {
-      "id": "CVE-2026-159301",
-      "published": "2026-12-24T09:18:11.527",
+      "id": "CVE-2026-158906",
+      "published": "2026-12-24T17:18:04.067",
       "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in WPFactory Helpdesk Support Ticket System for WooCommerce support-ticket-system-for-woocommerce allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Helpdesk Support Ticket System for WooCommerce: from n/a before 4.1.3."
+      "description": "A flaw was found in the imptcp module from the rsyslog package. The imptcp ignores the legacy `$AllowedSender` directive allowing peers that were unauthorized to send messages to the rsyslog server to connect to it and get its messages processed and stored, configuring an authorization by-pass."
     },
     {
-      "id": "CVE-2026-159302",
-      "published": "2026-12-24T09:18:11.700",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Stiofan BlockStrap Page Builder - Bootstrap Blocks blockstrap-page-builder-blocks allows Code Injection.This issue affects BlockStrap Page Builder - Bootstrap Blocks: from n/a before 0.1.68."
+      "id": "CVE-2026-158907",
+      "published": "2026-12-24T17:18:04.310",
+      "severity": "MEDIUM (5.9)",
+      "description": "A use-after-free flaw was discovered in the RainerScript code of rsyslog package. When rsyslog is loading its configuration it removes statements that have no effects, but if such statement was the first one on a given rule set a received message that leads to the removed rule set to be called can trigger a use-after-free leading the rsyslogd to crash."
     },
     {
-      "id": "CVE-2026-159304",
-      "published": "2026-12-24T09:18:11.877",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Xpro Xpro Elementor Addons xpro-elementor-addons allows Code Injection.This issue affects Xpro Elementor Addons: from n/a before 1.7.13."
+      "id": "CVE-2026-159269",
+      "published": "2026-12-24T17:18:05.483",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was identified in SepineTam mcp-for-stata up to 1.22.0. This affects the function _execute_windows/_execute_windows_with_monitors of the file src/stata_mcp/stata/stata_do/do.py of the component stata_do. Such manipulation of the argument dofile_path leads to os command injection. The attack can be executed remotely. The exploit is publicly available and might be used. Upgrading to version 1.23.0 is able to mitigate this issue. The name of the patch is ac3b6f6aff4192b70bc3e00914a3dcce47ba1825. It is advisable to upgrade the affected component."
     },
     {
-      "id": "CVE-2026-159306",
-      "published": "2026-12-24T09:18:12.050",
+      "id": "CVE-2026-159270",
+      "published": "2026-12-24T17:18:05.780",
+      "severity": "HIGH (7.3)",
+      "description": "A security flaw has been discovered in alldatacenter alldata up to 0.7.1. This vulnerability affects the function add/execute of the file JobInfoController.java of the component service-data-dts. Performing a manipulation of the argument glueType/glueSource results in os command injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. The vendor's founder & CTO closed the researcher's report as \"Not Planned\" without stating technical grounds."
+    },
+    {
+      "id": "CVE-2026-159271",
+      "published": "2026-12-24T17:18:06.073",
+      "severity": "HIGH (7.3)",
+      "description": "A weakness has been identified in the-book-group_admin edu_mall_java_api up to 20261211. This issue affects some unknown processing of the file edu-mall_orderField-sql-injection_EN.md. Executing a manipulation of the argument orderField can lead to sql injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks."
+    },
+    {
+      "id": "CVE-2026-159399",
+      "published": "2026-12-24T17:18:06.337",
       "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BerqWP BerqWP searchpro allows Stored XSS.This issue affects BerqWP: from n/a before 5.0.8."
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in RelyWP AI Text to Speech ai-text-to-speech allows Stored XSS.This issue affects AI Text to Speech: from n/a before 3.3.2."
     },
     {
-      "id": "CVE-2026-159308",
-      "published": "2026-12-24T09:18:12.223",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Etoile Web Design Incorporated Five Star Restaurant Reservations restaurant-reservations allows Code Injection.This issue affects Five Star Restaurant Reservations: from n/a before 2.11.0."
+      "id": "CVE-2026-159537",
+      "published": "2026-12-24T17:18:06.523",
+      "severity": "HIGH (8.1)",
+      "description": "Argo CD 2.8.0 before 3.4.15, 3.5.0 before 3.5.9 and 3.6.0 before 3.6.3 contains a stored cross-site scripting vulnerability because the web UI opens the Chart.yaml home URL without scheme validation. Attackers controlling an allowed Helm chart repository can set home to a javascript: URL, so clicking the chart link runs script calling the Argo CD API with the victim's permissions."
+    },
+    {
+      "id": "CVE-2026-159549",
+      "published": "2026-12-24T17:18:06.817",
+      "severity": "LOW (3.1)",
+      "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, mod_sftp's SCP download (send_data() in contrib/mod_sftp/scp.c) loops forever when the file being sent is truncated during the transfer: the read returns 0 at the new end of the file, the sent length never reaches the size taken when the transfer started, and each iteration resets the NoTransfer and Stalled timers. An authenticated SCP user who downloads a file that they (or another process) truncate during the transfer makes the session process spin without handling client packets until TimeoutIdle or TimeoutSession ends it (denial of service)."
+    },
+    {
+      "id": "CVE-2026-159272",
+      "published": "2026-12-24T18:19:06.060",
+      "severity": "HIGH (7.3)",
+      "description": "A security vulnerability has been detected in bensonarts GalleryCMS 2.0. Impacted is an unknown function of the file application/config/config.php of the component Session Authentication. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-159548",
+      "published": "2026-12-24T18:19:06.377",
+      "severity": "HIGH (8.8)",
+      "description": "A flaw was found in the OpenShift PTP Operator. When OLMv0 role aggregation is enabled, a user with namespace edit or admin can create or update PTP custom resources that the operator reconciles with elevated privileges. On affected OpenShift 4.12 through 4.15 streams, those resources can be acted on outside the intended administrative boundary."
+    },
+    {
+      "id": "CVE-2026-159550",
+      "published": "2026-12-24T18:19:06.553",
+      "severity": "MEDIUM (4.3)",
+      "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unbounded recursion occurs: a recursive directory listing (LIST -R or STAT -R) in mod_ls (modules/mod_ls.c, listdir()) that follows symlinks (with the -L option, or with ShowSymlinks off) recurses without bound into a symlink to one of the directory's own parents given by absolute path; is_safe_symlink() only rejects relative targets such as . or .., and the ListOptions maxdepth, maxdirs, and maxfiles limits are unlimited by default. A logged-in FTP user with such a symlink in a directory they can list (for example, one they created through SFTP or a shell) makes their session process overflow its stack or exhaust its memory (denial of service)."
+    },
+    {
+      "id": "CVE-2026-159551",
+      "published": "2026-12-24T18:19:06.730",
+      "severity": "MEDIUM (4.3)",
+      "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, pr_netio_write() (src/netio.c) loops without progress when it writes to a data stream after the transfer has been aborted: pr_netio_poll() reports the abort only once, the data stream case then skips the write because of XFER_ABORTED, and the remaining length never decreases. A logged-in FTP user (including an anonymous user, if anonymous logins are allowed) who sends ABOR during a NLST or LIST of a large directory makes their session process spin until TimeoutStalled (default 3600 seconds, never if 0) ends it; repeated sessions consume the server's CPU (denial of service)."
+    },
+    {
+      "id": "CVE-2026-159552",
+      "published": "2026-12-24T18:19:06.917",
+      "severity": "HIGH (7.5)",
+      "description": "In ProFTPD through 1.3.9g and 1.3.10rc1 through 1.3.10rc7, unauthenticated clients can cause a service outage related to a loop. mod_ban (contrib/mod_ban.c) does not detect that its ban list or ban event list (512 entries each) is full: ban_list_add() and ban_event_list_add() compare the scanned slot index with a starting index read before wrapping, which the wrapped index never takes again, so adding an entry to a full list loops until a session timer ends the session. ban_event_list_add() spins while holding the shared-memory write lock of the ban table, which blocks other sessions. With BanOnEvent rules such as MaxLoginAttemptsFromUser configured, an unauthenticated remote client can fill the event list (e.g. 512 failed logins as different users) and trigger the loop repeatedly (denial of service)."
     }
   ]
 }
