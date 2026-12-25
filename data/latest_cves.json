@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-25T01:12:15.799693+00:00",
+  "updated_at": "2026-12-25T18:37:03.271197+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-159577",
-      "published": "2026-12-24T21:18:08.470",
-      "severity": "HIGH (7.5)",
-      "description": "Argo CD from 0.4.0 before 3.1.0 contains an improper array index validation in getURLRegex in util/webhook, which indexes past the end of an empty string when a webhook push event's repository URL has no path. Unauthenticated attackers can send a single unsigned push event to /api/webhook, triggering an unrecovered panic in a webhook worker goroutine that crashes argocd-server."
-    },
-    {
-      "id": "CVE-2026-159578",
-      "published": "2026-12-24T21:18:08.650",
-      "severity": "MEDIUM (5.4)",
-      "description": "Argo CD from 2.2.0 before 2.13.0 exposes unauthenticated Go pprof endpoints under /debug/pprof/ on the application controller and API server metrics ports. Attackers with in-cluster network access can download CPU and heap profiles containing sensitive runtime data and trigger resource-consuming profiling."
-    },
-    {
-      "id": "CVE-2026-159579",
-      "published": "2026-12-24T21:18:08.827",
-      "severity": "HIGH (7.7)",
-      "description": "Argo CD 2.4.0 and later 2.x versions, 3.x before 3.3.19, 3.4.x before 3.4.13, 3.5.x before 3.5.7, and 3.6.0 pre-releases expose cluster credentials because the ApplicationSet cluster generator passes the kubectl.kubernetes.io/last-applied-configuration annotation of cluster Secrets to templates as a parameter. A user who can create or update ApplicationSets and read the generated Applications can copy this annotation into a field such as spec.info to obtain registered clusters' credentials."
-    },
-    {
-      "id": "CVE-2026-159580",
-      "published": "2026-12-24T21:18:09.010",
-      "severity": "HIGH (8.5)",
-      "description": "Argo CD from 2.8.0 before 2.10.0 fails to enforce the --allowed-scm-providers allowlist for Bitbucket Cloud and Azure DevOps pull request generators. Non-admin users who can manage ApplicationSets can point generators at attacker-controlled hosts with a tokenRef to leak secrets like argocd-secret and mint admin tokens."
-    },
-    {
-      "id": "CVE-2026-159581",
-      "published": "2026-12-24T21:18:09.197",
+      "id": "CVE-2026-158754",
+      "published": "2026-12-25T14:19:05.203",
       "severity": "MEDIUM (6.5)",
-      "description": "Argo CD from 1.3.0 before 2.6.13 and 2.7.0 before 2.7.8 adds every registered Helm repository to the Helm configuration when building chart dependencies, so a single broken repository entry breaks Helm dependency builds for all projects. A user who can register a Helm repository, including a project-scoped one, can add a duplicate-named repository or one whose index.yaml has a non-semver version, stopping other teams' Helm applications from generating manifests and syncing."
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate Post Kit ultimate-post-kit allows Stored XSS.This issue affects Ultimate Post Kit: from n/a before 4.6.9."
     },
     {
-      "id": "CVE-2026-159582",
-      "published": "2026-12-24T21:18:09.423",
-      "severity": "MEDIUM (4.3)",
-      "description": "Argo CD 1.8.0 before 2.5.0 contains an improper link resolution vulnerability in the repo-server, which reads parameter override files (.argocd-source.yaml and .argocd-source-<app-name>.yaml) without checking whether they are symlinks pointing outside the repository. An attacker with push access to a repository used by an Application can symlink an override file to a YAML file elsewhere on the repo-server, such as another repository's checkout, merging its values into the Application's parameters where they are visible to anyone who can view the Application."
+      "id": "CVE-2026-159712",
+      "published": "2026-12-25T14:19:05.570",
+      "severity": "MEDIUM (4.7)",
+      "description": "A vulnerability was identified in Starling Home Hub SHH-01 up to 2025.9.13. This vulnerability affects unknown code. Such manipulation leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. Upgrading to version 2025.9.14 is able to resolve this issue. Upgrading the affected component is advised."
     },
     {
-      "id": "CVE-2026-159291",
-      "published": "2026-12-24T22:19:05.733",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was determined in D-Link DIR-BE3602 1.04-20250721. This affects an unknown function of the file /uhttpd/uhttpd_ubus.so. This manipulation causes improper authentication. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized."
-    },
-    {
-      "id": "CVE-2026-159292",
-      "published": "2026-12-24T22:19:06.053",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was identified in D-Link DIR-BE3602 1.04-20250721. This impacts an unknown function of the component uhttpd. Such manipulation of the argument set_area leads to cross site scripting. The attack may be launched remotely. The exploit is publicly available and might be used."
-    },
-    {
-      "id": "CVE-2026-159293",
-      "published": "2026-12-24T22:19:06.317",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in D-Link DIR-BE3602 1.04-20250721. Affected is an unknown function of the component uhttpd Factory Handler. Performing a manipulation of the argument wifi_country results in cross site scripting. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks."
-    },
-    {
-      "id": "CVE-2026-159294",
-      "published": "2026-12-24T22:19:06.570",
-      "severity": "MEDIUM (4.3)",
-      "description": "A weakness has been identified in D-Link DIR-1260 up to 4.5.2. Affected by this vulnerability is the function main of the file blocked.cgi of the component SafeDNS Block Page. Executing a manipulation of the argument redirecturl can lead to cross site scripting. The attack can be executed remotely. The exploit has been made available to the public and could be used for attacks."
-    },
-    {
-      "id": "CVE-2026-152901",
-      "published": "2026-12-25T00:21:05.563",
-      "severity": "N/A",
-      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
-    },
-    {
-      "id": "CVE-2026-159295",
-      "published": "2026-12-25T00:21:05.680",
-      "severity": "HIGH (7.3)",
-      "description": "A security vulnerability has been detected in D-Link DIR-1260 up to 4.5.2. Affected by this issue is the function cpe_end_point of the file anweb. The manipulation of the argument Password leads to missing authentication. The attack is possible to be carried out remotely. The exploit has been disclosed publicly and may be used."
-    },
-    {
-      "id": "CVE-2026-159296",
-      "published": "2026-12-25T00:21:06.067",
-      "severity": "HIGH (7.5)",
-      "description": "A vulnerability was detected in Linksys MR7350 1.1.7.216943. This affects an unknown part of the file /etc/init.d/service_httpd/lighttpd-rainier-conf.lua of the component Web Server. The manipulation results in resource consumption. The attack may be performed from remote. The exploit is now public and may be used."
-    },
-    {
-      "id": "CVE-2026-159329",
-      "published": "2026-12-25T00:21:06.353",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was found in OSGeo GDAL up to 3.13.4. Affected is the function netCDFDataset::CloneVariableContent of the file frmts/netcdf/netcdfdataset.cpp of the component netCDF Driver. The manipulation results in stack-based buffer overflow. The attack needs to be approached locally. The exploit has been made public and could be used. Upgrading to version 3.14.0beta1 is able to address this issue. The patch is identified as cedf7f1cdad5e0ac1906d716154ffa8a95584c81. It is suggested to upgrade the affected component."
-    },
-    {
-      "id": "CVE-2026-159330",
-      "published": "2026-12-25T00:21:06.610",
+      "id": "CVE-2026-159721",
+      "published": "2026-12-25T14:19:05.933",
       "severity": "MEDIUM (6.5)",
-      "description": "A vulnerability was determined in sheredom json.h up to 079e22385c1b98cb0a9fc733c19e4023eaa4e2b8. Affected by this vulnerability is the function json_write_get_number_size json_write_number in the library json.h. This manipulation causes out-of-bounds write. It is possible to initiate the attack remotely. The exploit has been publicly disclosed and may be utilized. This product is using a rolling release to provide continious delivery. Therefore, no version details for affected nor updated releases are available. Patch name: 0abe273e11960d7b2c92904f071b0e16ee945917. It is recommended to apply a patch to fix this issue."
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cusmin Absolutely Glamorous Custom Admin ag-custom-admin allows Stored XSS.This issue affects Absolutely Glamorous Custom Admin: from n/a before 7.2.9."
     },
     {
-      "id": "CVE-2026-159331",
-      "published": "2026-12-25T00:21:06.880",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was identified in Securo-Finance Securo up to 0.19.0. Affected by this issue is some unknown functionality of the file backend/app/core/config.py of the component JWT Authentication. Such manipulation leads to use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. Upgrading to version 0.20.0 can resolve this issue. The name of the patch is 7e9ade1e97f8b6cf71143a61b3c0cf401e796f6d. It is recommended to upgrade the affected component."
+      "id": "CVE-2026-155565",
+      "published": "2026-12-25T15:17:58.073",
+      "severity": "MEDIUM (6.6)",
+      "description": "Interpretation Conflict vulnerability in TÜBİTAK BİLGEM Pardus Certificate Manager allows Malicious Root Certificate.\n\nThis issue affects Pardus Certificate Manager: from 1.0.3 before 1.0.4."
     },
     {
-      "id": "CVE-2026-159332",
-      "published": "2026-12-25T00:21:07.220",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in gastownhall beads up to 1.3.4. This affects the function ValidateSettingWrite of the file internal/workapi/workspaceconfig.go of the component BD Serve HTTP Settings Surface. Performing a manipulation results in cleartext storage of sensitive information. The attack can be initiated remotely. The exploit has been released to the public and may be used for attacks. Upgrading to version 1.4.0 is able to mitigate this issue. The patch is named bf949afb899dc2cab53f876c46b1bb75ccbd42dd. Upgrading the affected component is advised."
+      "id": "CVE-2026-157196",
+      "published": "2026-12-25T15:17:59.177",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobile.App wpappninja allows Stored XSS.This issue affects WPMobile.App: from n/a before 11.100."
     },
     {
-      "id": "CVE-2026-159333",
-      "published": "2026-12-25T00:21:07.487",
-      "severity": "MEDIUM (4.3)",
-      "description": "A weakness has been identified in BlueWave Labs Checkmate up to 4.3.0. This vulnerability affects the function createStatusPage/updateStatusPage of the file server/src/domain/status-pages/status-page.service.ts of the component StatusPageService. Executing a manipulation of the argument monitors can lead to incorrect authorization. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. This patch is called c23d7b52b1723cc8ea5782df541aa2ee32d4d87e. A patch should be applied to remediate this issue."
+      "id": "CVE-2026-160020",
+      "published": "2026-12-25T16:18:29.350",
+      "severity": "HIGH (8.2)",
+      "description": "ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows sandboxed processes to redirect git metadata by modifying unprotected .git paths. Attackers can write .git/commondir, overwrite a worktree .git pointer, or rename .git to plant core.fsmonitor settings, aliases, or hooks that execute on the host."
     },
     {
-      "id": "CVE-2026-159612",
-      "published": "2026-12-25T00:21:07.753",
-      "severity": "CRITICAL (9.6)",
-      "description": "An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cleartext rather than masked, which may result in unintended disclosure of backup database credentials."
+      "id": "CVE-2026-160021",
+      "published": "2026-12-25T16:18:29.533",
+      "severity": "HIGH (8.3)",
+      "description": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by matching jiraIssueId values globally. Attackers can connect a project to a Jira site they control, serve matching issue ids, and trigger POST /jira-sync/:projectId/sync to move victim tasks and read their descriptions and comments."
     },
     {
-      "id": "CVE-2026-159651",
-      "published": "2026-12-25T00:21:07.937",
-      "severity": "HIGH (7.0)",
-      "description": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linux desktop distribution. A mitigating factor is that exploitation generally requires local access, and the content that matches the specific hash may realistically only be known by the backdoor's author. 2.3-53.1 is a fixed version."
+      "id": "CVE-2026-160022",
+      "published": "2026-12-25T16:18:29.710",
+      "severity": "HIGH (7.6)",
+      "description": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello integrations by supplying their own organizationId. Attackers who know a victim's project or workspace UUID can append the organizationId query parameter to use stored credentials, import projects, change sync settings, or delete integrations."
+    },
+    {
+      "id": "CVE-2026-160023",
+      "published": "2026-12-25T16:18:29.883",
+      "severity": "HIGH (8.8)",
+      "description": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and file:// origins. Malicious web pages can send null-origin requests from sandboxed frames, read the ACN instance id from /health, and invoke the runBash operation via /rpc to execute commands as the user."
+    },
+    {
+      "id": "CVE-2026-160024",
+      "published": "2026-12-25T16:18:30.057",
+      "severity": "HIGH (8.8)",
+      "description": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon."
+    },
+    {
+      "id": "CVE-2026-160025",
+      "published": "2026-12-25T16:18:30.233",
+      "severity": "HIGH (8.8)",
+      "description": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly known x-api-key shipped in config.ini. Attackers with code execution in a hosted application container can send the key to backup, compose-apps, scheduled-tasks and ports routes to deploy applications and alter host configuration."
+    },
+    {
+      "id": "CVE-2026-160026",
+      "published": "2026-12-25T16:18:30.403",
+      "severity": "MEDIUM (5.9)",
+      "description": "IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV that allows authenticated users to modify other tenants' rule chains by supplying their RuleId. Attackers can POST attacker-supplied XML and flows to /api/Rules/SaveDiagram to deactivate existing flows and replace another tenant's rule chain with attacker-defined logic."
+    },
+    {
+      "id": "CVE-2026-160027",
+      "published": "2026-12-25T16:18:30.593",
+      "severity": "MEDIUM (6.5)",
+      "description": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting caller-supplied primary key lists. Authenticated users with scoped delete permissions can send sequential ids to ticket, SSH host, SSH snippet, or dbconsole connection delete endpoints to delete other users' records."
+    },
+    {
+      "id": "CVE-2026-160028",
+      "published": "2026-12-25T16:18:30.787",
+      "severity": "MEDIUM (6.8)",
+      "description": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and endpoint bounds checks. Physically present attackers can attach a USB device with 17 interfaces or endpoints to overwrite struct usb_device fields, causing code execution on 32-bit targets or crashes on 64-bit targets."
+    },
+    {
+      "id": "CVE-2026-160029",
+      "published": "2026-12-25T16:18:30.967",
+      "severity": "MEDIUM (5.3)",
+      "description": "Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive information tokenizer that allows unauthenticated attackers to bypass detect_sensitive_info rules. Attackers can submit about 4 KB of separator characters to exhaust the WebAssembly stack, causing evaluate_sensitive_info_locally() to return no result and letting sensitive data pass undenied."
+    },
+    {
+      "id": "CVE-2026-160030",
+      "published": "2026-12-25T16:18:31.137",
+      "severity": "MEDIUM (5.3)",
+      "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controlling preceding text with percent-escapes or leading dots can shift redaction spans, leaving card numbers or other sensitive data in logs or AI provider inputs."
+    },
+    {
+      "id": "CVE-2026-160031",
+      "published": "2026-12-25T16:18:31.310",
+      "severity": "MEDIUM (6.5)",
+      "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive information tokenizer that recurses once per separator-only token. Remote unauthenticated attackers can submit long runs of separator characters in SensitiveInfo-covered fields to exhaust the WebAssembly stack, aborting request handling and causing Redact() calls to fail."
+    },
+    {
+      "id": "CVE-2026-159724",
+      "published": "2026-12-25T18:18:58.790",
+      "severity": "MEDIUM (6.5)",
+      "description": "Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Groundhogg: from n/a before 4.14.4."
+    },
+    {
+      "id": "CVE-2026-159726",
+      "published": "2026-12-25T18:18:58.970",
+      "severity": "MEDIUM (5.3)",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This issue affects Groundhogg: from n/a before 4.14.4."
+    },
+    {
+      "id": "CVE-2026-160039",
+      "published": "2026-12-25T18:18:59.153",
+      "severity": "HIGH (8.8)",
+      "description": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL."
     }
   ]
 }
