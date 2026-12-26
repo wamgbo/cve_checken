@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-26T01:00:55.599641+00:00",
+  "updated_at": "2026-12-26T09:39:41.273594+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-132812",
-      "published": "2026-12-25T20:18:17.617",
-      "severity": "LOW (3.1)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handling of received CRLs can prevent a revoked peer's certificate from being rejected."
-    },
-    {
-      "id": "CVE-2026-132813",
-      "published": "2026-12-25T20:18:17.813",
-      "severity": "HIGH (7.5)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash."
-    },
-    {
-      "id": "CVE-2026-132815",
-      "published": "2026-12-25T20:18:17.973",
-      "severity": "MEDIUM (6.5)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery (SSRF) or a denial of service."
-    },
-    {
-      "id": "CVE-2026-132816",
-      "published": "2026-12-25T20:18:18.140",
-      "severity": "MEDIUM (5.3)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial message can result in resource exhaustion due to the unlimited creation of IKE SA objects."
-    },
-    {
-      "id": "CVE-2026-132817",
-      "published": "2026-12-25T20:18:18.300",
-      "severity": "HIGH (7.5)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash."
-    },
-    {
-      "id": "CVE-2026-132818",
-      "published": "2026-12-25T20:18:18.467",
-      "severity": "MEDIUM (5.3)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA public keys can result in a denial of service."
-    },
-    {
-      "id": "CVE-2026-132819",
-      "published": "2026-12-25T20:18:18.623",
-      "severity": "MEDIUM (5.3)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities can result in a deadlock or potential state manipulation."
-    },
-    {
-      "id": "CVE-2026-132820",
-      "published": "2026-12-25T20:18:18.783",
-      "severity": "HIGH (8.2)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass."
-    },
-    {
-      "id": "CVE-2026-132821",
-      "published": "2026-12-25T20:18:18.943",
-      "severity": "MEDIUM (6.5)",
-      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL messages can result in a crash on a responder or redirection of a client."
-    },
-    {
-      "id": "CVE-2026-108172",
-      "published": "2026-12-25T23:18:12.170",
-      "severity": "CRITICAL (9.6)",
-      "description": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands."
-    },
-    {
-      "id": "CVE-2026-111426",
-      "published": "2026-12-25T23:18:13.343",
-      "severity": "LOW (3.1)",
-      "description": "In KDE Connect before 26.0.3, malformed packets can flood the D-Bus and freeze the desktop. KDE Connect would emit a D-Bus signal every time a malformed packet was received, e.g., by an attacker on the local network sending bad packets repeatedly, causing a flood of D-Bus events and making KDE Connect slow and unresponsive. When using the Plasma desktop and the KDE Connect plasmoid, this would affect the desktop as well."
-    },
-    {
-      "id": "CVE-2026-111431",
-      "published": "2026-12-25T23:18:13.510",
-      "severity": "MEDIUM (6.5)",
-      "description": "In KDE Connect before 1.37.0 on Android, malformed packets can crash the app, causing a denial of service. It is possible to crash KDE Connect Android by sending a packet that contains a deeply nested JSON document via the local network. After Android restarts KDE Connect, the attack can be repeated, causing a denial of service."
-    },
-    {
-      "id": "CVE-2026-131961",
-      "published": "2026-12-25T23:18:13.683",
-      "severity": "LOW (2.5)",
-      "description": "In KDE Ark before 26.08.3, a crafted archive can write files outside the extraction directory. Ark passes archive entry names as arguments to command-line archive utilities. With several plugins, a crafted entry name can be interpreted as an output-directory option by the utility, overriding the destination selected by Ark during extraction. Extracting a malicious archive with the affected plugins can write arbitrary files to directories writable by the user running Ark, outside the selected extraction directory."
-    },
-    {
-      "id": "CVE-2026-144715",
-      "published": "2026-12-25T23:18:13.850",
-      "severity": "HIGH (8.0)",
-      "description": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it)."
-    },
-    {
-      "id": "CVE-2026-110355",
-      "published": "2026-12-26T00:18:26.963",
+      "id": "CVE-2026-71197",
+      "published": "2026-12-26T06:17:27.143",
       "severity": "N/A",
-      "description": "In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available."
+      "description": "In OpenStack Glance before 32.0.1, the web-download URI validator does not resolve hostnames before checking them against the host deny list. An attacker can bypass disallowed_hosts entries by using an attacker-controlled domain whose DNS record points to a blocked IP address (e.g., 169.254.169.254). Additionally, validation occurs at API request time whereas the actual fetch happens later in the async import worker, creating a TOCTOU window that allows DNS rebinding. An attacker can flip the DNS record between validation and fetch so that the request-time check sees a benign target whereas the worker fetches from an internal host. Deployments with the web-download import method enabled are affected."
     },
     {
-      "id": "CVE-2026-112890",
-      "published": "2026-12-26T00:18:27.103",
-      "severity": "N/A",
-      "description": "InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection."
+      "id": "CVE-2026-159731",
+      "published": "2026-12-26T07:17:19.557",
+      "severity": "MEDIUM (4.3)",
+      "description": "Missing Authorization vulnerability in Designinvento DirectoryPress directorypress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects DirectoryPress: from n/a before 3.7.2."
     },
     {
-      "id": "CVE-2026-124454",
-      "published": "2026-12-26T00:18:27.240",
-      "severity": "HIGH (8.1)",
-      "description": "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free."
+      "id": "CVE-2026-159736",
+      "published": "2026-12-26T07:17:21.370",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Designinvento DirectoryPress directorypress allows Stored XSS.This issue affects DirectoryPress: from n/a before 3.7.2."
     },
     {
-      "id": "CVE-2026-150061",
-      "published": "2026-12-26T00:18:27.417",
-      "severity": "CRITICAL (9.1)",
-      "description": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the remote execution of any command on the system with administrator privileges."
+      "id": "CVE-2026-159738",
+      "published": "2026-12-26T07:17:21.720",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Speedo Team Members wps-team allows Stored XSS.This issue affects Team Members: from n/a before 5.0.0."
     },
     {
-      "id": "CVE-2026-150062",
-      "published": "2026-12-26T00:18:27.600",
-      "severity": "CRITICAL (9.8)",
-      "description": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system."
-    },
-    {
-      "id": "CVE-2026-90649",
-      "published": "2026-12-26T00:18:28.013",
+      "id": "CVE-2026-152544",
+      "published": "2026-12-26T08:17:20.327",
       "severity": "MEDIUM (5.3)",
-      "description": "YoSmart Raedius 2.0.6 through 2.2.x before 2.2.5.4 mishandles authorization for the \"GET /api/project/{projectId}/plan\" endpoint. An unauthenticated remote attacker can combine reusable OAuth client credentials exposed in the public Raedius SPA with predictable or enumerable project identifiers to obtain a service bearer token and retrieve subscription metadata belonging to another tenant. The endpoint does not verify that the requesting principal is a member of, or otherwise authorized to access, the requested project. The exposed data may include project identifiers and codes, subscription plan type, licensed device allowance, annual fee, issue date, expiration date, and service end date. The demonstrated vulnerability is read-only and affects confidentiality; no integrity or availability impact was established."
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Takashi Kitajima Snow Monkey Forms snow-monkey-forms allows Code Injection.This issue affects Snow Monkey Forms: from n/a before 13.0.5."
+    },
+    {
+      "id": "CVE-2026-158477",
+      "published": "2026-12-26T08:17:21.567",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in yalla ya! Simple Payment simple-payment allows Stored XSS.This issue affects Simple Payment: from n/a before 2.5.25."
+    },
+    {
+      "id": "CVE-2026-158759",
+      "published": "2026-12-26T08:17:21.750",
+      "severity": "HIGH (8.8)",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Cross Site Request Forgery.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.25."
+    },
+    {
+      "id": "CVE-2026-158763",
+      "published": "2026-12-26T08:17:21.937",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Stored XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.25."
+    },
+    {
+      "id": "CVE-2026-158764",
+      "published": "2026-12-26T08:17:22.120",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in e4jvikwp VikBooking Hotel Booking Engine & PMS vikbooking allows Reflected XSS.This issue affects VikBooking Hotel Booking Engine & PMS: from n/a before 1.8.25."
+    },
+    {
+      "id": "CVE-2026-158770",
+      "published": "2026-12-26T08:17:22.293",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Codepeople Appointment Hour Booking appointment-hour-booking allows Stored XSS.This issue affects Appointment Hour Booking: from n/a before 1.6.19."
+    },
+    {
+      "id": "CVE-2026-158771",
+      "published": "2026-12-26T08:17:22.470",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Shahin Kalantar Black Widgets For Elementor black-widgets allows Stored XSS.This issue affects Black Widgets For Elementor: from n/a before 2.0.1."
+    },
+    {
+      "id": "CVE-2026-159401",
+      "published": "2026-12-26T08:17:22.650",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Shahin Kalantar Black Widgets For Elementor black-widgets allows Stored XSS.This issue affects Black Widgets For Elementor: from n/a before 2.0.1."
+    },
+    {
+      "id": "CVE-2026-159404",
+      "published": "2026-12-26T08:17:22.830",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Wp Directory Kit WP Directory Kit wpdirectorykit allows Stored XSS.This issue affects WP Directory Kit: from n/a before 1.6.12."
+    },
+    {
+      "id": "CVE-2026-159680",
+      "published": "2026-12-26T08:17:23.020",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Hametuha Gianism gianism allows Stored XSS.This issue affects Gianism: from n/a before 6.0.4."
+    },
+    {
+      "id": "CVE-2026-159685",
+      "published": "2026-12-26T08:17:23.200",
+      "severity": "MEDIUM (5.3)",
+      "description": "Missing Authorization vulnerability in Aguila Technologies WP Customer Area customer-area allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WP Customer Area: from n/a before 8.5.1."
+    },
+    {
+      "id": "CVE-2026-159732",
+      "published": "2026-12-26T08:17:23.390",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion') vulnerability in Designinvento DirectoryPress directorypress allows PHP Local File Inclusion.This issue affects DirectoryPress: from n/a before 3.7.2."
+    },
+    {
+      "id": "CVE-2026-159737",
+      "published": "2026-12-26T08:17:23.577",
+      "severity": "MEDIUM (4.3)",
+      "description": "Missing Authorization vulnerability in Designinvento DirectoryPress directorypress allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects DirectoryPress: from n/a before 3.7.2."
+    },
+    {
+      "id": "CVE-2026-159740",
+      "published": "2026-12-26T08:17:23.757",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HashThemes Hash Form hash-form allows Stored XSS.This issue affects Hash Form: from n/a before 1.5.4."
+    },
+    {
+      "id": "CVE-2026-159741",
+      "published": "2026-12-26T08:17:23.930",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HashThemes Super Product Filter super-product-filter allows Stored XSS.This issue affects Super Product Filter: from n/a before 2.1.4."
+    },
+    {
+      "id": "CVE-2026-159023",
+      "published": "2026-12-26T09:17:19.173",
+      "severity": "HIGH (8.8)",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Xfinitysoft Order Limit for WooCommerce wc-order-limit-lite allows Cross Site Request Forgery.This issue affects Order Limit for WooCommerce: from n/a before 4.0.2."
     }
   ]
 }
