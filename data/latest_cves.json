@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-25T18:37:03.271197+00:00",
+  "updated_at": "2026-12-26T01:00:55.599641+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-158754",
-      "published": "2026-12-25T14:19:05.203",
+      "id": "CVE-2026-132812",
+      "published": "2026-12-25T20:18:17.617",
+      "severity": "LOW (3.1)",
+      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handling of received CRLs can prevent a revoked peer's certificate from being rejected."
+    },
+    {
+      "id": "CVE-2026-132813",
+      "published": "2026-12-25T20:18:17.813",
+      "severity": "HIGH (7.5)",
+      "description": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash."
+    },
+    {
+      "id": "CVE-2026-132815",
+      "published": "2026-12-25T20:18:17.973",
       "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in BdThemes Ultimate Post Kit ultimate-post-kit allows Stored XSS.This issue affects Ultimate Post Kit: from n/a before 4.6.9."
+      "description": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery (SSRF) or a denial of service."
     },
     {
-      "id": "CVE-2026-159712",
-      "published": "2026-12-25T14:19:05.570",
-      "severity": "MEDIUM (4.7)",
-      "description": "A vulnerability was identified in Starling Home Hub SHH-01 up to 2025.9.13. This vulnerability affects unknown code. Such manipulation leads to os command injection. The attack may be performed from remote. The exploit is publicly available and might be used. Upgrading to version 2025.9.14 is able to resolve this issue. Upgrading the affected component is advised."
+      "id": "CVE-2026-132816",
+      "published": "2026-12-25T20:18:18.140",
+      "severity": "MEDIUM (5.3)",
+      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial message can result in resource exhaustion due to the unlimited creation of IKE SA objects."
     },
     {
-      "id": "CVE-2026-159721",
-      "published": "2026-12-25T14:19:05.933",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Cusmin Absolutely Glamorous Custom Admin ag-custom-admin allows Stored XSS.This issue affects Absolutely Glamorous Custom Admin: from n/a before 7.2.9."
+      "id": "CVE-2026-132817",
+      "published": "2026-12-25T20:18:18.300",
+      "severity": "HIGH (7.5)",
+      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash."
     },
     {
-      "id": "CVE-2026-155565",
-      "published": "2026-12-25T15:17:58.073",
-      "severity": "MEDIUM (6.6)",
-      "description": "Interpretation Conflict vulnerability in TÜBİTAK BİLGEM Pardus Certificate Manager allows Malicious Root Certificate.\n\nThis issue affects Pardus Certificate Manager: from 1.0.3 before 1.0.4."
+      "id": "CVE-2026-132818",
+      "published": "2026-12-25T20:18:18.467",
+      "severity": "MEDIUM (5.3)",
+      "description": "In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA public keys can result in a denial of service."
     },
     {
-      "id": "CVE-2026-157196",
-      "published": "2026-12-25T15:17:59.177",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobile.App wpappninja allows Stored XSS.This issue affects WPMobile.App: from n/a before 11.100."
+      "id": "CVE-2026-132819",
+      "published": "2026-12-25T20:18:18.623",
+      "severity": "MEDIUM (5.3)",
+      "description": "In strongSwan before 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities can result in a deadlock or potential state manipulation."
     },
     {
-      "id": "CVE-2026-160020",
-      "published": "2026-12-25T16:18:29.350",
+      "id": "CVE-2026-132820",
+      "published": "2026-12-25T20:18:18.783",
       "severity": "HIGH (8.2)",
-      "description": "ai-jail 3.8.0 before 3.10.2 contains a protection mechanism failure in --protect-git-metadata that allows sandboxed processes to redirect git metadata by modifying unprotected .git paths. Attackers can write .git/commondir, overwrite a worktree .git pointer, or rename .git to plant core.fsmonitor settings, aliases, or hooks that execute on the host."
+      "description": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass."
     },
     {
-      "id": "CVE-2026-160021",
-      "published": "2026-12-25T16:18:29.533",
-      "severity": "HIGH (8.3)",
-      "description": "Taskosaur before 0.1.4 contains an authorization bypass vulnerability in JiraSyncService that allows authenticated users to take over other tenants' tasks by matching jiraIssueId values globally. Attackers can connect a project to a Jira site they control, serve matching issue ids, and trigger POST /jira-sync/:projectId/sync to move victim tasks and read their descriptions and comments."
-    },
-    {
-      "id": "CVE-2026-160022",
-      "published": "2026-12-25T16:18:29.710",
-      "severity": "HIGH (7.6)",
-      "description": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello integrations by supplying their own organizationId. Attackers who know a victim's project or workspace UUID can append the organizationId query parameter to use stored credentials, import projects, change sync settings, or delete integrations."
-    },
-    {
-      "id": "CVE-2026-160023",
-      "published": "2026-12-25T16:18:29.883",
-      "severity": "HIGH (8.8)",
-      "description": "Magnitude CLI before 0.1.4 contains a permissive cross-domain policy vulnerability in isAllowedCorsOrigin() of the ACN local service that accepts null and file:// origins. Malicious web pages can send null-origin requests from sandboxed frames, read the ACN instance id from /health, and invoke the runBash operation via /rpc to execute commands as the user."
-    },
-    {
-      "id": "CVE-2026-160024",
-      "published": "2026-12-25T16:18:30.057",
-      "severity": "HIGH (8.8)",
-      "description": "Websoft9 before 2.4.7 contains a missing authentication vulnerability in the apphub control-plane API that skips API key checks for /integrations/, /apps/, /settings/ and /host-access/terminal/ws routes. Attackers with code execution in a hosted application container on the shared websoft9 Docker network can call POST /api/integrations/session to obtain Portainer, Gitea and Nginx Proxy Manager admin sessions, use the host terminal websocket, and control the host Docker daemon."
-    },
-    {
-      "id": "CVE-2026-160025",
-      "published": "2026-12-25T16:18:30.233",
-      "severity": "HIGH (8.8)",
-      "description": "Websoft9 before 2.4.7 contains a hard-coded credential vulnerability that allows attackers to authenticate to the apphub control-plane API using a publicly known x-api-key shipped in config.ini. Attackers with code execution in a hosted application container can send the key to backup, compose-apps, scheduled-tasks and ports routes to deploy applications and alter host configuration."
-    },
-    {
-      "id": "CVE-2026-160026",
-      "published": "2026-12-25T16:18:30.403",
-      "severity": "MEDIUM (5.9)",
-      "description": "IoTSharp through 3.6.1 contains an authorization bypass vulnerability in RulesController.SaveDiagram and SaveDiagramV that allows authenticated users to modify other tenants' rule chains by supplying their RuleId. Attackers can POST attacker-supplied XML and flows to /api/Rules/SaveDiagram to deactivate existing flows and replace another tenant's rule chain with attacker-defined logic."
-    },
-    {
-      "id": "CVE-2026-160027",
-      "published": "2026-12-25T16:18:30.593",
+      "id": "CVE-2026-132821",
+      "published": "2026-12-25T20:18:18.943",
       "severity": "MEDIUM (6.5)",
-      "description": "FastapiAdmin before 3.5.3 contains an authorization bypass vulnerability in CRUDBase.delete that omits the role data_scope condition when deleting caller-supplied primary key lists. Authenticated users with scoped delete permissions can send sequential ids to ticket, SSH host, SSH snippet, or dbconsole connection delete endpoints to delete other users' records."
+      "description": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL messages can result in a crash on a responder or redirection of a client."
     },
     {
-      "id": "CVE-2026-160028",
-      "published": "2026-12-25T16:18:30.787",
-      "severity": "MEDIUM (6.8)",
-      "description": "barebox before 2026.04.3 and 2026.05.0 before 2026.11.0 contains an out-of-bounds write vulnerability in usb_parse_config() caused by off-by-one interface and endpoint bounds checks. Physically present attackers can attach a USB device with 17 interfaces or endpoints to overwrite struct usb_device fields, causing code execution on 32-bit targets or crashes on 64-bit targets."
+      "id": "CVE-2026-108172",
+      "published": "2026-12-25T23:18:12.170",
+      "severity": "CRITICAL (9.6)",
+      "description": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS API could send malicious snapshots to run arbitrary system commands."
     },
     {
-      "id": "CVE-2026-160029",
-      "published": "2026-12-25T16:18:30.967",
-      "severity": "MEDIUM (5.3)",
-      "description": "Arcjet Python SDK before 1.1.0 contains an uncontrolled recursion vulnerability in its WebAssembly sensitive information tokenizer that allows unauthenticated attackers to bypass detect_sensitive_info rules. Attackers can submit about 4 KB of separator characters to exhaust the WebAssembly stack, causing evaluate_sensitive_info_locally() to return no result and letting sensitive data pass undenied."
+      "id": "CVE-2026-111426",
+      "published": "2026-12-25T23:18:13.343",
+      "severity": "LOW (3.1)",
+      "description": "In KDE Connect before 26.0.3, malformed packets can flood the D-Bus and freeze the desktop. KDE Connect would emit a D-Bus signal every time a malformed packet was received, e.g., by an attacker on the local network sending bad packets repeatedly, causing a flood of D-Bus events and making KDE Connect slow and unresponsive. When using the Plasma desktop and the KDE Connect plasmoid, this would affect the desktop as well."
     },
     {
-      "id": "CVE-2026-160030",
-      "published": "2026-12-25T16:18:31.137",
-      "severity": "MEDIUM (5.3)",
-      "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an incomplete redaction vulnerability in redact.Redact() that applies incorrect byte offsets from the redact.wasm engine to original text. Attackers controlling preceding text with percent-escapes or leading dots can shift redaction spans, leaving card numbers or other sensitive data in logs or AI provider inputs."
-    },
-    {
-      "id": "CVE-2026-160031",
-      "published": "2026-12-25T16:18:31.310",
+      "id": "CVE-2026-111431",
+      "published": "2026-12-25T23:18:13.510",
       "severity": "MEDIUM (6.5)",
-      "description": "Arcjet Go SDK before 1.0.0-rc.2 contains an uncontrolled recursion vulnerability in the bundled WebAssembly sensitive information tokenizer that recurses once per separator-only token. Remote unauthenticated attackers can submit long runs of separator characters in SensitiveInfo-covered fields to exhaust the WebAssembly stack, aborting request handling and causing Redact() calls to fail."
+      "description": "In KDE Connect before 1.37.0 on Android, malformed packets can crash the app, causing a denial of service. It is possible to crash KDE Connect Android by sending a packet that contains a deeply nested JSON document via the local network. After Android restarts KDE Connect, the attack can be repeated, causing a denial of service."
     },
     {
-      "id": "CVE-2026-159724",
-      "published": "2026-12-25T18:18:58.790",
-      "severity": "MEDIUM (6.5)",
-      "description": "Missing Authorization vulnerability in Groundhogg Groundhogg groundhogg allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Groundhogg: from n/a before 4.14.4."
+      "id": "CVE-2026-131961",
+      "published": "2026-12-25T23:18:13.683",
+      "severity": "LOW (2.5)",
+      "description": "In KDE Ark before 26.08.3, a crafted archive can write files outside the extraction directory. Ark passes archive entry names as arguments to command-line archive utilities. With several plugins, a crafted entry name can be interpreted as an output-directory option by the utility, overriding the destination selected by Ark during extraction. Extracting a malicious archive with the affected plugins can write arbitrary files to directories writable by the user running Ark, outside the selected extraction directory."
     },
     {
-      "id": "CVE-2026-159726",
-      "published": "2026-12-25T18:18:58.970",
+      "id": "CVE-2026-144715",
+      "published": "2026-12-25T23:18:13.850",
+      "severity": "HIGH (8.0)",
+      "description": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it)."
+    },
+    {
+      "id": "CVE-2026-110355",
+      "published": "2026-12-26T00:18:26.963",
+      "severity": "N/A",
+      "description": "In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available."
+    },
+    {
+      "id": "CVE-2026-112890",
+      "published": "2026-12-26T00:18:27.103",
+      "severity": "N/A",
+      "description": "InfoScale License Management Service (LMS) 9 before 9.2.0 allows OS command injection."
+    },
+    {
+      "id": "CVE-2026-124454",
+      "published": "2026-12-26T00:18:27.240",
+      "severity": "HIGH (8.1)",
+      "description": "KDE Okular before 26.08.2 allows JavaScript code execution via a crafted PDF document because of a use-after-free."
+    },
+    {
+      "id": "CVE-2026-150061",
+      "published": "2026-12-26T00:18:27.417",
+      "severity": "CRITICAL (9.1)",
+      "description": "Haivision (Aviwest) Streamhub before 4.4.9 allows remote command execution. Poor neutralization/sanitization of an input value allows an authenticated user to remotely execute a Linux command under specific circumstances when updating the Samba/FTP password. This allows for the remote execution of any command on the system with administrator privileges."
+    },
+    {
+      "id": "CVE-2026-150062",
+      "published": "2026-12-26T00:18:27.600",
+      "severity": "CRITICAL (9.8)",
+      "description": "Aviwest (Haivision) Streamhub before 4.0.0 allows authentication bypass . A hardcoded value can be used to forge a JWT, allowing for administrative access to Websocket resources on the Streamhub, exposing configuration data and the ability to affect the system."
+    },
+    {
+      "id": "CVE-2026-90649",
+      "published": "2026-12-26T00:18:28.013",
       "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Groundhogg Groundhogg groundhogg allows Code Injection.This issue affects Groundhogg: from n/a before 4.14.4."
-    },
-    {
-      "id": "CVE-2026-160039",
-      "published": "2026-12-25T18:18:59.153",
-      "severity": "HIGH (8.8)",
-      "description": "The HexaCluster pg_dbms_job extension 2.x before 2.2 for PostgreSQL executes jobs under an unintended identity because, for example, a RESET ROLE within a job can cause superuser execution of SQL."
+      "description": "YoSmart Raedius 2.0.6 through 2.2.x before 2.2.5.4 mishandles authorization for the \"GET /api/project/{projectId}/plan\" endpoint. An unauthenticated remote attacker can combine reusable OAuth client credentials exposed in the public Raedius SPA with predictable or enumerable project identifiers to obtain a service bearer token and retrieve subscription metadata belonging to another tenant. The endpoint does not verify that the requesting principal is a member of, or otherwise authorized to access, the requested project. The exposed data may include project identifiers and codes, subscription plan type, licensed device allowance, annual fee, issue date, expiration date, and service end date. The demonstrated vulnerability is read-only and affects confidentiality; no integrity or availability impact was established."
     }
   ]
 }
