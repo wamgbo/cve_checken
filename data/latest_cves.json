@@ -1,108 +1,126 @@
 {
-  "updated_at": "2026-12-26T21:37:32.192185+00:00",
-  "count": 17,
+  "updated_at": "2026-12-27T05:19:33.005078+00:00",
+  "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-156685",
-      "published": "2026-12-26T18:18:58.910",
+      "id": "CVE-2026-160138",
+      "published": "2026-12-27T02:18:49.167",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability was determined in Lightdash up to 3.518.2. This affects the function removeComments of the file packages/backend/src/utils/QueryBuilder/utils.ts of the component Query Builder. This manipulation causes inefficient regular expression complexity. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-160139",
+      "published": "2026-12-27T02:18:49.420",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability was identified in Chartbrew up to 6.0.2. This vulnerability affects the function applySqlVariables/processVariablesInString of the file server/sources/shared/sql/sql.variables.js of the component Variable Substitution. Such manipulation leads to inefficient regular expression complexity. The attack can be executed remotely. The name of the patch is 8b0784d68d25c9a8dd4ddd5f22f27eea3a2f092a. It is best practice to apply a patch to resolve this issue. The vendor confirms, that \"[he] replaced the affected regular expressions with a single-pass scanner and added regression tests to prevent this issue from recurring.\""
+    },
+    {
+      "id": "CVE-2026-160140",
+      "published": "2026-12-27T03:17:35.717",
+      "severity": "MEDIUM (4.3)",
+      "description": "A security flaw has been discovered in getredash Redash up to 26.9.0. This issue affects the function gen_query_hash of the file redash/utils/__init__.py. Performing a manipulation results in inefficient regular expression complexity. The attack is possible to be carried out remotely. The vendor confirms, that \"[he] will replace the regex with a linear scan in the next release and publish a GitHub advisory with the fixed version at that time.\""
+    },
+    {
+      "id": "CVE-2026-160141",
+      "published": "2026-12-27T03:17:39.323",
+      "severity": "LOW (3.7)",
+      "description": "A weakness has been identified in doramart DoraCMS up to 1.1.1. Impacted is an unknown function of the file routes/users.js. Executing a manipulation can lead to improper restriction of excessive authentication attempts. The attack may be performed from remote. A high complexity level is associated with this attack. The exploitability is considered difficult. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-159221",
+      "published": "2026-12-27T04:18:04.130",
       "severity": "N/A",
-      "description": "Joomla Extension - joomsky.com - Missing ownership check when saving resume sections in JS Jobs extension 1.0.0-1.5.9 - The resume save task stored and removed sections of the resume id submitted with the request without an ownership check for unauthenticated users. Unauthenticated users can change and delete resume data of other users. The issue is fixed in version 1.6.0."
+      "description": "DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD5 response to log into any active account stored with cleartext passwords. Only configurations allowing AUTH=CRAM-MD5 with auth=sql using cleartext passwords are vulnerable. (CRAM-MD5 has been deprecated for over a decade and cleartext passwords should never be used in production environments.)"
     },
     {
-      "id": "CVE-2026-156687",
-      "published": "2026-12-26T18:18:59.027",
+      "id": "CVE-2026-159222",
+      "published": "2026-12-27T04:18:04.343",
       "severity": "N/A",
-      "description": "Joomla Extension - joomsky.com - SQL injection in saved job searches in JS Jobs extension 1.0.0-1.5.9 - The duration, latitude, longitude and radius values of a saved job search were inserted into the job list query without sanitization. Registered users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0."
+      "description": "DBMail before 3.5.7 has an integer overflow that leads to an out-of-bounds write in memcpy, and a dbmail-imapd process crash."
     },
     {
-      "id": "CVE-2026-156691",
-      "published": "2026-12-26T18:18:59.147",
-      "severity": "N/A",
-      "description": "Joomla Extension - joomsky.com - Unauthenticated SQL injection in custom job field filters on PHP below 8.1 in JS Jobs extension 1.0.0-1.5.9 - Values of checkbox and multi-select custom job fields were inserted into the job list query with HTML escaping only, which does not escape single quotes on PHP versions below 8.1. On such sites with a published field of that type, unauthenticated users can execute arbitrary SQL statements. The issue is fixed in version 1.6.0."
+      "id": "CVE-2026-160142",
+      "published": "2026-12-27T04:18:04.500",
+      "severity": "MEDIUM (4.3)",
+      "description": "A security vulnerability has been detected in doramart DoraCMS up to 1.1.1. The affected element is the function setTempData of the file routes/admin.js of the component Admin Route. The manipulation of the argument targetTemp leads to path traversal. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-156700",
-      "published": "2026-12-26T18:18:59.383",
-      "severity": "N/A",
-      "description": "Joomla Extension - hikashop.com - Customer account takeover through the PayPal Checkout express flow in HikaShop extension 1.0.0-6.8.5 - After an express payment, the PayPal Checkout payment plugin looked up the shop customer by the e-mail address of the PayPal account and preferred a registered customer over a guest record, storing that customer in the session of the visitor. With an express button enabled, unauthenticated users who pay with a PayPal account carrying the e-mail address of a registered customer are treated as that customer for the rest of the session and can access the orders and saved addresses of that customer. The issue is fixed in version 6.8.6."
+      "id": "CVE-2026-160143",
+      "published": "2026-12-27T04:18:04.763",
+      "severity": "LOW (2.7)",
+      "description": "A vulnerability was detected in doramart DoraCMS up to 1.1.1. The impacted element is an unknown function of the file routes/admin.js of the component Admin Panel Content Template Management. The manipulation of the argument defaultTemp results in path traversal. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-156701",
-      "published": "2026-12-26T18:18:59.503",
-      "severity": "N/A",
-      "description": "Joomla Extension - hikashop.com - Guest orders attached to registered customers in the PayPal Express payment plugin in HikaShop extension 1.0.0-6.8.5 - After payment, the PayPal Express payment plugin attached an order placed by a visitor without account to the shop customer that has the e-mail address of the PayPal account, including registered customers. Unauthenticated users can place orders into the account of a registered customer. The issue is fixed in version 6.8.6."
+      "id": "CVE-2026-160144",
+      "published": "2026-12-27T04:18:05.020",
+      "severity": "MEDIUM (4.3)",
+      "description": "A flaw has been found in doramart DoraCMS up to 1.1.1. This affects an unknown function of the file routes/admin.js. This manipulation of the argument filePath causes uncaught exception. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-157922",
-      "published": "2026-12-26T18:18:59.620",
-      "severity": "N/A",
-      "description": "Joomla Extension - hikashop.com - Privilege escalation to Super User through mass actions in HikaShop extension 1.0.0-6.8.5 - Mass actions did not check the permissions of the user running them or the selected user group, and the group value was used in a database query without being cast to a number. Backend users who can run mass actions can add arbitrary users, including themselves, to a Super User group or replace the groups of a Super User. The issue is fixed in version 6.8.6."
+      "id": "CVE-2026-160145",
+      "published": "2026-12-27T04:18:05.280",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability has been found in doramart DoraCMS up to 1.1.1. This impacts the function updateOneByID of the file routes/users.js of the component Users Route. Such manipulation of the argument uid leads to authorization bypass. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-160329",
-      "published": "2026-12-26T18:19:00.053",
-      "severity": "MEDIUM (6.5)",
-      "description": "Django-CRM through 3.1.1 contains a server-side template injection vulnerability in signature_preview() that renders user-written signature text as a Django template with request context. Authenticated managers can save signatures with template tags traversing request.user relations to read group members' password hashes and plaintext SMTP/IMAP passwords, including superusers."
+      "id": "CVE-2026-160445",
+      "published": "2026-12-27T04:18:05.563",
+      "severity": "HIGH (8.2)",
+      "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments."
     },
     {
-      "id": "CVE-2026-160330",
-      "published": "2026-12-26T18:19:00.237",
-      "severity": "HIGH (7.1)",
-      "description": "Halo before 2.27.2 contains a path traversal vulnerability in spec.template handling that allows post authors to render uploaded attachments as Thymeleaf templates. Attackers can set spec.template to a relative path pointing at an uploaded HTML attachment, evaluating server-side expressions that expose environment and system properties to visitors."
-    },
-    {
-      "id": "CVE-2026-160331",
-      "published": "2026-12-26T18:19:00.440",
-      "severity": "MEDIUM (4.2)",
-      "description": "Shelf.nu before 2.5.1 contains an authorization bypass vulnerability in the createAsset and updateAsset services that allows workspace owners or administrators to link tags from other organizations. Attackers can submit a foreign tag id through the asset create or edit forms to read that tag's name and color on the asset page."
-    },
-    {
-      "id": "CVE-2026-160332",
-      "published": "2026-12-26T18:19:00.657",
+      "id": "CVE-2026-160446",
+      "published": "2026-12-27T04:18:05.757",
       "severity": "HIGH (7.5)",
-      "description": "Dozzle before 11.6.0 fails to validate the Host header, allowing remote attackers to reach the container exec websocket through DNS rebinding in no-authentication mode. A victim visiting a malicious page lets attackers read /api/events/stream and, with --enable-shell, run commands in containers via /api/hosts/{host}/containers/{id}/exec."
+      "description": "L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment callbacks via /payment/result/{payer}. Attackers can compute a valid Robokassa SignatureValue using the default empty validation_password to mark pending purchases as paid without payment."
     },
     {
-      "id": "CVE-2026-160333",
-      "published": "2026-12-26T18:19:00.853",
-      "severity": "HIGH (8.3)",
-      "description": "Dozzle before 11.6.0 contains a cross-site request forgery vulnerability that allows remote attackers to create webhook dispatchers and notification rules by sending text/plain no-cors POSTs. Attackers can plant persistent rules exfiltrating all container logs and metadata to their server, and stop or remove containers when actions are enabled."
+      "id": "CVE-2026-160447",
+      "published": "2026-12-27T04:18:05.940",
+      "severity": "MEDIUM (6.5)",
+      "description": "VaulTLS 1.2.0 before 1.5.0 contains an improper certificate validation vulnerability in the ACME revoke_cert handler that allows unauthenticated attackers to revoke other parties' certificates by serial number. Attackers can self-sign a certificate carrying a victim's public serial number and submit it to POST /api/acme/revoke-cert with an embedded jwk, causing relying parties to reject the affected service."
     },
     {
-      "id": "CVE-2026-158706",
-      "published": "2026-12-26T19:17:59.940",
-      "severity": "N/A",
-      "description": "Joomla Extension - extensionsforjoomla.com - Unauthenticated creation and overwriting of text files in E4J - Monetico Checkout extension 1.0-1.0 - The notification script of the payment plugin can be called directly without authentication and used the reference request value in the path of the transaction file without filtering. Unauthenticated users can create or overwrite arbitrary .txt files that the web server may write. No fixed version is available."
+      "id": "CVE-2026-160448",
+      "published": "2026-12-27T04:18:06.133",
+      "severity": "MEDIUM (5.4)",
+      "description": "Grav API Plugin 1.0.0 before 1.1.41 contains an incorrect authorization vulnerability in BlueprintUploadController that allows users with only api.media.write permission to modify user/data files. Attackers can send POST or DELETE requests to the blueprint-upload endpoint to overwrite or delete form submissions, plugin records, and audit logs."
     },
     {
-      "id": "CVE-2026-160384",
-      "published": "2026-12-26T20:18:31.780",
-      "severity": "N/A",
-      "description": "Pandora generates document previews by opening uploaded documents with LibreOffice through the unoserver launcher (bin/unoserver_launcher.py). Before this change, the launcher only removed LibreOffice's database drivers (com.sun.star.sdbc.Driver) prior to opening a document. The network-capable content providers (com.sun.star.ucb.WebDAVContentProvider, com.sun.star.ucb.CmisContentProvider, com.sun.star.ucb.GIOContentProvider, which handle http(s), WebDAV, CMIS and GIO resources) remained enabled, and untrusted referer links embedded in documents were not blocked. As a result, a crafted document could cause the server-side LibreOffice instance to initiate outbound network requests when the document is opened for preview. This can be abused for server-side request forgery against internal or attacker-controlled endpoints and for potential data disclosure via embedded external references. The exact impact depends on how documents are submitted and previewed in a given deployment; the patch itself only demonstrates that the network-accessing services were previously reachable. No authentication requirements, exploit maturity, or affected version boundaries beyond the supplied context are established by the patch."
+      "id": "CVE-2026-160449",
+      "published": "2026-12-27T04:18:06.320",
+      "severity": "HIGH (7.7)",
+      "description": "Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in restoreKeyFor() that allows organization managers to obtain the instance master key by restoring legacy encrypted backups. Attackers can restore a pre-1.38.0 backup, decrypt the master key with their own agent key, and decrypt database passwords and channel secrets of every organization."
     },
     {
-      "id": "CVE-2026-160385",
-      "published": "2026-12-26T21:18:30.573",
-      "severity": "N/A",
-      "description": "Pandora's 7z archive extractor (pandora/workers/extractor.py, _extract_7z method) did not validate whether archive members were symlinks or junctions before extraction. A maliciously crafted 7z archive containing symlink or junction members could cause the extraction process to follow those links, potentially writing files to arbitrary locations on the filesystem outside the intended extraction directory. This is a link-following/path-traversal issue in the archive handling pipeline. The vulnerability is triggered when a user submits a crafted 7z archive for analysis; the extractor would call archive.extractall() without checking member types, and subsequently list extracted files without filtering out symlinks, potentially propagating link-based writes into downstream processing stages."
+      "id": "CVE-2026-160450",
+      "published": "2026-12-27T04:18:06.517",
+      "severity": "MEDIUM (4.3)",
+      "description": "Wagtail 8.0 through 8.1.1 contains a missing authorization vulnerability in the API v3 copy_for_translation action that lets users without publish permission create live aliases. Authenticated users with edit and submit-translation permission can set alias to true to publish a live alias of an editable page in another locale."
     },
     {
-      "id": "CVE-2026-160386",
-      "published": "2026-12-26T21:18:31.247",
-      "severity": "N/A",
-      "description": "Pandora generates document previews by converting Office files to PDF through unoserver, which drives a headless LibreOffice instance. Prior to this change, the deployment installed the full LibreOffice component set (libreoffice-nogui) and left the LibreOffice SDBC (database connectivity) drivers enabled. When Pandora opens an untrusted document for preview, the enabled SDBC drivers expand the functionality available to the document-processing engine, so a crafted document could potentially cause LibreOffice to enumerate or invoke database driver components that are not required for preview generation. The patch treats these drivers as unnecessary attack surface for the preview workflow and removes them. The security impact is a reduction of the component/functionality exposed to attacker-controlled documents; the exact exploitability, authentication requirements, and downstream consequences (for example unauthorized data access or outbound connections) are not established by the patch evidence and remain uncertain."
+      "id": "CVE-2026-160451",
+      "published": "2026-12-27T04:18:06.747",
+      "severity": "MEDIUM (4.2)",
+      "description": "Django-allauth 65.22.0 through 65.23.3 contains an insufficient session expiration vulnerability in the OpenID Connect identity provider token endpoint that allows deactivated users to obtain tokens. The validate() function in authorization_codes.py checks only check_user_auth_hash() and not whether the user is active, letting deactivated users exchange unexpired authorization codes for access and ID tokens to retain relying party access."
     },
     {
-      "id": "CVE-2026-160387",
-      "published": "2026-12-26T21:18:31.453",
-      "severity": "N/A",
-      "description": "The Pandora web application's analysis page constructs URLs using a 'seed' value that is interpolated directly into URL path segments without server-side format validation. The seed is expected to originate from Python's secrets.token_urlsafe, producing only base64url characters ([A-Za-z0-9_-]), but the application did not enforce this constraint on the seed value received in request view arguments. Additionally, the client-side JavaScript in analysis.js built URLs (for previews, observables, extracted data, and worker results) by directly concatenating this.seed without percent-encoding. An attacker able to influence the seed value in a crafted URL could inject arbitrary characters such as path separators or other URL-special characters, potentially manipulating URL structure, injecting additional path segments, or reaching unintended server-side routes. The precise security impact (e.g., authorization bypass, path traversal, or reflected content injection) depends on how the seed is consumed downstream, which is not fully evidenced by the patch alone."
+      "id": "CVE-2026-160452",
+      "published": "2026-12-27T04:18:06.967",
+      "severity": "MEDIUM (6.5)",
+      "description": "Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerability in the image service because SQemuImage.CheckNoBackingFile() ignores VMDK extent and qcow2 data-file references. Authenticated project users can import images referencing node paths, then download the image converted by qemu-img to read arbitrary node files."
     },
     {
-      "id": "CVE-2026-160389",
-      "published": "2026-12-26T21:18:31.650",
-      "severity": "N/A",
-      "description": "The Lookyloo web application's generic API endpoints for querying capture occurrences (body hash, favicon, IP, URL, and hostname lookups) did not enforce limits on the size or cost of queries submitted by unauthenticated (anonymous) users. The 'limit' parameter was not validated or bounded for anonymous requests, allowing an attacker to supply arbitrarily large values. Additionally, anonymous users could trigger expensive searches over all captures (including non-cached ones) rather than being restricted to the cached capture set, and could submit search requests with an unbounded number of include/exclude values. These conditions allowed an unauthenticated remote attacker to cause excessive resource consumption on the server—consuming CPU, memory, and I/O—potentially resulting in a denial of service. The affected components are the web API layer in website/web/genericapi.py and the index retrieval logic in website/web/__init__.py."
+      "id": "CVE-2026-160453",
+      "published": "2026-12-27T04:18:07.217",
+      "severity": "MEDIUM (4.8)",
+      "description": "LibreNMS before 26.10.0 contains a stored cross-site scripting vulnerability in Url::overlibContent() and Url::overlibLink() that allows authenticated users with device update permission to inject script via unescaped tooltip text in onmouseover attributes. Attackers can set a crafted device display_template that breaks out of the JavaScript string, executing script in the browser of users who hover storage entries in the top-devices dashboard widget."
+    },
+    {
+      "id": "CVE-2026-160454",
+      "published": "2026-12-27T04:18:07.470",
+      "severity": "MEDIUM (4.9)",
+      "description": "Headplane before 0.8.4 contains an incorrect privilege assignment vulnerability that allows users with the write_users capability to escalate to owner by submitting an unvalidated new_role value. Admin or it_admin users can send new_role=owner to the reassign_user action in user-actions.ts to grant owner to any account, enabling ownership transfer and preventing demotion."
     }
   ]
 }
