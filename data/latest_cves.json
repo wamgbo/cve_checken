@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-27T05:19:33.005078+00:00",
+  "updated_at": "2026-12-27T12:57:43.301726+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-160138",
-      "published": "2026-12-27T02:18:49.167",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was determined in Lightdash up to 3.518.2. This affects the function removeComments of the file packages/backend/src/utils/QueryBuilder/utils.ts of the component Query Builder. This manipulation causes inefficient regular expression complexity. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-160139",
-      "published": "2026-12-27T02:18:49.420",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was identified in Chartbrew up to 6.0.2. This vulnerability affects the function applySqlVariables/processVariablesInString of the file server/sources/shared/sql/sql.variables.js of the component Variable Substitution. Such manipulation leads to inefficient regular expression complexity. The attack can be executed remotely. The name of the patch is 8b0784d68d25c9a8dd4ddd5f22f27eea3a2f092a. It is best practice to apply a patch to resolve this issue. The vendor confirms, that \"[he] replaced the affected regular expressions with a single-pass scanner and added regression tests to prevent this issue from recurring.\""
-    },
-    {
-      "id": "CVE-2026-160140",
-      "published": "2026-12-27T03:17:35.717",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in getredash Redash up to 26.9.0. This issue affects the function gen_query_hash of the file redash/utils/__init__.py. Performing a manipulation results in inefficient regular expression complexity. The attack is possible to be carried out remotely. The vendor confirms, that \"[he] will replace the regex with a linear scan in the next release and publish a GitHub advisory with the fixed version at that time.\""
-    },
-    {
-      "id": "CVE-2026-160141",
-      "published": "2026-12-27T03:17:39.323",
-      "severity": "LOW (3.7)",
-      "description": "A weakness has been identified in doramart DoraCMS up to 1.1.1. Impacted is an unknown function of the file routes/users.js. Executing a manipulation can lead to improper restriction of excessive authentication attempts. The attack may be performed from remote. A high complexity level is associated with this attack. The exploitability is considered difficult. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-159221",
-      "published": "2026-12-27T04:18:04.130",
-      "severity": "N/A",
-      "description": "DBMail before 3.5.7 is vulnerable to an unauthenticated IMAP client sending an empty CRAM-MD5 response to log into any active account stored with cleartext passwords. Only configurations allowing AUTH=CRAM-MD5 with auth=sql using cleartext passwords are vulnerable. (CRAM-MD5 has been deprecated for over a decade and cleartext passwords should never be used in production environments.)"
-    },
-    {
-      "id": "CVE-2026-159222",
-      "published": "2026-12-27T04:18:04.343",
-      "severity": "N/A",
-      "description": "DBMail before 3.5.7 has an integer overflow that leads to an out-of-bounds write in memcpy, and a dbmail-imapd process crash."
-    },
-    {
-      "id": "CVE-2026-160142",
-      "published": "2026-12-27T04:18:04.500",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security vulnerability has been detected in doramart DoraCMS up to 1.1.1. The affected element is the function setTempData of the file routes/admin.js of the component Admin Route. The manipulation of the argument targetTemp leads to path traversal. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-160143",
-      "published": "2026-12-27T04:18:04.763",
-      "severity": "LOW (2.7)",
-      "description": "A vulnerability was detected in doramart DoraCMS up to 1.1.1. The impacted element is an unknown function of the file routes/admin.js of the component Admin Panel Content Template Management. The manipulation of the argument defaultTemp results in path traversal. It is possible to launch the attack remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-160144",
-      "published": "2026-12-27T04:18:05.020",
-      "severity": "MEDIUM (4.3)",
-      "description": "A flaw has been found in doramart DoraCMS up to 1.1.1. This affects an unknown function of the file routes/admin.js. This manipulation of the argument filePath causes uncaught exception. The attack can be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-160145",
-      "published": "2026-12-27T04:18:05.280",
+      "id": "CVE-2026-160157",
+      "published": "2026-12-27T08:18:32.777",
       "severity": "HIGH (7.3)",
-      "description": "A vulnerability has been found in doramart DoraCMS up to 1.1.1. This impacts the function updateOneByID of the file routes/users.js of the component Users Route. Such manipulation of the argument uid leads to authorization bypass. The attack can be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+      "description": "A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e2960. Impacted is an unknown function of the file src/main/java/com/chen/LeoBlog/utils/JWTUtil.java of the component JWTUtil. Such manipulation leads to use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-160445",
-      "published": "2026-12-27T04:18:05.563",
-      "severity": "HIGH (8.2)",
-      "description": "Mouthful 1.1.1 through 1.2.0 contains an authentication bypass vulnerability in Router.Login() that ignores the disablePasswordLogin setting on OAuth-only instances. Unauthenticated attackers can send an empty or sample password to POST /v1/admin/login to obtain an administrator session and read, publish, edit, or delete comments."
+      "id": "CVE-2026-160158",
+      "published": "2026-12-27T08:18:33.050",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was found in Caoyongqi912 case_auto_hub up to 561ea0f9fbed47108ba7191e799085cd81ed495f. The affected element is an unknown function of the file config.py of the component JWT Authentication. Performing a manipulation results in use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been made public and could be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-160446",
-      "published": "2026-12-27T04:18:05.757",
-      "severity": "HIGH (7.5)",
-      "description": "L-Shop 1.0.0-beta2 contains an insufficient verification of data authenticity vulnerability that allows unauthenticated attackers to forge payment callbacks via /payment/result/{payer}. Attackers can compute a valid Robokassa SignatureValue using the default empty validation_password to mark pending purchases as paid without payment."
+      "id": "CVE-2026-159405",
+      "published": "2026-12-27T09:18:05.693",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact Form by Supsystic contact-form-by-supsystic allows Reflected XSS.This issue affects Contact Form by Supsystic: from n/a before 1.13.5."
     },
     {
-      "id": "CVE-2026-160447",
-      "published": "2026-12-27T04:18:05.940",
-      "severity": "MEDIUM (6.5)",
-      "description": "VaulTLS 1.2.0 before 1.5.0 contains an improper certificate validation vulnerability in the ACME revoke_cert handler that allows unauthenticated attackers to revoke other parties' certificates by serial number. Attackers can self-sign a certificate carrying a victim's public serial number and submit it to POST /api/acme/revoke-cert with an embedded jwk, causing relying parties to reject the affected service."
+      "id": "CVE-2026-160159",
+      "published": "2026-12-27T09:18:05.927",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in BrodyGaudel bank up to 7998b9b18c4be74fb1058eb545cbbec4893158a1. The impacted element is an unknown function of the file customer-service/src/main/resources/application.properties of the component customer-service/authentication-service/account-service. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-160448",
-      "published": "2026-12-27T04:18:06.133",
-      "severity": "MEDIUM (5.4)",
-      "description": "Grav API Plugin 1.0.0 before 1.1.41 contains an incorrect authorization vulnerability in BlueprintUploadController that allows users with only api.media.write permission to modify user/data files. Attackers can send POST or DELETE requests to the blueprint-upload endpoint to overwrite or delete form submissions, plugin records, and audit logs."
+      "id": "CVE-2026-160160",
+      "published": "2026-12-27T09:18:06.197",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was identified in geekape geek-navigation up to f5b0bcbe1d8f3ff12e454f7e5858554999a203c7. This affects an unknown function of the file geekape-nav-server/config/config.default.ts of the component JWT Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . The attack may be initiated remotely. The exploit is publicly available and might be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-160449",
-      "published": "2026-12-27T04:18:06.320",
-      "severity": "HIGH (7.7)",
-      "description": "Portabase 1.38.0 before 1.39.3 contains an incorrect authorization vulnerability in restoreKeyFor() that allows organization managers to obtain the instance master key by restoring legacy encrypted backups. Attackers can restore a pre-1.38.0 backup, decrypt the master key with their own agent key, and decrypt database passwords and channel secrets of every organization."
+      "id": "CVE-2026-160161",
+      "published": "2026-12-27T09:18:06.463",
+      "severity": "HIGH (7.3)",
+      "description": "A security flaw has been discovered in DJWOMS blog_FastAPI up to f584634a2cd410904df6a7d9478044d269737a91. This impacts an unknown function of the file core/config.py of the component Configuration Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-160450",
-      "published": "2026-12-27T04:18:06.517",
+      "id": "CVE-2026-160162",
+      "published": "2026-12-27T09:18:06.727",
+      "severity": "HIGH (7.3)",
+      "description": "A weakness has been identified in DJWOMS useful up to 051e1c0b676e241d143d1b17ab119b916ca00384. Affected is an unknown function of the file src/config/settings.py of the component auth. This manipulation causes use of hard-coded cryptographic key\r . Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-159316",
+      "published": "2026-12-27T10:18:01.427",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Simply Static simply-static allows Stored XSS.This issue affects Simply Static: from n/a before 3.9.8."
+    },
+    {
+      "id": "CVE-2026-160163",
+      "published": "2026-12-27T10:18:01.637",
+      "severity": "HIGH (7.3)",
+      "description": "A security vulnerability has been detected in DEENUU1 property-aggregator up to 87f67c9ed9572bad3a58fb6153fa890b25856416. Affected by this vulnerability is an unknown functionality of the file .env_example of the component auth. Such manipulation leads to use of hard-coded cryptographic key\r . The attack can be executed remotely. The exploit has been disclosed publicly and may be used. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-160164",
+      "published": "2026-12-27T10:18:01.907",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was detected in go-eagle eagle up to b1301b093ebe53e2e12040e1c83f3a65e5b1ab4a. Affected by this issue is the function ParseRequest of the file config/local/app.yaml of the component Jwt Authentication. Performing a manipulation of the argument JwtSecret results in use of hard-coded cryptographic key\r . The attack is possible to be carried out remotely. The exploit is now public and may be used. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The pull request to fix this issue awaits acceptance."
+    },
+    {
+      "id": "CVE-2026-160165",
+      "published": "2026-12-27T10:18:02.193",
+      "severity": "HIGH (7.3)",
+      "description": "A flaw has been found in fantasticit think up to d620a02623d6d3ae39ee9ee7295f8c10dad9a3e2. This affects an unknown part of the file config/dev.yaml of the component JWT Authentication. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been published and may be used. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-160166",
+      "published": "2026-12-27T10:18:02.460",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability has been found in blackholll loonflow up to 3.2.3. This vulnerability affects unknown code of the file backend/settings/config.py.sample of the component Jwt Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-160167",
+      "published": "2026-12-27T11:17:58.737",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was found in TastSong CrazyCar up to 9.6.0. This issue affects some unknown processing of the file CrazyCarServer/src/main/java/com/tastsong/crazycar/utils/Util.java of the component Server. The manipulation results in use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue."
+    },
+    {
+      "id": "CVE-2026-160168",
+      "published": "2026-12-27T11:18:02.610",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in lfb nodejs-koa-blog up to da843d1e6a8fbb741f559884dc19d6b293d3fc64. Impacted is an unknown function of the file .env.production of the component JWT Authentication. This manipulation causes use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-160169",
+      "published": "2026-12-27T11:18:03.000",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was identified in itsourcecode Online Accreditation Management System 1.0. The affected element is an unknown function of the file agency/approval/index.php. Such manipulation of the argument Request leads to sql injection. The attack can be launched remotely. The exploit is publicly available and might be used."
+    },
+    {
+      "id": "CVE-2026-160170",
+      "published": "2026-12-27T11:18:03.387",
       "severity": "MEDIUM (4.3)",
-      "description": "Wagtail 8.0 through 8.1.1 contains a missing authorization vulnerability in the API v3 copy_for_translation action that lets users without publish permission create live aliases. Authenticated users with edit and submit-translation permission can set alias to true to publish a live alias of an editable page in another locale."
+      "description": "A security flaw has been discovered in JeecgBoot up to 3.9.6. The impacted element is the function setImportSysUserMap/removeImportLowAppMap of the file jeecg-boot/jeecg-module-system/jeecg-system-biz/src/main/java/org/jeecg/modules/system/util/ImportSysUserCache.java of the component Excel User Import. Performing a manipulation of the argument fileKey results in memory leak. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks."
     },
     {
-      "id": "CVE-2026-160451",
-      "published": "2026-12-27T04:18:06.747",
-      "severity": "MEDIUM (4.2)",
-      "description": "Django-allauth 65.22.0 through 65.23.3 contains an insufficient session expiration vulnerability in the OpenID Connect identity provider token endpoint that allows deactivated users to obtain tokens. The validate() function in authorization_codes.py checks only check_user_auth_hash() and not whether the user is active, letting deactivated users exchange unexpired authorization codes for access and ID tokens to retain relying party access."
+      "id": "CVE-2026-160171",
+      "published": "2026-12-27T12:19:13.163",
+      "severity": "MEDIUM (4.3)",
+      "description": "A weakness has been identified in Open5GS 2.7.7/2.8.0. This affects the function ogs_sbi_bitrate_from_string of the file lib/sbi/conv.c of the component SMF/AMF. Executing a manipulation can lead to reachable assertion. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. This patch is called 8eb1ac571ff6f5d29822b3af97ab32ad55d6574f. It is advisable to implement a patch to correct this issue."
     },
     {
-      "id": "CVE-2026-160452",
-      "published": "2026-12-27T04:18:06.967",
-      "severity": "MEDIUM (6.5)",
-      "description": "Yunion Cloudpods through 4.1.0-rc.4 contains an external control of file name vulnerability in the image service because SQemuImage.CheckNoBackingFile() ignores VMDK extent and qcow2 data-file references. Authenticated project users can import images referencing node paths, then download the image converted by qemu-img to read arbitrary node files."
+      "id": "CVE-2026-160172",
+      "published": "2026-12-27T12:19:13.563",
+      "severity": "MEDIUM (5.3)",
+      "description": "A security vulnerability has been detected in koala-framework up to 5.4. This impacts the function getFileContents of the file Kwf/Assets/Loader.php of the component Assets Loader. The manipulation of the argument File leads to path traversal. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The identifier of the patch is a367bb369c3e7b728795ede9a1d7e3b22fe973b9. Applying a patch is the recommended action to fix this issue."
     },
     {
-      "id": "CVE-2026-160453",
-      "published": "2026-12-27T04:18:07.217",
-      "severity": "MEDIUM (4.8)",
-      "description": "LibreNMS before 26.10.0 contains a stored cross-site scripting vulnerability in Url::overlibContent() and Url::overlibLink() that allows authenticated users with device update permission to inject script via unescaped tooltip text in onmouseover attributes. Attackers can set a crafted device display_template that breaks out of the JavaScript string, executing script in the browser of users who hover storage entries in the top-devices dashboard widget."
+      "id": "CVE-2026-160173",
+      "published": "2026-12-27T12:19:13.813",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was detected in koala-framework up to 5.4. Affected is the function __get of the file Kwf/Model/Db/Row.php of the component Kwf_Model_Db_Row/Kwf_Uploads_Row. The manipulation results in deserialization. The attack can be executed remotely. The exploit is now public and may be used. The patch is identified as c167fcc9f351916fbaa107b8759c66cf4cdc2e96. It is best practice to apply a patch to resolve this issue."
     },
     {
-      "id": "CVE-2026-160454",
-      "published": "2026-12-27T04:18:07.470",
-      "severity": "MEDIUM (4.9)",
-      "description": "Headplane before 0.8.4 contains an incorrect privilege assignment vulnerability that allows users with the write_users capability to escalate to owner by submitting an unvalidated new_role value. Admin or it_admin users can send new_role=owner to the reassign_user action in user-actions.ts to grant owner to any account, enabling ownership transfer and preventing demotion."
+      "id": "CVE-2026-160174",
+      "published": "2026-12-27T12:19:14.067",
+      "severity": "LOW (3.7)",
+      "description": "A flaw has been found in D-Link DCS-1100 and DCS-1130L 1.08.8707. Affected by this vulnerability is an unknown functionality of the file /opt/signalc of the component mydlink Cloud Agent. This manipulation causes improper certificate validation. The attack is possible to be carried out remotely. The complexity of an attack is rather high. The exploitation appears to be difficult. The exploit has been published and may be used."
     }
   ]
 }
