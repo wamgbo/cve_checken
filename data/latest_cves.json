@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-27T12:57:43.301726+00:00",
+  "updated_at": "2026-12-27T19:33:22.255389+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-160157",
-      "published": "2026-12-27T08:18:32.777",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability has been found in C-176 LeoBlog up to ba880b63b3b58c841a5da804be7c716cab1e2960. Impacted is an unknown function of the file src/main/java/com/chen/LeoBlog/utils/JWTUtil.java of the component JWTUtil. Such manipulation leads to use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been disclosed to the public and may be used. This product takes the approach of rolling releases to provide continious delivery. Therefore, version details for affected and updated releases are not available. The project was informed of the problem early through an issue report but has not responded yet."
+      "id": "CVE-2026-160242",
+      "published": "2026-12-27T18:19:23.960",
+      "severity": "CRITICAL (9.6)",
+      "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
     },
     {
-      "id": "CVE-2026-160158",
-      "published": "2026-12-27T08:18:33.050",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was found in Caoyongqi912 case_auto_hub up to 561ea0f9fbed47108ba7191e799085cd81ed495f. The affected element is an unknown function of the file config.py of the component JWT Authentication. Performing a manipulation results in use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been made public and could be used. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-159405",
-      "published": "2026-12-27T09:18:05.693",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Supsystic Contact Form by Supsystic contact-form-by-supsystic allows Reflected XSS.This issue affects Contact Form by Supsystic: from n/a before 1.13.5."
-    },
-    {
-      "id": "CVE-2026-160159",
-      "published": "2026-12-27T09:18:05.927",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was determined in BrodyGaudel bank up to 7998b9b18c4be74fb1058eb545cbbec4893158a1. The impacted element is an unknown function of the file customer-service/src/main/resources/application.properties of the component customer-service/authentication-service/account-service. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. This product does not use versioning. This is why information about affected and unaffected releases are unavailable. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160160",
-      "published": "2026-12-27T09:18:06.197",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was identified in geekape geek-navigation up to f5b0bcbe1d8f3ff12e454f7e5858554999a203c7. This affects an unknown function of the file geekape-nav-server/config/config.default.ts of the component JWT Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . The attack may be initiated remotely. The exploit is publicly available and might be used. This product uses a rolling release model to deliver continuous updates. As a result, specific version information for affected or updated releases is not available. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160161",
-      "published": "2026-12-27T09:18:06.463",
-      "severity": "HIGH (7.3)",
-      "description": "A security flaw has been discovered in DJWOMS blog_FastAPI up to f584634a2cd410904df6a7d9478044d269737a91. This impacts an unknown function of the file core/config.py of the component Configuration Handler. The manipulation results in use of hard-coded cryptographic key\r . The attack may be launched remotely. The exploit has been released to the public and may be used for attacks. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160162",
-      "published": "2026-12-27T09:18:06.727",
-      "severity": "HIGH (7.3)",
-      "description": "A weakness has been identified in DJWOMS useful up to 051e1c0b676e241d143d1b17ab119b916ca00384. Affected is an unknown function of the file src/config/settings.py of the component auth. This manipulation causes use of hard-coded cryptographic key\r . Remote exploitation of the attack is possible. The exploit has been made available to the public and could be used for attacks. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-159316",
-      "published": "2026-12-27T10:18:01.427",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Patrick Posner Simply Static simply-static allows Stored XSS.This issue affects Simply Static: from n/a before 3.9.8."
-    },
-    {
-      "id": "CVE-2026-160163",
-      "published": "2026-12-27T10:18:01.637",
-      "severity": "HIGH (7.3)",
-      "description": "A security vulnerability has been detected in DEENUU1 property-aggregator up to 87f67c9ed9572bad3a58fb6153fa890b25856416. Affected by this vulnerability is an unknown functionality of the file .env_example of the component auth. Such manipulation leads to use of hard-coded cryptographic key\r . The attack can be executed remotely. The exploit has been disclosed publicly and may be used. This product implements a rolling release for ongoing delivery, which means version information for affected or updated releases is unavailable. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160164",
-      "published": "2026-12-27T10:18:01.907",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was detected in go-eagle eagle up to b1301b093ebe53e2e12040e1c83f3a65e5b1ab4a. Affected by this issue is the function ParseRequest of the file config/local/app.yaml of the component Jwt Authentication. Performing a manipulation of the argument JwtSecret results in use of hard-coded cryptographic key\r . The attack is possible to be carried out remotely. The exploit is now public and may be used. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The pull request to fix this issue awaits acceptance."
-    },
-    {
-      "id": "CVE-2026-160165",
-      "published": "2026-12-27T10:18:02.193",
-      "severity": "HIGH (7.3)",
-      "description": "A flaw has been found in fantasticit think up to d620a02623d6d3ae39ee9ee7295f8c10dad9a3e2. This affects an unknown part of the file config/dev.yaml of the component JWT Authentication. Executing a manipulation can lead to use of hard-coded cryptographic key\r . The attack may be performed from remote. The exploit has been published and may be used. This product utilizes a rolling release system for continuous delivery, and as such, version information for affected or updated releases is not disclosed. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160166",
-      "published": "2026-12-27T10:18:02.460",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability has been found in blackholll loonflow up to 3.2.3. This vulnerability affects unknown code of the file backend/settings/config.py.sample of the component Jwt Authentication Middleware. The manipulation leads to use of hard-coded cryptographic key\r . It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160167",
-      "published": "2026-12-27T11:17:58.737",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was found in TastSong CrazyCar up to 9.6.0. This issue affects some unknown processing of the file CrazyCarServer/src/main/java/com/tastsong/crazycar/utils/Util.java of the component Server. The manipulation results in use of hard-coded cryptographic key\r . It is possible to launch the attack remotely. The exploit has been made public and could be used. The reported GitHub issue was closed with the reason \"completed\". However, it was not possible to determine the PR or commit which could have fixed this issue."
-    },
-    {
-      "id": "CVE-2026-160168",
-      "published": "2026-12-27T11:18:02.610",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was determined in lfb nodejs-koa-blog up to da843d1e6a8fbb741f559884dc19d6b293d3fc64. Impacted is an unknown function of the file .env.production of the component JWT Authentication. This manipulation causes use of hard-coded cryptographic key\r . The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Continious delivery with rolling releases is used by this product. Therefore, no version details of affected nor updated releases are available. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160169",
-      "published": "2026-12-27T11:18:03.000",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was identified in itsourcecode Online Accreditation Management System 1.0. The affected element is an unknown function of the file agency/approval/index.php. Such manipulation of the argument Request leads to sql injection. The attack can be launched remotely. The exploit is publicly available and might be used."
-    },
-    {
-      "id": "CVE-2026-160170",
-      "published": "2026-12-27T11:18:03.387",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in JeecgBoot up to 3.9.6. The impacted element is the function setImportSysUserMap/removeImportLowAppMap of the file jeecg-boot/jeecg-module-system/jeecg-system-biz/src/main/java/org/jeecg/modules/system/util/ImportSysUserCache.java of the component Excel User Import. Performing a manipulation of the argument fileKey results in memory leak. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks."
-    },
-    {
-      "id": "CVE-2026-160171",
-      "published": "2026-12-27T12:19:13.163",
-      "severity": "MEDIUM (4.3)",
-      "description": "A weakness has been identified in Open5GS 2.7.7/2.8.0. This affects the function ogs_sbi_bitrate_from_string of the file lib/sbi/conv.c of the component SMF/AMF. Executing a manipulation can lead to reachable assertion. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. This patch is called 8eb1ac571ff6f5d29822b3af97ab32ad55d6574f. It is advisable to implement a patch to correct this issue."
-    },
-    {
-      "id": "CVE-2026-160172",
-      "published": "2026-12-27T12:19:13.563",
+      "id": "CVE-2026-160243",
+      "published": "2026-12-27T18:19:24.217",
       "severity": "MEDIUM (5.3)",
-      "description": "A security vulnerability has been detected in koala-framework up to 5.4. This impacts the function getFileContents of the file Kwf/Assets/Loader.php of the component Assets Loader. The manipulation of the argument File leads to path traversal. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The identifier of the patch is a367bb369c3e7b728795ede9a1d7e3b22fe973b9. Applying a patch is the recommended action to fix this issue."
+      "description": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file src/ptm_mgau.c of the component PTM MGU Acoustic-Model Loader. Performing a manipulation results in out-of-bounds write. The attack is only possible with local access. The exploit is now public and may be used. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-160173",
-      "published": "2026-12-27T12:19:13.813",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was detected in koala-framework up to 5.4. Affected is the function __get of the file Kwf/Model/Db/Row.php of the component Kwf_Model_Db_Row/Kwf_Uploads_Row. The manipulation results in deserialization. The attack can be executed remotely. The exploit is now public and may be used. The patch is identified as c167fcc9f351916fbaa107b8759c66cf4cdc2e96. It is best practice to apply a patch to resolve this issue."
+      "id": "CVE-2026-160590",
+      "published": "2026-12-27T18:19:24.470",
+      "severity": "N/A",
+      "description": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using an unescaped path, so a backtick in the name of a parent directory of an opened Ruby file is executed as a shell command when the file is opened."
     },
     {
-      "id": "CVE-2026-160174",
-      "published": "2026-12-27T12:19:14.067",
-      "severity": "LOW (3.7)",
-      "description": "A flaw has been found in D-Link DCS-1100 and DCS-1130L 1.08.8707. Affected by this vulnerability is an unknown functionality of the file /opt/signalc of the component mydlink Cloud Agent. This manipulation causes improper certificate validation. The attack is possible to be carried out remotely. The complexity of an attack is rather high. The exploitation appears to be difficult. The exploit has been published and may be used."
+      "id": "CVE-2026-137445",
+      "published": "2026-12-27T19:18:08.150",
+      "severity": "N/A",
+      "description": "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions."
+    },
+    {
+      "id": "CVE-2026-137658",
+      "published": "2026-12-27T19:18:09.720",
+      "severity": "N/A",
+      "description": "In the Apache Airflow Keycloak auth manager, the fix for CVE-2026-76186 did not cover the refresh-token cookie. When the access token expired, the session was refreshed with the refresh token held in the cookie, without checking that it belonged to the signed-in user. An authenticated Airflow user holding another user's Keycloak refresh token could take over that user's session. Users who upgraded for CVE-2026-76186 must also apply this fix. Users are advised to upgrade apache-airflow-providers-keycloak to 0.14.0 or later."
+    },
+    {
+      "id": "CVE-2026-146869",
+      "published": "2026-12-27T19:18:09.870",
+      "severity": "N/A",
+      "description": "With CeleryExecutor, the scheduler decoded whole Celery result-backend entries written by workers instead of reading only the task state. A task running on a Celery worker, such as a Dag author's code, could overwrite its own result entry so that the scheduler ran attacker-controlled code. With a database result backend the scheduler unpickled the data. With a Redis or file result backend, Celery's exception rebuilding made the scheduler import installed modules, and in some deployments run the Dag file's code. This exposed the scheduler's JWT signing key and metadata database credentials in deployments that keep these away from workers. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later."
+    },
+    {
+      "id": "CVE-2026-146871",
+      "published": "2026-12-27T19:18:09.997",
+      "severity": "N/A",
+      "description": "With [celery] ssl_active enabled and a RabbitMQ (AMQP) broker, the Celery provider checked that the broker's TLS certificate chained to a trusted CA but not that it was issued for the broker's host name. A network attacker able to answer connections meant for the broker could impersonate it and receive the broker user name and password from the scheduler and Celery workers. The attacker only needed any certificate from a trusted CA, or any publicly trusted certificate when ssl_cacert was empty. The fixed version checks the host name by default, can be turned off with the new [celery] ssl_check_hostname option, and does not apply the check to semicolon-separated broker failover lists. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later."
+    },
+    {
+      "id": "CVE-2026-146883",
+      "published": "2026-12-27T19:18:10.140",
+      "severity": "N/A",
+      "description": "The ClickHouse provider hook treated a connection's \"verify\" extra stored as null as false, which disabled TLS certificate verification. This affected connections saved through the Airflow UI connection form with TLS enabled and the \"Verify SSL Certificate\" switch left untouched; the documented default for this setting is true. An attacker with an active network position between the worker and the ClickHouse server, and no Airflow account, could impersonate the server and receive the connection's login and password. Users are advised to upgrade apache-airflow-providers-clickhousedb to 2.0.0 or later."
+    },
+    {
+      "id": "CVE-2026-146884",
+      "published": "2026-12-27T19:18:10.280",
+      "severity": "N/A",
+      "description": "The YDB provider hook did not pass TLS settings to the driver configuration used for the login call. For a connection whose host is written as grpcs://, as the provider documentation shows, the login request carrying the connection's password was therefore sent in plaintext. An attacker with an active position on the network path between a worker and the YDB cluster, and no Airflow account, could read the password. Users are advised to upgrade apache-airflow-providers-ydb to 2.6.2 or later."
+    },
+    {
+      "id": "CVE-2026-146890",
+      "published": "2026-12-27T19:18:10.423",
+      "severity": "N/A",
+      "description": "The Apache Kafka provider decided that a broker was Google Managed Kafka whenever the bootstrap.servers setting merely contained the strings \"managedkafka\" and \"cloud.goog\", without checking that the host belongs to Google. A user allowed to edit a Kafka connection but not to read the google_cloud_default connection could set the broker to a host they own with a name containing those strings (with SASL_SSL and OAUTHBEARER enabled). The hook then sent the current Google OAuth access token from google_cloud_default to that broker. The token could be used against Google Cloud APIs with the service account's permissions until it expired. Users are advised to upgrade apache-airflow-providers-apache-kafka to 3.2.0 or later."
+    },
+    {
+      "id": "CVE-2026-149383",
+      "published": "2026-12-27T19:18:10.583",
+      "severity": "N/A",
+      "description": "The Teradata provider's TdLoadOperator ran tdload on a remote host over SSH by joining `tdload_options` and the job name into one shell command without quoting them. A user who can trigger a Dag and pass run configuration that is templated into these fields could run arbitrary commands on the remote host as the SSH connection user. This affects Dags that use TdLoadOperator with an SSH connection to a remote host. Users are advised to upgrade to apache-airflow-providers-teradata 3.7.3 or later."
+    },
+    {
+      "id": "CVE-2026-149384",
+      "published": "2026-12-27T19:18:10.740",
+      "severity": "N/A",
+      "description": "The fix for CVE-2026-49818 in the Samba provider's GCSToSambaOperator rejected `..` path segments in GCS object names, but not segments written with backslashes, which the SMB client also treats as path separators. Someone able to create objects in the source GCS bucket could name an object with `..\\` segments and make the operator write files outside the configured `destination_path` on the Samba share when the operator ran. Users who already upgraded to apache-airflow-providers-samba 4.12.6 for CVE-2026-49818 should also upgrade to apache-airflow-providers-samba 4.15.0 or later."
+    },
+    {
+      "id": "CVE-2026-149385",
+      "published": "2026-12-27T19:18:10.883",
+      "severity": "N/A",
+      "description": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator write blobs outside the configured blob prefix, including into other containers the Azure connection can write to, when the operator ran. Users are advised to upgrade to apache-airflow-providers-microsoft-azure 15.6.0 or later."
+    },
+    {
+      "id": "CVE-2026-149386",
+      "published": "2026-12-27T19:18:11.027",
+      "severity": "N/A",
+      "description": "The fix for CVE-2025-50213 in the Snowflake provider's CopyFromExternalStageToSnowflakeOperator quoted each entry of `files` but did not escape backslashes, so a file name containing a backslash could end the quoted string early in the generated COPY INTO statement. Someone who controls the file names passed to the operator, for example through run configuration templated into `files`, could inject SQL that runs with the Snowflake connection's privileges. Users who already upgraded for CVE-2025-50213 should also upgrade to apache-airflow-providers-snowflake 6.22.1 or later."
+    },
+    {
+      "id": "CVE-2026-160244",
+      "published": "2026-12-27T19:18:11.183",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability has been found in fredowski PSPP up to 2.1.3. This affects the function ods_make_reader of the file src/data/ods-reader.c of the component ODS Reader. The manipulation leads to out-of-bounds write. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 2.1.4 is able to mitigate this issue. The identifier of the patch is 603381f2a11ec8821c6c87211371a07662c3763c. Upgrading the affected component is recommended."
+    },
+    {
+      "id": "CVE-2026-160245",
+      "published": "2026-12-27T19:18:11.573",
+      "severity": "LOW (3.3)",
+      "description": "A vulnerability was found in e-m-b-a emba up to 2.0.5-ice-edt. This vulnerability affects the function generate_info_file of the file helpers/helpers_emba_html_generator.sh of the component HTML Web Report Generator. The manipulation results in file inclusion. The attack must be initiated from a local position. The exploit has been made public and could be used. Upgrading to version 2.0.6-xmas is able to resolve this issue. The patch is identified as 72c3031f62476bf5f1bc9e69fba92febd6ef9e8f. It is recommended to upgrade the affected component."
+    },
+    {
+      "id": "CVE-2026-160246",
+      "published": "2026-12-27T19:18:11.857",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in arajajyothibabu College-Management-System up to b6a5f5876ae3009648bd3c3a87773ad43fc4c2b4. This issue affects some unknown processing of the file studentlogin.php of the component Student Login Handler. This manipulation of the argument uname causes sql injection. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-160247",
+      "published": "2026-12-27T19:18:12.130",
+      "severity": "HIGH (7.3)",
+      "description": "A security flaw has been discovered in arajajyothibabu College-Management-System up to b6a5f5876ae3009648bd3c3a87773ad43fc4c2b4. The affected element is an unknown function of the file viewletter.php of the component Student Letter Viewer. Performing a manipulation of the argument ID results in sql injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet."
+    },
+    {
+      "id": "CVE-2026-160589",
+      "published": "2026-12-27T19:18:12.400",
+      "severity": "N/A",
+      "description": "Vim is an open source, command line text editor. Prior to 9.2.1607, the Cucumber filetype plugin builds a glob pattern and a jump command from the directory of the feature file without escaping, so a backtick in the name of a parent directory is executed as a shell command when the user navigates to a step definition or uses omni completion."
+    },
+    {
+      "id": "CVE-2026-160609",
+      "published": "2026-12-27T19:18:12.530",
+      "severity": "MEDIUM (5.3)",
+      "description": "In wpa_supplicant 2.9 through 2.11, and hostap before 7edd350, the EAP-TEAP peer (src/eap_peer/eap_teap.c) answers a Basic-Password-Auth-Req from the TEAP server with the configured identity and password before any check of the configured inner method, so a phase2=\"auth=MSCHAPV2\" restriction does not stop it. A server that completes the TLS tunnel (a rogue access point when the network profile does not pin the server certificate, or a trusted server) receives the user's cleartext password, or the 16-byte NT hash when the profile stores only a password=hash: value, which is enough to log in with MSCHAPv2 as that user."
     }
   ]
 }
