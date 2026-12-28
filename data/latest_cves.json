@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-28T00:51:16.055645+00:00",
+  "updated_at": "2026-12-28T11:06:26.396214+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-160465",
-      "published": "2026-12-28T00:19:08.547",
-      "severity": "CRITICAL (9.1)",
-      "description": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure."
+      "id": "CVE-2026-152844",
+      "published": "2026-12-28T09:18:02.253",
+      "severity": "MEDIUM (5.5)",
+      "description": "TCPCL protocol dissector crash in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service"
     },
     {
-      "id": "CVE-2026-160623",
-      "published": "2026-12-28T00:19:08.843",
+      "id": "CVE-2026-152845",
+      "published": "2026-12-28T09:18:02.410",
+      "severity": "MEDIUM (5.5)",
+      "description": "XMPP protocol dissector memory leak in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service"
+    },
+    {
+      "id": "CVE-2026-153957",
+      "published": "2026-12-28T09:18:02.570",
+      "severity": "MEDIUM (5.5)",
+      "description": "The Capture File Properties dialog in 5.0.0 and 4.6.0 to 4.6.10 could leak NTLM credentials on Windows"
+    },
+    {
+      "id": "CVE-2026-158492",
+      "published": "2026-12-28T09:18:02.897",
+      "severity": "MEDIUM (5.3)",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets: from n/a before 2.4.3."
+    },
+    {
+      "id": "CVE-2026-159719",
+      "published": "2026-12-28T09:18:03.080",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ahmad WP Job Portal wp-job-portal allows Stored XSS.This issue affects WP Job Portal: from n/a before 2.9.6."
+    },
+    {
+      "id": "CVE-2026-159744",
+      "published": "2026-12-28T09:18:03.260",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Epiphyt Embed Privacy embed-privacy allows Stored XSS.This issue affects Embed Privacy: from n/a before 1.14.3."
+    },
+    {
+      "id": "CVE-2026-159789",
+      "published": "2026-12-28T09:18:03.433",
+      "severity": "MEDIUM (6.5)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Motors VIN Decoder motors-vin-decoder allows Stored XSS.This issue affects Motors VIN Decoder: from n/a before 1.1.4."
+    },
+    {
+      "id": "CVE-2026-159790",
+      "published": "2026-12-28T09:18:03.610",
       "severity": "MEDIUM (4.3)",
-      "description": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains an incorrect authorization vulnerability because topic permission changes made through set_topic_permissions are not applied to existing MQTT subscriptions. Authenticated MQTT users whose topic read permission is revoked while connected keep receiving messages on previously subscribed topic filters until the connection closes."
+      "description": "Missing Authorization vulnerability in HashThemes Smart Blocks smart-blocks allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Smart Blocks: from n/a before 3.0.0."
     },
     {
-      "id": "CVE-2026-160624",
-      "published": "2026-12-28T00:19:09.063",
-      "severity": "MEDIUM (6.5)",
-      "description": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains a topic permission bypass vulnerability in check_topic_access/4, where expand_topic_permission/2 leaves the * and # wildcards unescaped when substituting the MQTT client ID into {client_id} patterns. Authenticated MQTT users can connect with a client ID of * or # and subscribe with a wildcard binding key to receive messages published to every other client's topics."
+      "id": "CVE-2026-159791",
+      "published": "2026-12-28T09:18:03.793",
+      "severity": "MEDIUM (5.3)",
+      "description": "Missing Authorization vulnerability in Motov.net Ebook Store ebook-store allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Ebook Store: from n/a before 6.35."
     },
     {
-      "id": "CVE-2026-160625",
-      "published": "2026-12-28T00:19:09.373",
-      "severity": "HIGH (8.3)",
-      "description": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs."
+      "id": "CVE-2026-159792",
+      "published": "2026-12-28T09:18:03.970",
+      "severity": "MEDIUM (5.3)",
+      "description": "Missing Authorization vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Contest Gallery: from n/a before 35.0.2."
     },
     {
-      "id": "CVE-2026-160626",
-      "published": "2026-12-28T00:19:09.627",
-      "severity": "MEDIUM (6.5)",
-      "description": "Nodemailer before 11.4.1 contains a cleartext transmission vulnerability in its well-known service presets, which omit requireTLS on STARTTLS submission ports for providers including Outlook365, SendGrid, iCloud, and Postmark. Network attackers can strip STARTTLS from the EHLO reply so SMTPConnection._actionEHLO() continues in plaintext, capturing AUTH passwords or API keys and reading or modifying messages."
-    },
-    {
-      "id": "CVE-2026-160627",
-      "published": "2026-12-28T00:19:09.843",
-      "severity": "MEDIUM (5.9)",
-      "description": "GLAuth 2.0.0 before 2.5.6 contains a race condition in the failed-bind limiter that allows remote unauthenticated attackers to crash the service via concurrent access to the unsynchronized sources map. When LimitFailedBinds is enabled, attackers can send simultaneous anonymous bind requests from many source addresses to trigger a fatal concurrent map write that terminates GLAuth."
-    },
-    {
-      "id": "CVE-2026-160628",
-      "published": "2026-12-28T00:19:10.070",
-      "severity": "HIGH (8.1)",
-      "description": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID."
-    },
-    {
-      "id": "CVE-2026-160629",
-      "published": "2026-12-28T00:19:10.313",
-      "severity": "MEDIUM (6.5)",
-      "description": "pH7Builder before 19.4.0 contains a missing authorization vulnerability in MailModel::search() that allows authenticated members to read other members' private messages via the where parameter. Attackers can request /mail/main/result/ with a search term and a where value such as 0 to list messages between other members and recover full bodies character by character."
-    },
-    {
-      "id": "CVE-2026-160630",
-      "published": "2026-12-28T00:19:10.533",
-      "severity": "HIGH (7.1)",
-      "description": "pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' login forms post credentials to the attacker's host."
-    },
-    {
-      "id": "CVE-2026-160631",
-      "published": "2026-12-28T00:19:10.763",
-      "severity": "MEDIUM (6.4)",
-      "description": "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability in the instant messenger because MessengerAjax::setJsonContent() builds JSON from sanitized messages without JSON encoding. Authenticated members with messaging permission can send JSON unicode escapes that bypass the tag filter and execute JavaScript in online recipients' browsers without interaction."
-    },
-    {
-      "id": "CVE-2026-160632",
-      "published": "2026-12-28T00:19:11.040",
-      "severity": "MEDIUM (5.4)",
-      "description": "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability that allows authenticated members to inject script by submitting abuse reports with crafted url values. Attackers can close the href attribute in the admin report.tpl template with an onfocus handler and autofocus to execute JavaScript in administrator sessions."
-    },
-    {
-      "id": "CVE-2026-160633",
-      "published": "2026-12-28T00:19:11.310",
-      "severity": "MEDIUM (6.1)",
-      "description": "pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in Design::message() and Design::error() that allows unauthenticated attackers to inject script via the msg and err parameters. Attackers can craft links using backslash escapes like \\x3c that bypass HTML encoding and decode into markup in Apprise() dialogs, executing JavaScript in victims' browsers."
-    },
-    {
-      "id": "CVE-2026-160634",
-      "published": "2026-12-28T00:19:11.550",
-      "severity": "MEDIUM (6.5)",
-      "description": "pH7Builder before 18.2.0 contains an improper signature verification vulnerability in TwoCheckOut::valid() that accepts payment callbacks whose computed MD5 signature does not match the key parameter. Authenticated members can POST to /payment/main/process/2co with any incorrect key and chosen cart_order_id, even when 2Checkout is disabled, to obtain paid membership without payment."
-    },
-    {
-      "id": "CVE-2026-160635",
-      "published": "2026-12-28T00:19:11.780",
-      "severity": "HIGH (8.8)",
-      "description": "facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&action=edit profile update request to processPost.php to inherit capabilities such as manage_users or do_everything."
-    },
-    {
-      "id": "CVE-2026-160636",
-      "published": "2026-12-28T00:19:12.070",
-      "severity": "HIGH (7.1)",
-      "description": "BorgBackup Server before 2.102.5 contains a protection mechanism failure that allows a compromised backup client to permanently delete its backups because borg serve --append-only in bin/bbs-ssh-gate still accepts deletions. Attackers with root on a client can use the agent SSH key to delete archives, which the weekly auto-compact job in scheduler.php then purges permanently while the web interface still lists them as restore points."
-    },
-    {
-      "id": "CVE-2026-160637",
-      "published": "2026-12-28T00:19:12.307",
+      "id": "CVE-2026-160040",
+      "published": "2026-12-28T09:18:04.150",
       "severity": "MEDIUM (4.3)",
-      "description": "Movary 0.63.0 before 0.84.2 contains an authorization bypass vulnerability in HistoryController::createHistoryEntry() and logMovie() that allows authenticated users to attach other users' locations by supplying arbitrary locationId values. Attackers can assign sequential location IDs to their own plays and read other users' private location names through CSV history export or the movies page location filter."
+      "description": "A vulnerability was detected in jamebal jmal-cloud-server up to 2.16.10. This affects an unknown function of the file /api/upload of the component Multipart Upload. Performing a manipulation of the argument relativePath results in denial of service. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 2.16.11 mitigates this issue. The patch is named b7aa8eb844867d51ccd242aa1cf4fc5c743ac686. It is advisable to upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product."
     },
     {
-      "id": "CVE-2026-160638",
-      "published": "2026-12-28T00:19:12.520",
-      "severity": "LOW (3.1)",
-      "description": "oc through 0.5.10 contains a cookie disclosure vulnerability that allows subdomain-controlling attackers to receive session cookies because its cookie jar does not mark Domain-less cookies as host-only. Because parseSetCookie() and domainMatches() in src/cookies.js suffix-match subdomains, cookieHeaderFor() sends the session cookie to an attacker-controlled subdomain that oc fetches during the same session."
-    },
-    {
-      "id": "CVE-2026-160639",
-      "published": "2026-12-28T00:19:12.723",
-      "severity": "CRITICAL (9.0)",
-      "description": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials."
-    },
-    {
-      "id": "CVE-2026-48841",
-      "published": "2026-12-28T00:19:13.170",
-      "severity": "MEDIUM (4.8)",
-      "description": "uriparser before 1.0.3 does not protect ComposeQueryEngine from integer overflow. It contains a signed integer overflow in the query composition required-size calculation path. The public API uriComposeQueryCharsRequiredExA() calls the internal query composition engine, which accumulates the required output character count in a signed int. With sufficiently large query item ranges, the aggregate count can overflow. In the validated case, the API returned success while writing a negative required-size value. A downstream consumer that trusts this value for allocation, bounds checking, casting, or output preparation may make unsafe decisions. The demonstrated impact is API contract corruption; direct code execution in uriparser itself has not been claimed."
-    },
-    {
-      "id": "CVE-2026-55800",
-      "published": "2026-12-28T00:19:13.373",
+      "id": "CVE-2027-20602",
+      "published": "2026-12-28T09:18:04.757",
       "severity": "N/A",
-      "description": "MinIO AIStor before RELEASE.2026-05-28T20-50-32Z does not consistently require the s3:ReplicateObject permission for writes that carry the X-Amz-Replication-Status request header. PutObject checked the permission only for the value REPLICA, and multipart-upload initiation (CreateMultipartUpload) and CopyObject did not check it at all. An authenticated user holding only s3:PutObject, plus s3:GetObject on the source object for CopyObject, can set the header to REPLICA or REPLICA-EDGE so that the server treats the written object as a replica: depending on the value and operation, the object is recorded as a replica, is excluded from the bucket's outbound replication, or is not held under the bucket's default Object Lock retention."
+      "description": "In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561357; Issue ID: MSV-14825."
+    },
+    {
+      "id": "CVE-2027-20603",
+      "published": "2026-12-28T09:18:04.887",
+      "severity": "N/A",
+      "description": "In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561358; Issue ID: MSV-14826."
+    },
+    {
+      "id": "CVE-2027-20604",
+      "published": "2026-12-28T09:18:04.997",
+      "severity": "N/A",
+      "description": "In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561359; Issue ID: MSV-14827."
+    },
+    {
+      "id": "CVE-2026-157148",
+      "published": "2026-12-28T10:18:02.273",
+      "severity": "MEDIUM (5.3)",
+      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureForms sureforms allows Code Injection.This issue affects SureForms: from n/a before 2.14.7."
+    },
+    {
+      "id": "CVE-2026-160041",
+      "published": "2026-12-28T10:18:02.460",
+      "severity": "MEDIUM (4.3)",
+      "description": "A flaw has been found in jamebal jmal-cloud-server up to 2.16.10. This impacts the function MultipartUpload.resumeCache of the file /api/checkExist of the component Chunked Upload. Executing a manipulation of the argument Identifier can lead to denial of service. It is possible to launch the attack remotely. Upgrading to version 2.16.11 will fix this issue. This patch is called 8128156241b4ff90b2d30366a61797a1394fd035/b7aa8eb844867d51ccd242aa1cf4fc5c743ac686. You should upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product."
+    },
+    {
+      "id": "CVE-2026-61393",
+      "published": "2026-12-28T10:18:02.740",
+      "severity": "N/A",
+      "description": "An improper privilege management vulnerability was discovered in CMM versions prior to 26.3.0.3 / 25.7.0.14. Successful exploitation may result in local privilege escalation compromising the confidentiality, integrity and availability of the node. Exploitation requires pre-existing authenticated local access and is not possible remotely."
+    },
+    {
+      "id": "CVE-2026-61394",
+      "published": "2026-12-28T10:18:02.867",
+      "severity": "N/A",
+      "description": "An insufficiently protected credential vulnerability was discovered in CMM versions prior to 25.7.0.14 / CMM26.3.0.6. Successful exploitation may result in credential recovery by someone who already has local access to an affected system."
+    },
+    {
+      "id": "CVE-2026-61395",
+      "published": "2026-12-28T10:18:02.963",
+      "severity": "N/A",
+      "description": "A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content."
+    },
+    {
+      "id": "CVE-2026-89170",
+      "published": "2026-12-28T10:18:03.070",
+      "severity": "N/A",
+      "description": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could potentially execute attacker-controlled Python code."
     }
   ]
 }
