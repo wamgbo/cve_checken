@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-28T11:06:26.396214+00:00",
+  "updated_at": "2026-12-28T22:15:17.565558+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-152844",
-      "published": "2026-12-28T09:18:02.253",
-      "severity": "MEDIUM (5.5)",
-      "description": "TCPCL protocol dissector crash in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service"
+      "id": "CVE-2026-146563",
+      "published": "2026-12-28T21:18:08.127",
+      "severity": "N/A",
+      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against :nth-child, :has and sibling selectors.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor selectors that depend on the position of an element, the list of its siblings is built again for every candidate. For \":has\" the descendants of every candidate are searched, and in nested elements these overlap. Both take time quadratic in the number of elements.\n\nAn application that uses such a selector on HTML from an untrusted source can be blocked for seconds by a small document."
     },
     {
-      "id": "CVE-2026-152845",
-      "published": "2026-12-28T09:18:02.410",
-      "severity": "MEDIUM (5.5)",
-      "description": "XMPP protocol dissector memory leak in 5.0.0 and 4.6.0 to 4.6.10 allows denial of service"
+      "id": "CVE-2026-146564",
+      "published": "2026-12-28T21:18:08.237",
+      "severity": "N/A",
+      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in deeply nested HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nStart tags such as li, dd, td and tr close an open element of the same kind. The search for it checks every ancestor up to the enclosing list or table, or to the root if there is none, so parsing takes time quadratic in the size of the document.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes."
     },
     {
-      "id": "CVE-2026-153957",
-      "published": "2026-12-28T09:18:02.570",
-      "severity": "MEDIUM (5.5)",
-      "description": "The Capture File Properties dialog in 5.0.0 and 4.6.0 to 4.6.10 could leak NTLM credentials on Windows"
+      "id": "CVE-2026-160284",
+      "published": "2026-12-28T21:18:18.243",
+      "severity": "N/A",
+      "description": "Mojo::DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comments or processing instructions.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor each \"<!--\" or \"<?\" the parser searches the rest of the document for the end of the token. When there is none it treats the \"<\" as text and repeats the search at the next one, in time quadratic in their number.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes."
     },
     {
-      "id": "CVE-2026-158492",
-      "published": "2026-12-28T09:18:02.897",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Fetch Designs Sign-up Sheets sign-up-sheets allows Code Injection.This issue affects Sign-up Sheets: from n/a before 2.4.3."
+      "id": "CVE-2026-160285",
+      "published": "2026-12-28T21:18:18.357",
+      "severity": "N/A",
+      "description": "Mojo::DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea elements, allowing cross-site scripting through sanitized HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nEntities in these elements are decoded when the document is parsed, and the decoded text is written out unescaped. An escaped end tag such as \"&lt;/title&gt;\" becomes a real one, and the text after it becomes markup.\n\nAn application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the browser of a user."
     },
     {
-      "id": "CVE-2026-159719",
-      "published": "2026-12-28T09:18:03.080",
+      "id": "CVE-2026-160786",
+      "published": "2026-12-28T21:18:20.790",
       "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Ahmad WP Job Portal wp-job-portal allows Stored XSS.This issue affects WP Job Portal: from n/a before 2.9.6."
+      "description": "Typebot versions 2.26.0 prior to 3.21.0 contain a filter injection vulnerability in the NocoDB block's Search Records and Update Existing Record actions, where convertFilterToWhereClause() concatenates filter fields and values into the NocoDB where parameter without neutralizing NocoDB filter syntax. Unauthenticated remote attackers interacting with a published bot that uses a variable in a NocoDB block filter can supply an answer containing filter syntax to alter the query, causing the block to read or update records of the configured table that the filter was meant to exclude."
     },
     {
-      "id": "CVE-2026-159744",
-      "published": "2026-12-28T09:18:03.260",
+      "id": "CVE-2026-161203",
+      "published": "2026-12-28T21:18:27.943",
+      "severity": "HIGH (7.5)",
+      "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, the HTTP/2 request path buffers DATA frames without enforcing the per-request body-size limit used by HTTP/1.1, and authentication is deferred until the stream ends. An unauthenticated remote client can retain large bodies across streams and connections until the arangod process exhausts memory, causing a server-wide denial of service. This issue is fixed in version 3.12.12."
+    },
+    {
+      "id": "CVE-2026-161245",
+      "published": "2026-12-28T21:18:30.530",
+      "severity": "LOW (3.1)",
+      "description": "In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall be treated as a directory."
+    },
+    {
+      "id": "CVE-2026-161246",
+      "published": "2026-12-28T21:18:30.697",
+      "severity": "LOW (2.2)",
+      "description": "In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, upload, or crossload."
+    },
+    {
+      "id": "CVE-2026-161247",
+      "published": "2026-12-28T21:18:30.857",
+      "severity": "MEDIUM (4.2)",
+      "description": "In OpenSSH before 10.7, a recursive upload (with scp or sftp) can experience a race condition in which \"stat\" file metadata is mishandled. This occurs because LSETSTAT is not used."
+    },
+    {
+      "id": "CVE-2026-161248",
+      "published": "2026-12-28T21:18:31.033",
       "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Epiphyt Embed Privacy embed-privacy allows Stored XSS.This issue affects Embed Privacy: from n/a before 1.14.3."
+      "description": "In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files (mode 0666) if a server response lacks permission data."
     },
     {
-      "id": "CVE-2026-159789",
-      "published": "2026-12-28T09:18:03.433",
-      "severity": "MEDIUM (6.5)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in StylemixThemes Motors VIN Decoder motors-vin-decoder allows Stored XSS.This issue affects Motors VIN Decoder: from n/a before 1.1.4."
+      "id": "CVE-2026-161249",
+      "published": "2026-12-28T21:18:31.200",
+      "severity": "LOW (2.2)",
+      "description": "ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded."
     },
     {
-      "id": "CVE-2026-159790",
-      "published": "2026-12-28T09:18:03.610",
-      "severity": "MEDIUM (4.3)",
-      "description": "Missing Authorization vulnerability in HashThemes Smart Blocks smart-blocks allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Smart Blocks: from n/a before 3.0.0."
+      "id": "CVE-2026-161250",
+      "published": "2026-12-28T21:18:31.367",
+      "severity": "MEDIUM (4.2)",
+      "description": "ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a failed session-bind@openssh.com request."
     },
     {
-      "id": "CVE-2026-159791",
-      "published": "2026-12-28T09:18:03.793",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in Motov.net Ebook Store ebook-store allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Ebook Store: from n/a before 6.35."
+      "id": "CVE-2026-161251",
+      "published": "2026-12-28T21:18:31.547",
+      "severity": "LOW (3.6)",
+      "description": "ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has expired or has been dropped."
     },
     {
-      "id": "CVE-2026-159792",
-      "published": "2026-12-28T09:18:03.970",
-      "severity": "MEDIUM (5.3)",
-      "description": "Missing Authorization vulnerability in Wasiliy Strecker Contest Gallery contest-gallery allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Contest Gallery: from n/a before 35.0.2."
+      "id": "CVE-2026-161252",
+      "published": "2026-12-28T21:18:31.737",
+      "severity": "LOW (3.7)",
+      "description": "ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known_hosts entries for the destination constraints of an \"ssh-add -h\" action."
     },
     {
-      "id": "CVE-2026-160040",
-      "published": "2026-12-28T09:18:04.150",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was detected in jamebal jmal-cloud-server up to 2.16.10. This affects an unknown function of the file /api/upload of the component Multipart Upload. Performing a manipulation of the argument relativePath results in denial of service. It is possible to initiate the attack remotely. The exploit is now public and may be used. Upgrading to version 2.16.11 mitigates this issue. The patch is named b7aa8eb844867d51ccd242aa1cf4fc5c743ac686. It is advisable to upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product."
+      "id": "CVE-2026-161253",
+      "published": "2026-12-28T21:18:31.927",
+      "severity": "LOW (2.2)",
+      "description": "ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, control character, or negated pattern."
     },
     {
-      "id": "CVE-2027-20602",
-      "published": "2026-12-28T09:18:04.757",
-      "severity": "N/A",
-      "description": "In wlan, there is a possible permission bypass due to a logic error. This could lead to remote (proximal/adjacent) escalation of privilege with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561357; Issue ID: MSV-14825."
+      "id": "CVE-2026-161255",
+      "published": "2026-12-28T21:18:32.103",
+      "severity": "LOW (3.6)",
+      "description": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options."
     },
     {
-      "id": "CVE-2027-20603",
-      "published": "2026-12-28T09:18:04.887",
-      "severity": "N/A",
-      "description": "In wlan, there is a possible system crash due to improper input validation. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561358; Issue ID: MSV-14826."
+      "id": "CVE-2026-161256",
+      "published": "2026-12-28T21:18:32.273",
+      "severity": "LOW (3.6)",
+      "description": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options."
     },
     {
-      "id": "CVE-2027-20604",
-      "published": "2026-12-28T09:18:04.997",
-      "severity": "N/A",
-      "description": "In wlan, there is a possible permission bypass due to a missing permission check. This could lead to remote (proximal/adjacent) denial of service with no additional execution privileges needed. User interaction is not needed for exploitation. Patch ID: WCNCR00561359; Issue ID: MSV-14827."
+      "id": "CVE-2026-161257",
+      "published": "2026-12-28T21:18:32.493",
+      "severity": "LOW (2.2)",
+      "description": "ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key (i.e., one stored in a hardware authenticator's memory) even if there is a control character in its application string."
     },
     {
-      "id": "CVE-2026-157148",
-      "published": "2026-12-28T10:18:02.273",
-      "severity": "MEDIUM (5.3)",
-      "description": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Brainstorm Force SureForms sureforms allows Code Injection.This issue affects SureForms: from n/a before 2.14.7."
+      "id": "CVE-2026-161258",
+      "published": "2026-12-28T21:18:32.680",
+      "severity": "LOW (2.5)",
+      "description": "ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket (supplied by a caller) belongs to a local interface. It can allow use of an AF_UNIX socket."
     },
     {
-      "id": "CVE-2026-160041",
-      "published": "2026-12-28T10:18:02.460",
-      "severity": "MEDIUM (4.3)",
-      "description": "A flaw has been found in jamebal jmal-cloud-server up to 2.16.10. This impacts the function MultipartUpload.resumeCache of the file /api/checkExist of the component Chunked Upload. Executing a manipulation of the argument Identifier can lead to denial of service. It is possible to launch the attack remotely. Upgrading to version 2.16.11 will fix this issue. This patch is called 8128156241b4ff90b2d30366a61797a1394fd035/b7aa8eb844867d51ccd242aa1cf4fc5c743ac686. You should upgrade the affected component. The vendor was contacted early, responded in a very professional manner and quickly released a fixed version of the affected product."
-    },
-    {
-      "id": "CVE-2026-61393",
-      "published": "2026-12-28T10:18:02.740",
-      "severity": "N/A",
-      "description": "An improper privilege management vulnerability was discovered in CMM versions prior to 26.3.0.3 / 25.7.0.14. Successful exploitation may result in local privilege escalation compromising the confidentiality, integrity and availability of the node. Exploitation requires pre-existing authenticated local access and is not possible remotely."
-    },
-    {
-      "id": "CVE-2026-61394",
-      "published": "2026-12-28T10:18:02.867",
-      "severity": "N/A",
-      "description": "An insufficiently protected credential vulnerability was discovered in CMM versions prior to 25.7.0.14 / CMM26.3.0.6. Successful exploitation may result in credential recovery by someone who already has local access to an affected system."
-    },
-    {
-      "id": "CVE-2026-61395",
-      "published": "2026-12-28T10:18:02.963",
-      "severity": "N/A",
-      "description": "A Key management weakness vulnerability discovered in CMM versions prior to CMM25.7.0.15/ CMM26.7.0.4. Successful exploitation may result in disclosure or modification of administrative session content."
-    },
-    {
-      "id": "CVE-2026-89170",
-      "published": "2026-12-28T10:18:03.070",
-      "severity": "N/A",
-      "description": "A remote code execution vulnerability was discovered in NCOM version NCOM 24 FP3. A user with low privileges could potentially execute attacker-controlled Python code."
+      "id": "CVE-2026-161260",
+      "published": "2026-12-28T21:18:32.847",
+      "severity": "LOW (2.5)",
+      "description": "ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key."
     }
   ]
 }
