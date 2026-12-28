@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-27T19:33:22.255389+00:00",
+  "updated_at": "2026-12-28T00:51:16.055645+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-160242",
-      "published": "2026-12-27T18:19:23.960",
-      "severity": "CRITICAL (9.6)",
-      "description": "A security vulnerability has been detected in GoYourLife GOLiFE CARE X 2.02.05. Affected is an unknown function of the component BLE Firmware Command Handler. Such manipulation leads to out-of-bounds write. The attack needs to be initiated within the local network. The exploit has been disclosed publicly and may be used. This vulnerability only affects products that are no longer supported by the maintainer."
+      "id": "CVE-2026-160465",
+      "published": "2026-12-28T00:19:08.547",
+      "severity": "CRITICAL (9.1)",
+      "description": "A weakness has been identified in GL.iNet GL-AR150, GL-S1300, GL-SF1200 and GL-USB150 3.216/3.218. The affected element is an unknown function of the file /www/api of the component DNS Set Handler. Executing a manipulation of the argument nextdns_id can lead to os command injection. It is possible to launch the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure."
     },
     {
-      "id": "CVE-2026-160243",
-      "published": "2026-12-27T18:19:24.217",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was detected in cmusphinx PocketSphinx up to 5.0.4/5.1.1. Affected by this vulnerability is the function read_sendump of the file src/ptm_mgau.c of the component PTM MGU Acoustic-Model Loader. Performing a manipulation results in out-of-bounds write. The attack is only possible with local access. The exploit is now public and may be used. The project was informed of the problem early through an issue report but has not responded yet."
-    },
-    {
-      "id": "CVE-2026-160590",
-      "published": "2026-12-27T18:19:24.470",
-      "severity": "N/A",
-      "description": "Vim is an open source, command line text editor. Prior to 9.2.1606, the Ruby filetype plugin searches upward for a \".ruby-version\" file with findfile() using an unescaped path, so a backtick in the name of a parent directory of an opened Ruby file is executed as a shell command when the file is opened."
-    },
-    {
-      "id": "CVE-2026-137445",
-      "published": "2026-12-27T19:18:08.150",
-      "severity": "N/A",
-      "description": "In the Apache Airflow Keycloak provider 0.7.2 through 0.14.0, the default permissions created by `airflow keycloak-auth-manager create-all` and `create-permissions` in single-team mode gave the Viewer, User and Op roles an unrestricted read-only permission, and admin-only views were limited to administrators only when multi-team mode was enabled. A user with the Viewer role could therefore read the audit log, Variable values and Connection details. Deployments are affected when they use the Keycloak auth manager without multi-team mode, provisioned the Keycloak permissions with the provider's CLI, and use the AFFIRMATIVE decision strategy. This is the single-team counterpart of CVE-2026-92228, whose fix covered only team provisioning. Users are recommended to upgrade apache-airflow-providers-keycloak to 0.15.0 or later, which also includes the fix for CVE-2026-92228, and to re-run `airflow keycloak-auth-manager create-permissions` so existing realms get the narrowed permissions."
-    },
-    {
-      "id": "CVE-2026-137658",
-      "published": "2026-12-27T19:18:09.720",
-      "severity": "N/A",
-      "description": "In the Apache Airflow Keycloak auth manager, the fix for CVE-2026-76186 did not cover the refresh-token cookie. When the access token expired, the session was refreshed with the refresh token held in the cookie, without checking that it belonged to the signed-in user. An authenticated Airflow user holding another user's Keycloak refresh token could take over that user's session. Users who upgraded for CVE-2026-76186 must also apply this fix. Users are advised to upgrade apache-airflow-providers-keycloak to 0.14.0 or later."
-    },
-    {
-      "id": "CVE-2026-146869",
-      "published": "2026-12-27T19:18:09.870",
-      "severity": "N/A",
-      "description": "With CeleryExecutor, the scheduler decoded whole Celery result-backend entries written by workers instead of reading only the task state. A task running on a Celery worker, such as a Dag author's code, could overwrite its own result entry so that the scheduler ran attacker-controlled code. With a database result backend the scheduler unpickled the data. With a Redis or file result backend, Celery's exception rebuilding made the scheduler import installed modules, and in some deployments run the Dag file's code. This exposed the scheduler's JWT signing key and metadata database credentials in deployments that keep these away from workers. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later."
-    },
-    {
-      "id": "CVE-2026-146871",
-      "published": "2026-12-27T19:18:09.997",
-      "severity": "N/A",
-      "description": "With [celery] ssl_active enabled and a RabbitMQ (AMQP) broker, the Celery provider checked that the broker's TLS certificate chained to a trusted CA but not that it was issued for the broker's host name. A network attacker able to answer connections meant for the broker could impersonate it and receive the broker user name and password from the scheduler and Celery workers. The attacker only needed any certificate from a trusted CA, or any publicly trusted certificate when ssl_cacert was empty. The fixed version checks the host name by default, can be turned off with the new [celery] ssl_check_hostname option, and does not apply the check to semicolon-separated broker failover lists. Users are advised to upgrade apache-airflow-providers-celery to 4.1.0 or later."
-    },
-    {
-      "id": "CVE-2026-146883",
-      "published": "2026-12-27T19:18:10.140",
-      "severity": "N/A",
-      "description": "The ClickHouse provider hook treated a connection's \"verify\" extra stored as null as false, which disabled TLS certificate verification. This affected connections saved through the Airflow UI connection form with TLS enabled and the \"Verify SSL Certificate\" switch left untouched; the documented default for this setting is true. An attacker with an active network position between the worker and the ClickHouse server, and no Airflow account, could impersonate the server and receive the connection's login and password. Users are advised to upgrade apache-airflow-providers-clickhousedb to 2.0.0 or later."
-    },
-    {
-      "id": "CVE-2026-146884",
-      "published": "2026-12-27T19:18:10.280",
-      "severity": "N/A",
-      "description": "The YDB provider hook did not pass TLS settings to the driver configuration used for the login call. For a connection whose host is written as grpcs://, as the provider documentation shows, the login request carrying the connection's password was therefore sent in plaintext. An attacker with an active position on the network path between a worker and the YDB cluster, and no Airflow account, could read the password. Users are advised to upgrade apache-airflow-providers-ydb to 2.6.2 or later."
-    },
-    {
-      "id": "CVE-2026-146890",
-      "published": "2026-12-27T19:18:10.423",
-      "severity": "N/A",
-      "description": "The Apache Kafka provider decided that a broker was Google Managed Kafka whenever the bootstrap.servers setting merely contained the strings \"managedkafka\" and \"cloud.goog\", without checking that the host belongs to Google. A user allowed to edit a Kafka connection but not to read the google_cloud_default connection could set the broker to a host they own with a name containing those strings (with SASL_SSL and OAUTHBEARER enabled). The hook then sent the current Google OAuth access token from google_cloud_default to that broker. The token could be used against Google Cloud APIs with the service account's permissions until it expired. Users are advised to upgrade apache-airflow-providers-apache-kafka to 3.2.0 or later."
-    },
-    {
-      "id": "CVE-2026-149383",
-      "published": "2026-12-27T19:18:10.583",
-      "severity": "N/A",
-      "description": "The Teradata provider's TdLoadOperator ran tdload on a remote host over SSH by joining `tdload_options` and the job name into one shell command without quoting them. A user who can trigger a Dag and pass run configuration that is templated into these fields could run arbitrary commands on the remote host as the SSH connection user. This affects Dags that use TdLoadOperator with an SSH connection to a remote host. Users are advised to upgrade to apache-airflow-providers-teradata 3.7.3 or later."
-    },
-    {
-      "id": "CVE-2026-149384",
-      "published": "2026-12-27T19:18:10.740",
-      "severity": "N/A",
-      "description": "The fix for CVE-2026-49818 in the Samba provider's GCSToSambaOperator rejected `..` path segments in GCS object names, but not segments written with backslashes, which the SMB client also treats as path separators. Someone able to create objects in the source GCS bucket could name an object with `..\\` segments and make the operator write files outside the configured `destination_path` on the Samba share when the operator ran. Users who already upgraded to apache-airflow-providers-samba 4.12.6 for CVE-2026-49818 should also upgrade to apache-airflow-providers-samba 4.15.0 or later."
-    },
-    {
-      "id": "CVE-2026-149385",
-      "published": "2026-12-27T19:18:10.883",
-      "severity": "N/A",
-      "description": "The Microsoft Azure provider's GCSToAzureBlobStorageOperator and S3ToAzureBlobStorageOperator built destination blob names from source object names without rejecting `..` segments. Someone able to create objects in the source GCS or S3 bucket could make the operator write blobs outside the configured blob prefix, including into other containers the Azure connection can write to, when the operator ran. Users are advised to upgrade to apache-airflow-providers-microsoft-azure 15.6.0 or later."
-    },
-    {
-      "id": "CVE-2026-149386",
-      "published": "2026-12-27T19:18:11.027",
-      "severity": "N/A",
-      "description": "The fix for CVE-2025-50213 in the Snowflake provider's CopyFromExternalStageToSnowflakeOperator quoted each entry of `files` but did not escape backslashes, so a file name containing a backslash could end the quoted string early in the generated COPY INTO statement. Someone who controls the file names passed to the operator, for example through run configuration templated into `files`, could inject SQL that runs with the Snowflake connection's privileges. Users who already upgraded for CVE-2025-50213 should also upgrade to apache-airflow-providers-snowflake 6.22.1 or later."
-    },
-    {
-      "id": "CVE-2026-160244",
-      "published": "2026-12-27T19:18:11.183",
+      "id": "CVE-2026-160623",
+      "published": "2026-12-28T00:19:08.843",
       "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability has been found in fredowski PSPP up to 2.1.3. This affects the function ods_make_reader of the file src/data/ods-reader.c of the component ODS Reader. The manipulation leads to out-of-bounds write. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 2.1.4 is able to mitigate this issue. The identifier of the patch is 603381f2a11ec8821c6c87211371a07662c3763c. Upgrading the affected component is recommended."
+      "description": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains an incorrect authorization vulnerability because topic permission changes made through set_topic_permissions are not applied to existing MQTT subscriptions. Authenticated MQTT users whose topic read permission is revoked while connected keep receiving messages on previously subscribed topic filters until the connection closes."
     },
     {
-      "id": "CVE-2026-160245",
-      "published": "2026-12-27T19:18:11.573",
-      "severity": "LOW (3.3)",
-      "description": "A vulnerability was found in e-m-b-a emba up to 2.0.5-ice-edt. This vulnerability affects the function generate_info_file of the file helpers/helpers_emba_html_generator.sh of the component HTML Web Report Generator. The manipulation results in file inclusion. The attack must be initiated from a local position. The exploit has been made public and could be used. Upgrading to version 2.0.6-xmas is able to resolve this issue. The patch is identified as 72c3031f62476bf5f1bc9e69fba92febd6ef9e8f. It is recommended to upgrade the affected component."
+      "id": "CVE-2026-160624",
+      "published": "2026-12-28T00:19:09.063",
+      "severity": "MEDIUM (6.5)",
+      "description": "RabbitMQ Server 3.13.0 before 3.13.23, 4.1.0 before 4.1.19, 4.2.0 before 4.2.14, 4.3.0 before 4.3.9, and 4.4.0 before 4.4.2 contains a topic permission bypass vulnerability in check_topic_access/4, where expand_topic_permission/2 leaves the * and # wildcards unescaped when substituting the MQTT client ID into {client_id} patterns. Authenticated MQTT users can connect with a client ID of * or # and subscribe with a wildcard binding key to receive messages published to every other client's topics."
     },
     {
-      "id": "CVE-2026-160246",
-      "published": "2026-12-27T19:18:11.857",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was determined in arajajyothibabu College-Management-System up to b6a5f5876ae3009648bd3c3a87773ad43fc4c2b4. This issue affects some unknown processing of the file studentlogin.php of the component Student Login Handler. This manipulation of the argument uname causes sql injection. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. This product follows a rolling release approach for continuous delivery, so version details for affected or updated releases are not provided. The project was informed of the problem early through an issue report but has not responded yet."
+      "id": "CVE-2026-160625",
+      "published": "2026-12-28T00:19:09.373",
+      "severity": "HIGH (8.3)",
+      "description": "Aegra-cli before 0.14.1 contains an insecure default configuration vulnerability in the aegra dev command that binds to 0.0.0.0 with AUTH_TYPE=noop by copying .env.example. Attackers on the same network can access the unauthenticated API, /docs, /openapi.json and /mcp to read and modify assistants, threads and runs and start agent runs."
     },
     {
-      "id": "CVE-2026-160247",
-      "published": "2026-12-27T19:18:12.130",
-      "severity": "HIGH (7.3)",
-      "description": "A security flaw has been discovered in arajajyothibabu College-Management-System up to b6a5f5876ae3009648bd3c3a87773ad43fc4c2b4. The affected element is an unknown function of the file viewletter.php of the component Student Letter Viewer. Performing a manipulation of the argument ID results in sql injection. The attack is possible to be carried out remotely. The exploit has been released to the public and may be used for attacks. This product adopts a rolling release strategy to maintain continuous delivery. Therefore, version details for affected or updated releases cannot be specified. The project was informed of the problem early through an issue report but has not responded yet."
+      "id": "CVE-2026-160626",
+      "published": "2026-12-28T00:19:09.627",
+      "severity": "MEDIUM (6.5)",
+      "description": "Nodemailer before 11.4.1 contains a cleartext transmission vulnerability in its well-known service presets, which omit requireTLS on STARTTLS submission ports for providers including Outlook365, SendGrid, iCloud, and Postmark. Network attackers can strip STARTTLS from the EHLO reply so SMTPConnection._actionEHLO() continues in plaintext, capturing AUTH passwords or API keys and reading or modifying messages."
     },
     {
-      "id": "CVE-2026-160589",
-      "published": "2026-12-27T19:18:12.400",
+      "id": "CVE-2026-160627",
+      "published": "2026-12-28T00:19:09.843",
+      "severity": "MEDIUM (5.9)",
+      "description": "GLAuth 2.0.0 before 2.5.6 contains a race condition in the failed-bind limiter that allows remote unauthenticated attackers to crash the service via concurrent access to the unsynchronized sources map. When LimitFailedBinds is enabled, attackers can send simultaneous anonymous bind requests from many source addresses to trigger a fatal concurrent map write that terminates GLAuth."
+    },
+    {
+      "id": "CVE-2026-160628",
+      "published": "2026-12-28T00:19:10.070",
+      "severity": "HIGH (8.1)",
+      "description": "pH7Builder 1.4.0 before 18.5.0 contains an authentication bypass vulnerability in VerificationCodeFormProcess that trusts the account type from the URL during two-factor verification. Self-registered affiliates with two-factor enabled can complete their password step, then submit an empty-key TOTP code to log in as members or administrators sharing their numeric ID."
+    },
+    {
+      "id": "CVE-2026-160629",
+      "published": "2026-12-28T00:19:10.313",
+      "severity": "MEDIUM (6.5)",
+      "description": "pH7Builder before 19.4.0 contains a missing authorization vulnerability in MailModel::search() that allows authenticated members to read other members' private messages via the where parameter. Attackers can request /mail/main/result/ with a search term and a where value such as 0 to list messages between other members and recover full bodies character by character."
+    },
+    {
+      "id": "CVE-2026-160630",
+      "published": "2026-12-28T00:19:10.533",
+      "severity": "HIGH (7.1)",
+      "description": "pH7Builder 14.3.6 before 18.6.0 contains a web cache poisoning vulnerability that allows unauthenticated attackers to store attacker-controlled URLs by forging the HTTP Host header. Attackers can send one request to pages such as /forgot/user, poisoning Uri::get() cached URLs so later visitors' login forms post credentials to the attacker's host."
+    },
+    {
+      "id": "CVE-2026-160631",
+      "published": "2026-12-28T00:19:10.763",
+      "severity": "MEDIUM (6.4)",
+      "description": "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability in the instant messenger because MessengerAjax::setJsonContent() builds JSON from sanitized messages without JSON encoding. Authenticated members with messaging permission can send JSON unicode escapes that bypass the tag filter and execute JavaScript in online recipients' browsers without interaction."
+    },
+    {
+      "id": "CVE-2026-160632",
+      "published": "2026-12-28T00:19:11.040",
+      "severity": "MEDIUM (5.4)",
+      "description": "pH7Builder before 18.5.0 contains a stored cross-site scripting vulnerability that allows authenticated members to inject script by submitting abuse reports with crafted url values. Attackers can close the href attribute in the admin report.tpl template with an onfocus handler and autofocus to execute JavaScript in administrator sessions."
+    },
+    {
+      "id": "CVE-2026-160633",
+      "published": "2026-12-28T00:19:11.310",
+      "severity": "MEDIUM (6.1)",
+      "description": "pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in Design::message() and Design::error() that allows unauthenticated attackers to inject script via the msg and err parameters. Attackers can craft links using backslash escapes like \\x3c that bypass HTML encoding and decode into markup in Apprise() dialogs, executing JavaScript in victims' browsers."
+    },
+    {
+      "id": "CVE-2026-160634",
+      "published": "2026-12-28T00:19:11.550",
+      "severity": "MEDIUM (6.5)",
+      "description": "pH7Builder before 18.2.0 contains an improper signature verification vulnerability in TwoCheckOut::valid() that accepts payment callbacks whose computed MD5 signature does not match the key parameter. Authenticated members can POST to /payment/main/process/2co with any incorrect key and chosen cart_order_id, even when 2Checkout is disabled, to obtain paid membership without payment."
+    },
+    {
+      "id": "CVE-2026-160635",
+      "published": "2026-12-28T00:19:11.780",
+      "severity": "HIGH (8.8)",
+      "description": "facileManager before 6.0.11 contains an incorrect authorization vulnerability in fm_users::editUser() that allows authenticated non-admin users to modify authorization columns like user_group and account_id on their own account. Attackers can add a privileged group id as user_group in a type=users&action=edit profile update request to processPost.php to inherit capabilities such as manage_users or do_everything."
+    },
+    {
+      "id": "CVE-2026-160636",
+      "published": "2026-12-28T00:19:12.070",
+      "severity": "HIGH (7.1)",
+      "description": "BorgBackup Server before 2.102.5 contains a protection mechanism failure that allows a compromised backup client to permanently delete its backups because borg serve --append-only in bin/bbs-ssh-gate still accepts deletions. Attackers with root on a client can use the agent SSH key to delete archives, which the weekly auto-compact job in scheduler.php then purges permanently while the web interface still lists them as restore points."
+    },
+    {
+      "id": "CVE-2026-160637",
+      "published": "2026-12-28T00:19:12.307",
+      "severity": "MEDIUM (4.3)",
+      "description": "Movary 0.63.0 before 0.84.2 contains an authorization bypass vulnerability in HistoryController::createHistoryEntry() and logMovie() that allows authenticated users to attach other users' locations by supplying arbitrary locationId values. Attackers can assign sequential location IDs to their own plays and read other users' private location names through CSV history export or the movies page location filter."
+    },
+    {
+      "id": "CVE-2026-160638",
+      "published": "2026-12-28T00:19:12.520",
+      "severity": "LOW (3.1)",
+      "description": "oc through 0.5.10 contains a cookie disclosure vulnerability that allows subdomain-controlling attackers to receive session cookies because its cookie jar does not mark Domain-less cookies as host-only. Because parseSetCookie() and domainMatches() in src/cookies.js suffix-match subdomains, cookieHeaderFor() sends the session cookie to an attacker-controlled subdomain that oc fetches during the same session."
+    },
+    {
+      "id": "CVE-2026-160639",
+      "published": "2026-12-28T00:19:12.723",
+      "severity": "CRITICAL (9.0)",
+      "description": "Radar 1.4.4 before 1.21.5 contains a remote code execution vulnerability that allows users who can edit Secrets to run commands via untrusted kubeconfig exec plugins in handleCAPIClusterConnect(). Attackers can plant a malicious <cluster>-kubeconfig Cluster API Secret whose exec plugin runs on the operator's workstation upon Connect, exposing kubeconfig and cloud credentials."
+    },
+    {
+      "id": "CVE-2026-48841",
+      "published": "2026-12-28T00:19:13.170",
+      "severity": "MEDIUM (4.8)",
+      "description": "uriparser before 1.0.3 does not protect ComposeQueryEngine from integer overflow. It contains a signed integer overflow in the query composition required-size calculation path. The public API uriComposeQueryCharsRequiredExA() calls the internal query composition engine, which accumulates the required output character count in a signed int. With sufficiently large query item ranges, the aggregate count can overflow. In the validated case, the API returned success while writing a negative required-size value. A downstream consumer that trusts this value for allocation, bounds checking, casting, or output preparation may make unsafe decisions. The demonstrated impact is API contract corruption; direct code execution in uriparser itself has not been claimed."
+    },
+    {
+      "id": "CVE-2026-55800",
+      "published": "2026-12-28T00:19:13.373",
       "severity": "N/A",
-      "description": "Vim is an open source, command line text editor. Prior to 9.2.1607, the Cucumber filetype plugin builds a glob pattern and a jump command from the directory of the feature file without escaping, so a backtick in the name of a parent directory is executed as a shell command when the user navigates to a step definition or uses omni completion."
-    },
-    {
-      "id": "CVE-2026-160609",
-      "published": "2026-12-27T19:18:12.530",
-      "severity": "MEDIUM (5.3)",
-      "description": "In wpa_supplicant 2.9 through 2.11, and hostap before 7edd350, the EAP-TEAP peer (src/eap_peer/eap_teap.c) answers a Basic-Password-Auth-Req from the TEAP server with the configured identity and password before any check of the configured inner method, so a phase2=\"auth=MSCHAPV2\" restriction does not stop it. A server that completes the TLS tunnel (a rogue access point when the network profile does not pin the server certificate, or a trusted server) receives the user's cleartext password, or the 16-byte NT hash when the profile stores only a password=hash: value, which is enough to log in with MSCHAPv2 as that user."
+      "description": "MinIO AIStor before RELEASE.2026-05-28T20-50-32Z does not consistently require the s3:ReplicateObject permission for writes that carry the X-Amz-Replication-Status request header. PutObject checked the permission only for the value REPLICA, and multipart-upload initiation (CreateMultipartUpload) and CopyObject did not check it at all. An authenticated user holding only s3:PutObject, plus s3:GetObject on the source object for CopyObject, can set the header to REPLICA or REPLICA-EDGE so that the server treats the written object as a replica: depending on the value and operation, the object is recorded as a replica, is excluded from the bucket's outbound replication, or is not held under the bucket's default Object Lock retention."
     }
   ]
 }
