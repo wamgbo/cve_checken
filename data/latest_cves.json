@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-28T22:15:17.565558+00:00",
+  "updated_at": "2026-12-29T06:49:39.489305+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-146563",
-      "published": "2026-12-28T21:18:08.127",
-      "severity": "N/A",
-      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against :nth-child, :has and sibling selectors.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor selectors that depend on the position of an element, the list of its siblings is built again for every candidate. For \":has\" the descendants of every candidate are searched, and in nested elements these overlap. Both take time quadratic in the number of elements.\n\nAn application that uses such a selector on HTML from an untrusted source can be blocked for seconds by a small document."
+      "id": "CVE-2026-118873",
+      "published": "2026-12-29T03:18:00.960",
+      "severity": "LOW (2.0)",
+      "description": "An improper access control vulnerability exists in the Market Service Module of the ZTE Z80 Ultra App Center. Successful exploitation may compromise integrity."
     },
     {
-      "id": "CVE-2026-146564",
-      "published": "2026-12-28T21:18:08.237",
-      "severity": "N/A",
-      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in deeply nested HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nStart tags such as li, dd, td and tr close an open element of the same kind. The search for it checks every ancestor up to the enclosing list or table, or to the root if there is none, so parsing takes time quadratic in the size of the document.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes."
+      "id": "CVE-2026-118874",
+      "published": "2026-12-29T03:18:01.140",
+      "severity": "MEDIUM (4.2)",
+      "description": "ZTE Z80 Ultra has an improper access control vulnerability in the card information acquisition interface. Successful exploitation of this vulnerability may compromise confidentiality."
     },
     {
-      "id": "CVE-2026-160284",
-      "published": "2026-12-28T21:18:18.243",
-      "severity": "N/A",
-      "description": "Mojo::DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comments or processing instructions.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor each \"<!--\" or \"<?\" the parser searches the rest of the document for the end of the token. When there is none it treats the \"<\" as text and repeats the search at the next one, in time quadratic in their number.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes."
+      "id": "CVE-2026-118875",
+      "published": "2026-12-29T03:18:01.343",
+      "severity": "MEDIUM (4.2)",
+      "description": "The ZTE Z80 Ultra App Center Download Service Module contains an improper access control vulnerability. Successful exploitation may affect integrity."
     },
     {
-      "id": "CVE-2026-160285",
-      "published": "2026-12-28T21:18:18.357",
-      "severity": "N/A",
-      "description": "Mojo::DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea elements, allowing cross-site scripting through sanitized HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nEntities in these elements are decoded when the document is parsed, and the decoded text is written out unescaped. An escaped end tag such as \"&lt;/title&gt;\" becomes a real one, and the text after it becomes markup.\n\nAn application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the browser of a user."
+      "id": "CVE-2026-118876",
+      "published": "2026-12-29T03:18:04.340",
+      "severity": "MEDIUM (4.2)",
+      "description": "ZTE Z80 Ultra has an improper access control vulnerability in the application center's app recommendation feature. Successful exploitation may compromise integrity."
     },
     {
-      "id": "CVE-2026-160786",
-      "published": "2026-12-28T21:18:20.790",
-      "severity": "MEDIUM (6.5)",
-      "description": "Typebot versions 2.26.0 prior to 3.21.0 contain a filter injection vulnerability in the NocoDB block's Search Records and Update Existing Record actions, where convertFilterToWhereClause() concatenates filter fields and values into the NocoDB where parameter without neutralizing NocoDB filter syntax. Unauthenticated remote attackers interacting with a published bot that uses a variable in a NocoDB block filter can supply an answer containing filter syntax to alter the query, causing the block to read or update records of the configured table that the filter was meant to exclude."
+      "id": "CVE-2026-118877",
+      "published": "2026-12-29T04:18:09.977",
+      "severity": "LOW (2.0)",
+      "description": "ZTE Z80 Ultra has an improper privilege control vulnerability in the App Center detail page component. Successful exploitation of this vulnerability may compromise integrity."
     },
     {
-      "id": "CVE-2026-161203",
-      "published": "2026-12-28T21:18:27.943",
-      "severity": "HIGH (7.5)",
-      "description": "ArangoDB is a native multi-model database for documents, graphs, and key-values. Prior to 3.12.12, the HTTP/2 request path buffers DATA frames without enforcing the per-request body-size limit used by HTTP/1.1, and authentication is deferred until the stream ends. An unauthenticated remote client can retain large bodies across streams and connections until the arangod process exhausts memory, causing a server-wide denial of service. This issue is fixed in version 3.12.12."
+      "id": "CVE-2026-156984",
+      "published": "2026-12-29T04:18:10.530",
+      "severity": "CRITICAL (9.6)",
+      "description": "The debug server under /debug/ is limited to root-org SERVER_ADMIN users. The server displays a number of debug \"profile\"s. The logs profile shows the server’s in-memory log ring. It is possible to inject unsanitized html into the server's log without authenticating, such that when viewed by the user XSS occurs."
     },
     {
-      "id": "CVE-2026-161245",
-      "published": "2026-12-28T21:18:30.530",
+      "id": "CVE-2026-156985",
+      "published": "2026-12-29T04:18:10.703",
+      "severity": "MEDIUM (5.5)",
+      "description": "When a child org uses a secret shared from the root org, Velociraptor returns a mutable Secret object itself. secret_modify() in the child org (allowed to the child org’s SERVER_ADMIN) then edits Users and Orgs on that object, modifying the object so other orgs and users get access."
+    },
+    {
+      "id": "CVE-2026-156986",
+      "published": "2026-12-29T04:18:10.880",
+      "severity": "MEDIUM (6.8)",
+      "description": "Velociraptor allows accessing files on the server's file store using the fs accessor. To prevent access to sensitive data  (including other org's data), the fs accessor masks part of the filestore with a prefix filter.  Due to incosistant case folding application it was possible to bypass this prefix filter using UTF characters. This allows read only access to usually protected areas of the filestore."
+    },
+    {
+      "id": "CVE-2026-161378",
+      "published": "2026-12-29T04:18:11.057",
+      "severity": "MEDIUM (4.2)",
+      "description": "ZTE Z80 Ultra has an improper access control vulnerability in its location-related interface. Successful exploitation may compromise confidentiality."
+    },
+    {
+      "id": "CVE-2026-161379",
+      "published": "2026-12-29T04:18:11.217",
       "severity": "LOW (3.1)",
-      "description": "In OpenSSH before 10.7, scp and sftp allow the server to specify whether a directory-only path shall be treated as a directory."
+      "description": "ZTE Z80 Ultra has an improper access control vulnerability in the application center's link redirection entry. Successful exploitation may compromise confidentiality and integrity."
     },
     {
-      "id": "CVE-2026-161246",
-      "published": "2026-12-28T21:18:30.697",
-      "severity": "LOW (2.2)",
-      "description": "In OpenSSH before 10.7, scp and sftp can use weak directory permissions for a recursive download, upload, or crossload."
+      "id": "CVE-2026-156987",
+      "published": "2026-12-29T05:20:00.607",
+      "severity": "MEDIUM (4.9)",
+      "description": "Velociraptor allows for managed secrets to be shared with users. Users should not be able to see the content of the secret (e.g. URL parameters, authorization headers etc). However the http_client() plugin echos some of the errors generated by the underlying Golang library which may include the URLs actually used. This leads to leaking of some of the secret fields (like URL, GET parameters)."
     },
     {
-      "id": "CVE-2026-161247",
-      "published": "2026-12-28T21:18:30.857",
-      "severity": "MEDIUM (4.2)",
-      "description": "In OpenSSH before 10.7, a recursive upload (with scp or sftp) can experience a race condition in which \"stat\" file metadata is mishandled. This occurs because LSETSTAT is not used."
-    },
-    {
-      "id": "CVE-2026-161248",
-      "published": "2026-12-28T21:18:31.033",
+      "id": "CVE-2026-156988",
+      "published": "2026-12-29T05:20:00.910",
       "severity": "MEDIUM (6.5)",
-      "description": "In OpenSSH before 10.7, scp and sftp, when -p is used, can produce world-writable files (mode 0666) if a server response lacks permission data."
+      "description": "The VQL query() plugin allows a user to run a query as another user given they have the impersonation permission. By impersonating an Root org admin, a user can run some sensitive plugins like (org_create, org_delete, user_grant etc) and affect orgs outside their control."
     },
     {
-      "id": "CVE-2026-161249",
-      "published": "2026-12-28T21:18:31.200",
-      "severity": "LOW (2.2)",
-      "description": "ssh-agent in OpenSSH before 10.7 can lose destination constraints when a second PKCS#11 provider with an identical key is loaded."
+      "id": "CVE-2026-156989",
+      "published": "2026-12-29T05:20:01.150",
+      "severity": "MEDIUM (4.3)",
+      "description": "The timeline_add() VQL function writes a child timeline into a notebook’s super timeline. It only requires the READ_RESULTS permission, even though it is able to modify the timeline."
     },
     {
-      "id": "CVE-2026-161250",
-      "published": "2026-12-28T21:18:31.367",
-      "severity": "MEDIUM (4.2)",
-      "description": "ssh-agent in OpenSSH before 10.7 incorrectly allows destination constraints to remain intact after a failed session-bind@openssh.com request."
+      "id": "CVE-2026-161408",
+      "published": "2026-12-29T05:20:03.493",
+      "severity": "HIGH (8.7)",
+      "description": "Koillection before 1.9.0 allows stored cross-site scripting (XSS) in lightbox captions on shared item and signature pages. An authenticated user can store HTML in a datum label or an item name. Koillection writes that value into the data-sub-html attribute of lightbox anchors, which Twig escapes for the attribute context, but lightGallery reads the decoded attribute value and inserts the caption as HTML with .html(subHtml). When a visitor opens the gallery on the shared page, including an anonymous visitor or an administrator, attacker-controlled JavaScript executes in the Koillection origin. With an authenticated victim, the script can read CSRF tokens, change the victim's password, and, for an administrator, take over the instance. No CSP is set on application pages. This is fixed in Koillection 1.9.0 by escaping the caption values."
     },
     {
-      "id": "CVE-2026-161251",
-      "published": "2026-12-28T21:18:31.547",
-      "severity": "LOW (3.6)",
-      "description": "ssh-agent in OpenSSH before 10.7 does not have a check, before each request, for whether a key has expired or has been dropped."
+      "id": "CVE-2026-161409",
+      "published": "2026-12-29T05:20:04.447",
+      "severity": "HIGH (7.7)",
+      "description": "Koillection before 1.9.0 allows server-side request forgery (SSRF) through redirects in the browser-based item scraper. The URL guard validates only the URL submitted by the user. Redirects and navigations are handled by ScrapingBrowser::forward(), which checks only the URL scheme and performs the request with the container-injected HTTP client instead of the NoPrivateNetworkHttpClient the class creates by default (the injected client is http_client.uri_template). A public URL returning a 302 redirect to an internal address, such as the http://127.0.0.1:2019/config/ URL, causes the server to fetch the internal service and return its response body in the scraped data. Any authenticated user can read internal HTTP services reachable from the server, including cloud metadata and internal admin APIs, bypassing a redirect patch in 1.8.6. SSRF is fixed in 1.9.0 by wrapping the injected HTTP client in NoPrivateNetworkHttpClient."
     },
     {
-      "id": "CVE-2026-161252",
-      "published": "2026-12-28T21:18:31.737",
-      "severity": "LOW (3.7)",
-      "description": "ssh-add in OpenSSH before 10.7 fails to consider revocation during loading of known_hosts entries for the destination constraints of an \"ssh-add -h\" action."
+      "id": "CVE-2026-103103",
+      "published": "2026-12-29T06:18:35.970",
+      "severity": "MEDIUM (4.1)",
+      "description": "A flaw was found in shim. A local attacker with administrative privileges can exploit this vulnerability to achieve arbitrary code execution or compromise boot integrity during system startup. This issue occurs because MokManager reuses an unreset buffer size value when reading consecutive authentication variables from Unified Extensible Firmware Interface (UEFI) non-volatile storage, triggering a stack-based buffer overflow."
     },
     {
-      "id": "CVE-2026-161253",
-      "published": "2026-12-28T21:18:31.927",
-      "severity": "LOW (2.2)",
-      "description": "ssh-keygen in OpenSSH before 10.7 mishandles principal data in certain situations involving a comma, control character, or negated pattern."
+      "id": "CVE-2026-132050",
+      "published": "2026-12-29T06:18:36.280",
+      "severity": "N/A",
+      "description": "The WCFM  WordPress plugin through 1.6.3 does not check that a user is a vendor who owns the product before letting them create, modify or delete product data through its REST API, allowing any authenticated user, such as subscriber, to add or reprice variations on any vendor's products and to permanently delete arbitrary products."
     },
     {
-      "id": "CVE-2026-161255",
-      "published": "2026-12-28T21:18:32.103",
-      "severity": "LOW (3.6)",
-      "description": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options."
+      "id": "CVE-2026-132051",
+      "published": "2026-12-29T06:18:36.400",
+      "severity": "N/A",
+      "description": "The WCFM  WordPress plugin through 1.6.3 does not check that the user requesting a product enquiry through its REST API is the customer who submitted it or the vendor it was sent to, allowing any authenticated user, such as subscriber, to read every customer's enquiries, including private ones, along with the customer's name, email address and the reply thread."
     },
     {
-      "id": "CVE-2026-161256",
-      "published": "2026-12-28T21:18:32.273",
-      "severity": "LOW (3.6)",
-      "description": "ssh-keygen in OpenSSH before 10.7 has a chmod race condition related to the -R and -H options."
+      "id": "CVE-2026-132053",
+      "published": "2026-12-29T06:18:36.547",
+      "severity": "N/A",
+      "description": "The WCFM  WordPress plugin through 1.6.3 does not verify that a product belongs to the requesting vendor before returning or updating it through its REST API, allowing any user with a vendor account to read non-public data of other vendors' products and to modify any product and reassign it to themselves."
     },
     {
-      "id": "CVE-2026-161257",
-      "published": "2026-12-28T21:18:32.493",
-      "severity": "LOW (2.2)",
-      "description": "ssh-keygen in OpenSSH before 10.7 proceeds to use a FIDO resident key (i.e., one stored in a hardware authenticator's memory) even if there is a control character in its application string."
-    },
-    {
-      "id": "CVE-2026-161258",
-      "published": "2026-12-28T21:18:32.680",
-      "severity": "LOW (2.5)",
-      "description": "ssh-keysign in OpenSSH before 10.7 does not ensure that the local address of a socket (supplied by a caller) belongs to a local interface. It can allow use of an AF_UNIX socket."
-    },
-    {
-      "id": "CVE-2026-161260",
-      "published": "2026-12-28T21:18:32.847",
-      "severity": "LOW (2.5)",
-      "description": "ssh-keysign in OpenSSH before 10.7 incorrectly proceeds with use of a FIDO host key."
+      "id": "CVE-2026-87982",
+      "published": "2026-12-29T06:18:36.927",
+      "severity": "N/A",
+      "description": "The Social Login WordPress plugin through 5.10.0 does not validate that its social login callback was initiated by the browser being logged in, allowing an attacker to force a visitor to authenticate as a WordPress account the attacker controls (Login CSRF), after which personal data the victim enters in that account is readable by the attacker from a separate session."
     }
   ]
 }
