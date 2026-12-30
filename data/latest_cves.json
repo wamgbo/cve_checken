@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-29T23:22:04.631770+00:00",
+  "updated_at": "2026-12-30T05:52:46.872001+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-162278",
-      "published": "2026-12-29T22:19:39.713",
-      "severity": "HIGH (7.5)",
-      "description": "js-yaml is a JavaScript YAML parser and dumper. From 3.0.0 until 3.15.3 and 4.3.3, storeMappingPair() applies String(keyNode) to complex sequence mapping keys without bounding the number or total length of flat array elements. A crafted YAML document can use repeated alias references to a large scalar in multiple sequence keys, causing quadratic string-join work and retaining very large property names while bypassing the existing nested-array and duplicate-key checks. Services that parse attacker-controlled YAML with safeLoad() in version 3 or load() in version 4 can trigger V8 heap exhaustion and terminate the process with an uncatchable fatal error. This issue is fixed in versions 3.15.3 and 4.3.3."
-    },
-    {
-      "id": "CVE-2026-162279",
-      "published": "2026-12-29T22:19:39.913",
-      "severity": "N/A",
-      "description": "debug provides debugging functionality for Ruby. Prior to 1.11.2, debug does not enforce a configured connection cookie for DAP and CDP clients because those protocols cannot carry the cookie. When the remote debugger is explicitly opened over reachable TCP and the operator relies on --cookie, RUBY_DEBUG_COOKIE, or the cookie: option of DEBUGGER__.open for access control, a DAP or CDP client can connect without the cookie, obtain a full debugger session, and execute arbitrary Ruby code in the debuggee process. The default UNIX domain socket, TCP bound only to unreachable localhost, and debugger sessions opened without a cookie are not affected by this bypass. This issue is fixed in version 1.11.2."
-    },
-    {
-      "id": "CVE-2026-162280",
-      "published": "2026-12-29T22:19:40.053",
-      "severity": "N/A",
-      "description": "debug provides debugging functionality for Ruby. From 1.6.0 until 1.11.2, debug improperly accepts an rdbg greeting that sends cookie: - or omits the cookie option instead of requiring the configured connection cookie. When the remote debugger is explicitly opened over reachable TCP and the operator relies on --cookie, RUBY_DEBUG_COOKIE, or the cookie: option of DEBUGGER__.open for access control, an unauthenticated client can obtain a full debugger session and execute arbitrary Ruby code in the debuggee process. The default UNIX domain socket, TCP bound only to unreachable localhost, and debugger sessions opened without a cookie are not affected by this bypass. This issue is fixed in version 1.11.2."
-    },
-    {
-      "id": "CVE-2026-162284",
-      "published": "2026-12-29T22:19:40.183",
-      "severity": "MEDIUM (4.4)",
-      "description": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.0.1 until 7.1.6, escapeFunctionBody() in index.js on the default escaping path does not neutralize an HTML comment opener followed by a script start tag in serialized function source. When the output is embedded in an HTML script element without additional output escaping, this sequence can put the HTML tokenizer into script-data double-escaped state, causing the consumer's closing script tag to be treated as text. The remainder of the page can be swallowed into the script element, preventing later HTML content from rendering and later inline scripts from executing. The issue is limited to function bodies whose source text can be influenced by an attacker, and it does not demonstrate script execution or affect ordinary non-function values. This issue is fixed in version 7.1.6."
-    },
-    {
-      "id": "CVE-2026-162287",
-      "published": "2026-12-29T22:19:40.357",
-      "severity": "MEDIUM (5.9)",
-      "description": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.4 until 7.1.6, IS_PURE_FUNCTION and IS_ARROW_FUNCTION in index.js use an ambiguous repeated block-comment alternative while classifying function source. An attacker who can influence serialized function source can place many adjacent comments after an async prefix and force exponential regular-expression backtracking when the overall match fails. The processing occurs for every serialized function, including when unsafe: true is set, and can block the Node.js event loop for more than 10 seconds with a valid function source of about 150 bytes. This issue is fixed in version 7.1.6."
-    },
-    {
-      "id": "CVE-2026-162288",
-      "published": "2026-12-29T22:19:40.527",
-      "severity": "HIGH (8.1)",
-      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the lead.create.after and contacts.person.create.after event listeners write an attacker-controlled email_id into emails.lead_id or emails.person_id without calling preventUnauthorizedMailAccess(), and the public web form endpoint fails to filter the email_id parameter from requests. Attackers, including unauthenticated users submitting published web forms, can link an attacker-owned lead or person record to a victim's email to become a co-owner, gaining unauthorized read, modify, and delete access to the email thread and its attachments through persistent database writes."
-    },
-    {
-      "id": "CVE-2026-162289",
-      "published": "2026-12-29T22:19:40.703",
-      "severity": "HIGH (7.1)",
-      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the EmailController's store() method passes request()->all() directly to EmailRepository::create(), allowing mass assignment of lead_id, person_id, and parent_id fields on the Email model without ownership verification. Attackers can submit a POST request to admin/mail/create with an attacker-owned person_id alongside victim-owned lead_id and parent_id values to bypass preventUnauthorizedMailAccess() checks and read other users' private emails, leads, and contact details through the EmailResource response."
-    },
-    {
-      "id": "CVE-2026-162290",
-      "published": "2026-12-29T22:19:40.873",
-      "severity": "MEDIUM (6.5)",
-      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains a missing authorization vulnerability that allows scope-restricted users with mailbox access to read emails outside their data scope because EmailDataGrid::prepareQueryBuilder() fails to apply the bouncer()->getAuthorizedUserIds() filter applied elsewhere. Attackers can request the admin mail inbox endpoint as an AJAX JSON request or use CSV/XLS export to disclose the subjects and full reply bodies of every lead-linked and person-linked email across the installation, including those owned by other users."
-    },
-    {
-      "id": "CVE-2026-162291",
-      "published": "2026-12-29T22:19:41.047",
-      "severity": "HIGH (7.1)",
-      "description": "Krayin CRM (krayin/laravel-crm) by Webkul, before version 2.2.8, contains an authorization bypass vulnerability where the QuoteController's create(), store() and update() methods load leads from the request parameter lead_id without calling the preventUnauthorizedAccess() check applied elsewhere. Attackers with scope-restricted access can supply a victim's lead_id to read private deal pricing, contact details and billing information, and can attach unauthorized quotes to leads they are not permitted to access."
-    },
-    {
-      "id": "CVE-2026-162292",
-      "published": "2026-12-29T22:19:41.220",
-      "severity": "MEDIUM (5.6)",
-      "description": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.6, serialize() emits an own __proto__ data property with non-computed object-literal syntax. When the output is evaluated or embedded in a script element, JavaScript interprets that property as a prototype setter instead of creating the original own property. An attacker-controlled __proto__ value can therefore add inherited properties to the revived object, alter operations such as string conversion, or remove expected Object.prototype methods, although the global Object.prototype is not polluted. This issue is fixed in version 7.1.6."
-    },
-    {
-      "id": "CVE-2026-162293",
-      "published": "2026-12-29T22:19:41.440",
-      "severity": "MEDIUM (5.9)",
-      "description": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. From 7.1.1 until 7.1.6, STRING_OR_COMMENT_REGEXP in escapeFunctionBody() within index.js ambiguously interprets bracket expressions after a slash while scanning serialized function source. A valid function containing a division expression followed by repeated bracket expressions and no later closing slash can force catastrophic regular-expression backtracking before output is emitted. Applications that serialize attacker-influenced function source with the default safe path can have the Node.js event loop blocked for seconds or longer, while ordinary JSON-only input does not reach this path. This issue is fixed in version 7.1.6."
-    },
-    {
-      "id": "CVE-2026-162294",
-      "published": "2026-12-29T22:19:41.640",
-      "severity": "HIGH (8.1)",
-      "description": "Serialize JavaScript serializes JavaScript values to a superset of JSON that includes regular expressions and functions. Prior to 7.1.5, serialize() reads the space, isJSON, unsafe, and ignoreFunction options through the prototype chain. If another vulnerability pollutes Object.prototype, attacker-selected inherited option values can be applied to calls that did not set them. A polluted space value can insert executable syntax into output that is later evaluated, while a polluted unsafe value can disable HTML escaping and permit cross-site scripting when output is embedded in a script element. This issue is fixed in version 7.1.5."
-    },
-    {
-      "id": "CVE-2026-89018",
-      "published": "2026-12-29T22:19:41.850",
-      "severity": "HIGH (7.5)",
-      "description": "Skyline DataMiner Orchestrator contains a missing authorization vulnerability in its deployment handling that allows attackers with access to the DataMiner NATS message bus to execute arbitrary code as NT AUTHORITY\\SYSTEM. The Orchestrator accepts deployment requests from any client on the message bus without authorizing the producer and performs no package signature or trusted-publisher validation, so an attacker can discover a node, upload an arbitrary MSI with a self-supplied checksum, and request its installation, which the LocalSystem service runs through msiexec.exe. Combined with CVE-2026-89017, which discloses message bus credentials without authentication, this gives unauthenticated remote code execution."
-    },
-    {
-      "id": "CVE-2026-161531",
-      "published": "2026-12-29T23:18:09.977",
-      "severity": "CRITICAL (10.0)",
-      "description": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. The exploit has been publicly disclosed and may be utilized. TRENDnet confirmed that the TEW-673GRU has been EOL since 2012 and that there is no way for them to check whether such a vulnerability exists or any method for them to patch the potential vulnerability, confirming that no fix is planned for this product. This vulnerability only affects products that are no longer supported by the maintainer."
-    },
-    {
-      "id": "CVE-2026-161535",
-      "published": "2026-12-29T23:18:10.260",
+      "id": "CVE-2026-161587",
+      "published": "2026-12-30T02:20:54.133",
       "severity": "MEDIUM (6.3)",
-      "description": "A weakness has been identified in Pimcore. This impacts the function getPhpDocClassString of the file models/DataObject/ClassDefinition/Data.php of the component DataObject Class Definition. Executing a manipulation of the argument classes can lead to code injection. The attack may be performed from remote. The exploit has been made available to the public and could be used for attacks. Upgrading to version 2026.3.0 will fix this issue. This patch is called 030c9f21f94c02e8d3bbefc7199196742e715366. Upgrading the affected component is recommended."
+      "description": "A vulnerability has been found in devopspolis secrets-replicator up to 0.6.0. Affected by this vulnerability is an unknown functionality of the file sam_template.yml. The manipulation leads to improper privilege management. The attack can be initiated remotely. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-161536",
-      "published": "2026-12-29T23:18:10.560",
+      "id": "CVE-2026-161588",
+      "published": "2026-12-30T02:20:54.387",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4. Affected by this issue is the function get_model_by_ws of the file backend/apps/mcp/mcp.py of the component MCP API. The manipulation of the argument oid results in missing authorization. The attack can be launched remotely. The exploit has been made public and could be used. The patch is identified as d540309072e1d3f6d6a0248f27fc272a67b98c92. Applying a patch is advised to resolve this issue."
+    },
+    {
+      "id": "CVE-2026-161589",
+      "published": "2026-12-30T02:20:54.660",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was determined in Dataease SQLBot 1.10.4. This affects the function getApp of the file backend/apps/system/api/assistant.py of the component Embedded Application Authentication. This manipulation of the argument appId causes information disclosure. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-161590",
+      "published": "2026-12-30T02:20:55.003",
       "severity": "MEDIUM (4.3)",
-      "description": "A security vulnerability has been detected in DRYTRIX TimeTracker up to 5.22.0. Affected is the function send_invoice_peppol_api of the file app/routes/api_v1_invoices.py of the component Invoices API v1. The manipulation leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 5.23.0 is able to address this issue. The identifier of the patch is c5ff0eba3b770070373bc4e57034aa13863e65b2. It is recommended to upgrade the affected component."
+      "description": "A vulnerability was identified in Dataease SQLBot up to 1.10.4. This vulnerability affects the function option_user of the file backend/apps/system/api/workspace.py of the component Workspace Membership API. Such manipulation of the argument keyword leads to information disclosure. The attack may be launched remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-161537",
-      "published": "2026-12-29T23:18:10.817",
+      "id": "CVE-2026-162317",
+      "published": "2026-12-30T02:20:55.470",
+      "severity": "MEDIUM (5.9)",
+      "description": "The OneAPI has an Inadequate Encryption Strength vulnerability. Unauthenticated remote attackers can capture the network traffic, recover the encryption key in a short time, decrypt the communication, and obtain user credentials."
+    },
+    {
+      "id": "CVE-2026-161591",
+      "published": "2026-12-30T03:23:44.273",
+      "severity": "MEDIUM (4.3)",
+      "description": "A security flaw has been discovered in Dataease SQLBot up to 1.10.4. This issue affects the function async_wrapper/sync_wrapper of the file backend/common/audit/schemas/logger_decorator.py of the component System Log Audit Decorator. Performing a manipulation results in handling of exceptional conditions. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits acceptance."
+    },
+    {
+      "id": "CVE-2026-161845",
+      "published": "2026-12-30T03:23:44.523",
       "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was detected in DRYTRIX TimeTracker up to 5.22.0. Affected by this vulnerability is the function list_payments/get_payment/create_payment/update_payment/delete_payment of the file app/routes/api_v1_payments.py of the component Payments API. The manipulation results in missing authorization. It is possible to launch the attack remotely. The exploit is now public and may be used. Upgrading to version 5.23.0 addresses this issue. The patch is identified as c5ff0eba3b770070373bc4e57034aa13863e65b2. Upgrading the affected component is advised."
+      "description": "A vulnerability was found in Xinhu RockOA up to 2.7.7. This affects the function gethighwhere of the file webmain/model/flow/flow.php of the component Advanced Search. Performing a manipulation results in sql injection. The attack is possible to be carried out remotely. The vendor was contacted early about this disclosure but did not respond in any way."
     },
     {
-      "id": "CVE-2026-18921",
-      "published": "2026-12-29T23:18:20.400",
+      "id": "CVE-2026-161846",
+      "published": "2026-12-30T03:23:44.783",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was determined in Xinhu RockOA up to 2.7.7. This vulnerability affects the function savemoresetAjax/getshtmlAction of the file webmain/system/cog/cogAction.php. Executing a manipulation of the argument savefiletype/surl can lead to improper control of filename for include/require statement in php program. The attack may be performed from remote. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-161847",
+      "published": "2026-12-30T03:23:45.050",
+      "severity": "MEDIUM (6.3)",
+      "description": "A vulnerability was identified in Xinhu RockOA up to 2.7.7. This issue affects the function Login of the file webmain/model/reimplat/oauthModel.php. The manipulation of the argument platsign leads to authentication bypass by spoofing. It is possible to initiate the attack remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-161848",
+      "published": "2026-12-30T04:18:13.300",
+      "severity": "MEDIUM (5.3)",
+      "description": "A security flaw has been discovered in Xinhu Rainrock RockOA 2.7.6. Impacted is the function bcstateAction of the file webmain/task/api/orderAction.php. The manipulation results in missing authentication. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-161849",
+      "published": "2026-12-30T04:18:13.570",
+      "severity": "MEDIUM (4.3)",
+      "description": "A security vulnerability has been detected in Xinhu RockOA up to 2.7.7. The impacted element is the function initsetAction/inauthAction of the file webmain/task/api/loginAction.php. Such manipulation of the argument callback leads to cross site scripting. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-161850",
+      "published": "2026-12-30T04:18:13.820",
+      "severity": "MEDIUM (4.4)",
+      "description": "A vulnerability was detected in QiAnXin QAX Security 6.12.85.2025. This affects an unknown function in the library QKSecureIO.sys of the component Mini Filter Driver. Performing a manipulation results in improper access controls. The attack needs to be approached locally. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-161851",
+      "published": "2026-12-30T04:18:14.097",
+      "severity": "MEDIUM (4.3)",
+      "description": "A flaw has been found in wpdebuglog File Upload Plugin up to 1.1.4 on WordPress. This impacts the function get_dismiss_admin_url of the file upload.php of the component WPForms Form Builder Field Options Panel. Executing a manipulation can lead to cross site scripting. The attack may be launched remotely. Upgrading to version 1.1.5 will fix this issue. It is advisable to upgrade the affected component. The vendor was contacted early about this disclosure."
+    },
+    {
+      "id": "CVE-2026-160199",
+      "published": "2026-12-30T05:19:36.413",
       "severity": "N/A",
-      "description": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority."
+      "description": "iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from terminal output without verifying their origin, and reuses them in a local command without proper quoting. An attacker who can get text printed in the terminal, or who controls an SSH server, can run a command on the user's Mac when the user then chooses Split Pane, Duplicate Session, or Clone Session. The issue is fixed in 3.7.11 and 3.7.11beta2."
     },
     {
-      "id": "CVE-2026-63468",
-      "published": "2026-12-29T23:18:20.830",
-      "severity": "CRITICAL (9.1)",
-      "description": "Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, the /xacml/policies import endpoint allows a realm administrator to select Java classes through the DataType attribute of AttributeValue elements in an imported XACML policy. XACMLPrivilegeUtils.createDefaultObject() invokes Class.forName(className).newInstance() before checking the entitlement type, so static initializers and no-argument constructors execute before a later instanceof check can reject the class. The ResourceAttributeUtil resource-attribute path exposes a related sink through the same import. A class must be present on the OpenAM classpath with a no-argument constructor, and importing a crafted policy can escalate policy-administration privileges to code execution on the OpenAM host. This issue is fixed in version 16.1.2."
+      "id": "CVE-2026-161852",
+      "published": "2026-12-30T05:19:36.907",
+      "severity": "LOW (3.5)",
+      "description": "A vulnerability has been found in JohnCMS 9.x. Affected is an unknown function of the file system/src/Comments.php of the component Comment Handler. The manipulation leads to cross site scripting. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. Upgrading to version 10.0.0 is able to address this issue. The identifier of the patch is 96d1d03a203fdc836a2dbd5bbd473a8ef21d592d. You should upgrade the affected component."
     },
     {
-      "id": "CVE-2026-87717",
-      "published": "2026-12-29T23:18:21.707",
-      "severity": "N/A",
-      "description": "NASA CryptoLib versions 1.5.0 through 1.5.2 do not validate mandatory TC authentication bit mask coverage. An authentication-only Security Association with an all-zero mask produces an authentication payload independent of frame contents. An attacker able to observe a valid frame and replace a same-length frame in the same authentication context can reuse its MAC, causing CryptoLib to accept modified TC data. Exploitation requires the invalid mask to be active."
+      "id": "CVE-2026-162033",
+      "published": "2026-12-30T05:19:37.300",
+      "severity": "MEDIUM (6.3)",
+      "description": "A weakness has been identified in ScadaBR 1.2. The impacted element is the function restoreFiles of the file ZIPProjectManager.java of the component Project Import. Executing a manipulation can lead to path traversal. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-162034",
+      "published": "2026-12-30T05:19:37.657",
+      "severity": "MEDIUM (5.3)",
+      "description": "A security vulnerability has been detected in Gurux GuruxDLMS.c 9.0.2611.3001. This affects the function cosem_setPushSetup of the file development/src/gxsetmalloc.c. The manipulation leads to out-of-bounds write. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 9.0.2612.0401 mitigates this issue. The identifier of the patch is ea893a2559a337597ac1a8cebe4f60a81dba8abe. It is recommended to upgrade the affected component."
+    },
+    {
+      "id": "CVE-2026-162035",
+      "published": "2026-12-30T05:19:38.027",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was detected in CatchAdmin 1.2.0/1.2.1. This impacts the function install of the file src/Support/ComposerPackageInstaller.php of the component Plugin Installer. The manipulation of the argument Name results in os command injection. The attack may be launched remotely. The exploit is now public and may be used."
+    },
+    {
+      "id": "CVE-2026-162324",
+      "published": "2026-12-30T05:19:38.430",
+      "severity": "HIGH (8.1)",
+      "description": "musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multiple integer overflows, possibly leading to incorrect allocation sizes and out-of-bounds heap writes. NOTE: this issue exists because of an incomplete fix for CVE-2026-107891 that did not consider a certain \"n=2048, k=512\" case."
+    },
+    {
+      "id": "CVE-2026-162325",
+      "published": "2026-12-30T05:19:38.700",
+      "severity": "MEDIUM (6.6)",
+      "description": "musl libc before 1.2.7 accepts Netlink packets without performing nl_pid and MSG_TRUNC checks, which may (for example) allow CAP_NET_ADMIN processes to write to unintended memory locations and change a program's flow of control, when getifaddrs or if_nameindex is called."
     }
   ]
 }
