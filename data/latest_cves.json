@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-30T13:58:36.034437+00:00",
+  "updated_at": "2026-12-30T23:42:25.374900+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-156523",
-      "published": "2026-12-30T13:18:07.400",
+      "id": "CVE-2026-162411",
+      "published": "2026-12-30T22:19:15.827",
+      "severity": "MEDIUM (4.3)",
+      "description": "A flaw has been found in SourceCodester Comment System 1.0. This issue affects some unknown processing of the file endpoint/add-reply.php of the component Reply Creation Endpoint. Executing a manipulation of the argument replier/reply can lead to cross site scripting. The attack may be performed from remote. The exploit has been published and may be used."
+    },
+    {
+      "id": "CVE-2026-162412",
+      "published": "2026-12-30T22:19:16.097",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability has been found in SourceCodester Comment System 1.0. Impacted is an unknown function of the file endpoint/update-reply.php. The manipulation leads to missing authorization. It is possible to initiate the attack remotely. The exploit has been disclosed to the public and may be used."
+    },
+    {
+      "id": "CVE-2026-162729",
+      "published": "2026-12-30T22:19:17.167",
       "severity": "N/A",
-      "description": "This vulnerability exists in the KFinKart application due to insufficient object level authorization checks in certain API endpoints. An authenticated remote attacker could exploit this vulnerability by manipulating object identifiers in API requests to access information belonging to other users on the targeted application.\n\nSuccessful exploitation of this vulnerability could allow the attacker the attacker to gain unauthorized access to information beyond their authorized scope on the targeted application."
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 6.6.1 until 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma running on JRuby, Ruby 3.0, or Ruby 3.1 uses an end-anchored regular expression with quadratic failed-match behavior when formatting the error for a malformed request-line protocol. The same mechanism affects Transfer-Encoding list-element trimming from 7.0.0 and the chunk size before a chunk extension in 8.2.0. An unauthenticated client that reaches Puma directly or through a layer-4 load balancer can supply a long blank run followed by another character, consuming a worker or reactor thread for many seconds and delaying other connections; a header value may be up to about 80 KB, while the request-line and chunk-size forms must arrive in one read of at most 64 KB. Ruby 3.2 and later and TruffleRuby are not affected, and an HTTP reverse proxy that rejects oversized lines prevents the demonstrated requests from reaching Puma. This issue is fixed in versions 7.2.5, 8.0.6, 8.1.5, and 8.2.1."
     },
     {
-      "id": "CVE-2026-158184",
-      "published": "2026-12-30T13:18:09.740",
-      "severity": "HIGH (7.1)",
-      "description": "Authentication Bypass by Alternate Name vulnerability in Station Mesh Maillon Mesh maillon-mesh allows Authentication Abuse.This issue affects Maillon Mesh: from n/a through 0.4.0."
-    },
-    {
-      "id": "CVE-2026-158489",
-      "published": "2026-12-30T13:18:09.937",
-      "severity": "HIGH (8.8)",
-      "description": "Deserialization of Untrusted Data vulnerability in VillaTheme 9Map 9map-map-multi-locations allows Object Injection.This issue affects 9Map: from n/a before 1.0.8."
-    },
-    {
-      "id": "CVE-2026-159720",
-      "published": "2026-12-30T13:18:10.123",
-      "severity": "HIGH (8.8)",
-      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Cusmin Absolutely Glamorous Custom Admin ag-custom-admin allows Cross Site Request Forgery.This issue affects Absolutely Glamorous Custom Admin: from n/a before 7.2.9."
-    },
-    {
-      "id": "CVE-2026-159727",
-      "published": "2026-12-30T13:18:10.313",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Lab WP-Lister Lite for eBay wp-lister-for-ebay allows Reflected XSS.This issue affects WP-Lister Lite for eBay: from n/a before 3.8.17.5."
-    },
-    {
-      "id": "CVE-2026-159729",
-      "published": "2026-12-30T13:18:10.510",
-      "severity": "HIGH (8.8)",
-      "description": "Deserialization of Untrusted Data vulnerability in Ruben Garcia GamiPress gamipress allows Object Injection.This issue affects GamiPress: from n/a through 8.2.8."
-    },
-    {
-      "id": "CVE-2026-159730",
-      "published": "2026-12-30T13:18:10.703",
-      "severity": "CRITICAL (9.8)",
-      "description": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7."
-    },
-    {
-      "id": "CVE-2026-159745",
-      "published": "2026-12-30T13:18:10.890",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Epiphyt Block Control block-control allows Stored XSS.This issue affects Block Control: from n/a before 2.0.2."
-    },
-    {
-      "id": "CVE-2026-159746",
-      "published": "2026-12-30T13:18:11.097",
-      "severity": "CRITICAL (9.3)",
-      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Mailster WP Mailster wp-mailster allows SQL Injection.This issue affects WP Mailster: from n/a through 1.9.2.0."
-    },
-    {
-      "id": "CVE-2026-159750",
-      "published": "2026-12-30T13:18:11.903",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPXPO WowStore product-blocks allows Stored XSS.This issue affects WowStore: from n/a through 4.6.11."
-    },
-    {
-      "id": "CVE-2026-159755",
-      "published": "2026-12-30T13:18:12.100",
-      "severity": "CRITICAL (9.8)",
-      "description": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2."
-    },
-    {
-      "id": "CVE-2026-159763",
-      "published": "2026-12-30T13:18:12.293",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pluginandplay Post Slider and Carousel with Widget – A Responsive Post Slider post-slider-and-carousel allows Reflected XSS.This issue affects Post Slider and Carousel with Widget – A Responsive Post Slider: from n/a through 3.5.9."
-    },
-    {
-      "id": "CVE-2026-159783",
-      "published": "2026-12-30T13:18:12.473",
-      "severity": "HIGH (7.1)",
-      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Lab WP-Lister Lite for Amazon wp-lister-for-amazon allows Reflected XSS.This issue affects WP-Lister Lite for Amazon: from n/a before 2.9.6."
-    },
-    {
-      "id": "CVE-2026-160019",
-      "published": "2026-12-30T13:18:12.663",
-      "severity": "CRITICAL (9.8)",
-      "description": "Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1."
-    },
-    {
-      "id": "CVE-2026-162132",
-      "published": "2026-12-30T13:18:13.123",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was detected in Achal Dhir Open DHCP Server 2.01. The impacted element is the function sdmess of the file OpenDHCPServer.cpp of the component BOOTP/DHCP. The manipulation results in out-of-bounds read. The attacker must have access to the local network to execute the attack. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-162133",
-      "published": "2026-12-30T13:18:13.390",
-      "severity": "HIGH (7.5)",
-      "description": "A flaw has been found in Achal Dhir Open DHCP Server 2.01. This affects the function procHTTP of the file OpenDHCPServer.cpp of the component HTTP Interface. This manipulation causes missing release of resource. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-162134",
-      "published": "2026-12-30T13:18:13.737",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability has been found in Achal Dhir Open DHCP Server 2.01. This impacts the function sendStatus of the file OpenDHCPServer.cpp of the component HTTP Lease Status Page. Such manipulation leads to cross site scripting. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-162170",
-      "published": "2026-12-30T13:18:14.030",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability has been found in Unleash up to 8.3.1. The impacted element is an unknown function of the file src/lib/middleware/rbac-middleware.ts of the component RBAC Middleware. The manipulation leads to uncaught exception. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 8.4.0 is sufficient to resolve this issue. The identifier of the patch is 201545926a213d631409683bb15fd359dd9213b4. Upgrading the affected component is advised."
-    },
-    {
-      "id": "CVE-2026-162418",
-      "published": "2026-12-30T13:18:14.333",
+      "id": "CVE-2026-162730",
+      "published": "2026-12-30T22:19:17.320",
       "severity": "N/A",
-      "description": "This vulnerability exists in the CrelioHealth LIMS due to insufficient authorization checks in the patient report tracking API. An unauthenticated remote attacker could exploit this vulnerability by manipulating parameters in the API requests to access patient reports belonging to affected laboratory accounts on the targeted system.\nSuccessful exploitation of this vulnerability could allow the attacker to obtain protected health information of patients and diagnostic test details associated with affected laboratory accounts on the targeted application."
+      "description": "Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.5, 8.0.6, 8.1.5, and 8.2.1, Puma reads and decodes Transfer-Encoding: chunked request bodies in Client#read_chunked_body and Client#eagerly_finish until the socket becomes empty. An unauthenticated client that continuously sends 1-byte chunks at least as fast as one server CPU core can decode them can keep the reactor thread inside the read loop, delaying connections held by that reactor while complete requests arriving in one read on a new plain TCP connection may still be served. Sending more concurrent streams than the configured number of threads can instead occupy every thread-pool worker. Directly reachable deployments and deployments behind a layer-4 load balancer are affected, whereas an HTTP reverse proxy that buffers or re-chunks request bodies removes the demonstrated trigger. This issue is fixed in versions 7.2.5, 8.0.6, 8.1.5, and 8.2.1."
     },
     {
-      "id": "CVE-2026-89220",
-      "published": "2026-12-30T13:18:14.723",
+      "id": "CVE-2026-162778",
+      "published": "2026-12-30T22:19:17.480",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, Puma starts an optional TCP or TLS control server without passing the configured environment, causing malformed requests that fail during parsing before the control application checks its token to receive error bodies containing Ruby stack traces in every environment, including production. An unauthenticated client that can reach the control listener can learn absolute Puma and Ruby installation paths, Puma version information, and internal file names and line numbers; Unix-socket control servers are outside the advisory's remote-attacker model. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3."
+    },
+    {
+      "id": "CVE-2026-162779",
+      "published": "2026-12-30T22:19:17.630",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, Puma parses an absolute-form request target with Ruby URI.parse, and URI::FTP#path removes a leading slash and decodes a leading %2F before Puma populates REQUEST_PATH and PATH_INFO. When a forwarding proxy or WAF applies a path-based rule to the target as written but passes an FTP-scheme absolute URI to Puma, an unauthenticated client can cause the application to receive a protected path different from the path evaluated by the intermediary; deployments without such a rule or with a proxy that rewrites the target to origin form are not affected. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3."
+    },
+    {
+      "id": "CVE-2026-162781",
+      "published": "2026-12-30T22:19:17.793",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 5.6.0 until 7.2.4, 8.0.5, and 8.1.3, an MRI Puma ssl:// or ssl_bind listener with no cert and key, a loaded localhost gem, and verify_mode=peer or verify_mode=force_peer builds its TLS context from the gem's certificate without applying the bind's remaining TLS options. A remote client can therefore connect without an acceptable client certificate, or with a certificate not signed by the configured ca; binds with their own certificate and key, JRuby, and the default non-SSL configuration are not affected. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3."
+    },
+    {
+      "id": "CVE-2026-162782",
+      "published": "2026-12-30T22:19:17.950",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.4, 8.0.5, and 8.1.3, ErrorLogger#title in lib/puma/error_logger.rb writes the request target, protocol version, and exception message of an HTTP parse error entry to the error log, which is stderr by default, without escaping control characters. An unauthenticated client can send a request target containing terminal escape sequences, which are written to the log on every Ruby version. On Ruby 3.0, Ruby 3.1, and JRuby 9.4, where Exception#inspect does not escape line breaks, each line of a request with a malformed header is also written as a separate log line, allowing the client to add entries that appear to come from Puma or the application. Existing log entries are not modified or removed. This issue is fixed in versions 7.2.4, 8.0.5, and 8.1.3."
+    },
+    {
+      "id": "CVE-2026-162413",
+      "published": "2026-12-30T23:21:05.090",
+      "severity": "MEDIUM (6.5)",
+      "description": "A vulnerability was found in SourceCodester Comment System Using PHP 1.0. The affected element is an unknown function of the file endpoint/delete-reply.php. The manipulation of the argument reply results in missing authorization. It is possible to launch the attack remotely. The exploit has been made public and could be used."
+    },
+    {
+      "id": "CVE-2026-162414",
+      "published": "2026-12-30T23:21:05.370",
+      "severity": "MEDIUM (5.3)",
+      "description": "A vulnerability was determined in b4rtaz distributed-llama up to 0.17.1. The impacted element is the function NnNetwork::serve of the file src/nn/nn-network.cpp. This manipulation causes null pointer dereference. The attack can be initiated remotely. Upgrading to version 0.17.2 is sufficient to resolve this issue. Patch name: 88e1cf3435a97c66472089afb5a2ba88f8144ea9. Upgrading the affected component is advised."
+    },
+    {
+      "id": "CVE-2026-162415",
+      "published": "2026-12-30T23:21:05.670",
       "severity": "HIGH (7.5)",
-      "description": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to read arbitrary single-line local files and perform SSRF via a crafted XML request parameter combined with __handleComplex=true on a public requestable, or via legacy XML project import by users with the PROJECTS_VIEW role."
+      "description": "A security flaw has been discovered in Tenda AC18 15.03.05.19(6318). This impacts the function formGetDhcpServer of the component httpd. Performing a manipulation of the argument dhcps.start results in stack-based buffer overflow. The attack may be initiated remotely. The exploit has been released to the public and may be used for attacks."
+    },
+    {
+      "id": "CVE-2026-162416",
+      "published": "2026-12-30T23:21:05.933",
+      "severity": "HIGH (7.5)",
+      "description": "A vulnerability was identified in TOTOLINK EX200 5.2.3c.7200_B20190524. This affects the function setWiFiRepeaterConfig in the library lib/cste_modules/wireless.so. Such manipulation of the argument apcliKey leads to stack-based buffer overflow. The attack can be launched remotely. The exploit is publicly available and might be used."
+    },
+    {
+      "id": "CVE-2026-162783",
+      "published": "2026-12-30T23:21:06.203",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.3, 8.0.4, and 8.1.2, Puma's MRI MiniSSL extension checks SSL_want_read() before SSL_get_error() after a fatal TLS record error, misclassifying the failure as a request for more data and retaining all subsequent client input in an OpenSSL buffer that is never read again. An unauthenticated client can therefore cause excessive memory consumption on an ssl:// or ssl_bind listener until first_data_timeout closes the connection; plain TCP and Unix binds and JRuby's separate TLS implementation are not affected. This issue is fixed in versions 7.2.3, 8.0.4, and 8.1.2."
+    },
+    {
+      "id": "CVE-2026-162785",
+      "published": "2026-12-30T23:21:06.460",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 8.0.0 until 8.0.4 and 8.1.2, Puma's JRuby HTTP parser matches incoming header names against request-line environment keys, allowing unauthenticated headers such as Query-String and Request-Path to overwrite QUERY_STRING and PATH_INFO. An application behind a proxy, WAF, or firewall that makes decisions from the original request line can therefore receive a different path or query from the value evaluated by the intermediary; MRI and Puma 7.x on JRuby are not affected. This issue is fixed in versions 8.0.4 and 8.1.2."
+    },
+    {
+      "id": "CVE-2026-162791",
+      "published": "2026-12-30T23:21:07.073",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. Prior to 7.2.2 and 8.0.3, Puma immediately retries accept after EMFILE leaves a connection in the listen backlog, causing the still-readable listener to enter a tight loop that logs every failure. An unauthenticated client that can connect directly can hold enough idle connections to exhaust the process file descriptors, produce log data as fast as Puma can write it, potentially fill the disk, and cause a logging error to terminate the thread that accepts new connections; a proxy or load balancer that limits direct connections prevents the trigger. This issue is fixed in versions 7.2.2 and 8.0.3."
+    },
+    {
+      "id": "CVE-2026-162792",
+      "published": "2026-12-30T23:21:07.220",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 3.12.0 until 7.2.2 and 8.0.3, Puma decodes SSL bind query values as HTML form data, converting a literal + in ssl_cipher_filter into a space before passing the expression to OpenSSL. Because plus means intersection and space means union in an OpenSSL cipher string, a configured filter such as AES+SHA can accept many more cipher suites than intended, including suites without forward secrecy, without a warning or visible startup change; filters without plus signs, TLS 1.3 ssl_ciphersuites, and JRuby ssl_cipher_list are not affected. This issue is fixed in versions 7.2.2 and 8.0.3."
+    },
+    {
+      "id": "CVE-2026-162793",
+      "published": "2026-12-30T23:21:07.353",
+      "severity": "HIGH (7.1)",
+      "description": "Faveo Helpdesk is an open source ticketing system. Prior to version 2.0.4.B.1, the `close` handler in the agent `TicketController` (`POST /ticket/close/{id}`) does not apply the department and assignment check (`authorizeTicketAccess`) that sibling handlers such as `delete` and `thread` enforce. An authenticated agent can close a ticket that belongs to another department and is not assigned to them; the action also records an internal thread entry and sends a status-change notification to the ticket owner. This issue has been fixed in version 2.0.4.B.1."
+    },
+    {
+      "id": "CVE-2026-162794",
+      "published": "2026-12-30T23:21:07.537",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 3.8.0 until 7.2.2 and 8.0.3, Puma can perform blocking, timeout-free writes from its single reactor thread when sending HTTP/1.1 100 Continue, 408 Request Timeout, or parse-error responses. An unauthenticated client can pipeline a request that fills the connection send buffer, stop reading, and then cause a reactor-path response write to block, preventing that worker from reading or timing out keep-alive, partially received, and TLS-handshake connections; complete one-read requests may still be served, and a response-buffering reverse proxy prevents the demonstrated trigger. This issue is fixed in versions 7.2.2 and 8.0.3."
+    },
+    {
+      "id": "CVE-2026-162795",
+      "published": "2026-12-30T23:21:07.673",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 5.0.3 until 7.2.2 and 8.0.3, Puma sorts the reactor’s waiting-connection queue only when new connections arrive but extends an existing connection’s first_data_timeout or persistent_timeout deadline whenever it sends data. An unauthenticated client that sends roughly one byte per timeout interval without completing a request can remain at the queue front with a future deadline, preventing expired connections behind it from being closed and causing them to retain file descriptors and memory until the attacker stops or new traffic re-sorts the queue; the default configuration is affected. This issue is fixed in versions 7.2.2 and 8.0.3."
+    },
+    {
+      "id": "CVE-2026-162797",
+      "published": "2026-12-30T23:21:07.840",
+      "severity": "N/A",
+      "description": "Puma is a Ruby/Rack web server built for parallelism. From 5.0.0 until 7.2.2 and 8.0.3, single-mode Puma with the default force_shutdown_after :forever hands incomplete requests to the thread pool during graceful shutdown and applies only a per-read timeout that restarts whenever another byte arrives. An unauthenticated client can trickle headers, a large Content-Length body, or a chunked body to keep a request in progress indefinitely, preventing the process from exiting and delaying deploys, restarts, or recovery; cluster mode, a finite force_shutdown_after, and request-buffering proxies bound or prevent the behavior. This issue is fixed in versions 7.2.2 and 8.0.3."
     }
   ]
 }
