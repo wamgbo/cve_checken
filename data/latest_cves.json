@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-30T05:52:46.872001+00:00",
+  "updated_at": "2026-12-30T13:58:36.034437+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-161587",
-      "published": "2026-12-30T02:20:54.133",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability has been found in devopspolis secrets-replicator up to 0.6.0. Affected by this vulnerability is an unknown functionality of the file sam_template.yml. The manipulation leads to improper privilege management. The attack can be initiated remotely. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161588",
-      "published": "2026-12-30T02:20:54.387",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was found in Dataease SQLBot up to 1.10.1/1.10.2/1.10.3/1.10.4. Affected by this issue is the function get_model_by_ws of the file backend/apps/mcp/mcp.py of the component MCP API. The manipulation of the argument oid results in missing authorization. The attack can be launched remotely. The exploit has been made public and could be used. The patch is identified as d540309072e1d3f6d6a0248f27fc272a67b98c92. Applying a patch is advised to resolve this issue."
-    },
-    {
-      "id": "CVE-2026-161589",
-      "published": "2026-12-30T02:20:54.660",
-      "severity": "MEDIUM (5.3)",
-      "description": "A vulnerability was determined in Dataease SQLBot 1.10.4. This affects the function getApp of the file backend/apps/system/api/assistant.py of the component Embedded Application Authentication. This manipulation of the argument appId causes information disclosure. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161590",
-      "published": "2026-12-30T02:20:55.003",
-      "severity": "MEDIUM (4.3)",
-      "description": "A vulnerability was identified in Dataease SQLBot up to 1.10.4. This vulnerability affects the function option_user of the file backend/apps/system/api/workspace.py of the component Workspace Membership API. Such manipulation of the argument keyword leads to information disclosure. The attack may be launched remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-162317",
-      "published": "2026-12-30T02:20:55.470",
-      "severity": "MEDIUM (5.9)",
-      "description": "The OneAPI has an Inadequate Encryption Strength vulnerability. Unauthenticated remote attackers can capture the network traffic, recover the encryption key in a short time, decrypt the communication, and obtain user credentials."
-    },
-    {
-      "id": "CVE-2026-161591",
-      "published": "2026-12-30T03:23:44.273",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security flaw has been discovered in Dataease SQLBot up to 1.10.4. This issue affects the function async_wrapper/sync_wrapper of the file backend/common/audit/schemas/logger_decorator.py of the component System Log Audit Decorator. Performing a manipulation results in handling of exceptional conditions. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The pull request to fix this issue awaits acceptance."
-    },
-    {
-      "id": "CVE-2026-161845",
-      "published": "2026-12-30T03:23:44.523",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was found in Xinhu RockOA up to 2.7.7. This affects the function gethighwhere of the file webmain/model/flow/flow.php of the component Advanced Search. Performing a manipulation results in sql injection. The attack is possible to be carried out remotely. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161846",
-      "published": "2026-12-30T03:23:44.783",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was determined in Xinhu RockOA up to 2.7.7. This vulnerability affects the function savemoresetAjax/getshtmlAction of the file webmain/system/cog/cogAction.php. Executing a manipulation of the argument savefiletype/surl can lead to improper control of filename for include/require statement in php program. The attack may be performed from remote. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161847",
-      "published": "2026-12-30T03:23:45.050",
-      "severity": "MEDIUM (6.3)",
-      "description": "A vulnerability was identified in Xinhu RockOA up to 2.7.7. This issue affects the function Login of the file webmain/model/reimplat/oauthModel.php. The manipulation of the argument platsign leads to authentication bypass by spoofing. It is possible to initiate the attack remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161848",
-      "published": "2026-12-30T04:18:13.300",
-      "severity": "MEDIUM (5.3)",
-      "description": "A security flaw has been discovered in Xinhu Rainrock RockOA 2.7.6. Impacted is the function bcstateAction of the file webmain/task/api/orderAction.php. The manipulation results in missing authentication. It is possible to launch the attack remotely. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161849",
-      "published": "2026-12-30T04:18:13.570",
-      "severity": "MEDIUM (4.3)",
-      "description": "A security vulnerability has been detected in Xinhu RockOA up to 2.7.7. The impacted element is the function initsetAction/inauthAction of the file webmain/task/api/loginAction.php. Such manipulation of the argument callback leads to cross site scripting. The attack can be launched remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161850",
-      "published": "2026-12-30T04:18:13.820",
-      "severity": "MEDIUM (4.4)",
-      "description": "A vulnerability was detected in QiAnXin QAX Security 6.12.85.2025. This affects an unknown function in the library QKSecureIO.sys of the component Mini Filter Driver. Performing a manipulation results in improper access controls. The attack needs to be approached locally. The vendor was contacted early about this disclosure but did not respond in any way."
-    },
-    {
-      "id": "CVE-2026-161851",
-      "published": "2026-12-30T04:18:14.097",
-      "severity": "MEDIUM (4.3)",
-      "description": "A flaw has been found in wpdebuglog File Upload Plugin up to 1.1.4 on WordPress. This impacts the function get_dismiss_admin_url of the file upload.php of the component WPForms Form Builder Field Options Panel. Executing a manipulation can lead to cross site scripting. The attack may be launched remotely. Upgrading to version 1.1.5 will fix this issue. It is advisable to upgrade the affected component. The vendor was contacted early about this disclosure."
-    },
-    {
-      "id": "CVE-2026-160199",
-      "published": "2026-12-30T05:19:36.413",
+      "id": "CVE-2026-156523",
+      "published": "2026-12-30T13:18:07.400",
       "severity": "N/A",
-      "description": "iTerm2 from 3.5.0beta6 before 3.7.11 accepts SSH Integration connection arguments from terminal output without verifying their origin, and reuses them in a local command without proper quoting. An attacker who can get text printed in the terminal, or who controls an SSH server, can run a command on the user's Mac when the user then chooses Split Pane, Duplicate Session, or Clone Session. The issue is fixed in 3.7.11 and 3.7.11beta2."
+      "description": "This vulnerability exists in the KFinKart application due to insufficient object level authorization checks in certain API endpoints. An authenticated remote attacker could exploit this vulnerability by manipulating object identifiers in API requests to access information belonging to other users on the targeted application.\n\nSuccessful exploitation of this vulnerability could allow the attacker the attacker to gain unauthorized access to information beyond their authorized scope on the targeted application."
     },
     {
-      "id": "CVE-2026-161852",
-      "published": "2026-12-30T05:19:36.907",
-      "severity": "LOW (3.5)",
-      "description": "A vulnerability has been found in JohnCMS 9.x. Affected is an unknown function of the file system/src/Comments.php of the component Comment Handler. The manipulation leads to cross site scripting. Remote exploitation of the attack is possible. The exploit has been disclosed to the public and may be used. Upgrading to version 10.0.0 is able to address this issue. The identifier of the patch is 96d1d03a203fdc836a2dbd5bbd473a8ef21d592d. You should upgrade the affected component."
+      "id": "CVE-2026-158184",
+      "published": "2026-12-30T13:18:09.740",
+      "severity": "HIGH (7.1)",
+      "description": "Authentication Bypass by Alternate Name vulnerability in Station Mesh Maillon Mesh maillon-mesh allows Authentication Abuse.This issue affects Maillon Mesh: from n/a through 0.4.0."
     },
     {
-      "id": "CVE-2026-162033",
-      "published": "2026-12-30T05:19:37.300",
-      "severity": "MEDIUM (6.3)",
-      "description": "A weakness has been identified in ScadaBR 1.2. The impacted element is the function restoreFiles of the file ZIPProjectManager.java of the component Project Import. Executing a manipulation can lead to path traversal. The attack can be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way."
+      "id": "CVE-2026-158489",
+      "published": "2026-12-30T13:18:09.937",
+      "severity": "HIGH (8.8)",
+      "description": "Deserialization of Untrusted Data vulnerability in VillaTheme 9Map 9map-map-multi-locations allows Object Injection.This issue affects 9Map: from n/a before 1.0.8."
     },
     {
-      "id": "CVE-2026-162034",
-      "published": "2026-12-30T05:19:37.657",
-      "severity": "MEDIUM (5.3)",
-      "description": "A security vulnerability has been detected in Gurux GuruxDLMS.c 9.0.2611.3001. This affects the function cosem_setPushSetup of the file development/src/gxsetmalloc.c. The manipulation leads to out-of-bounds write. The attack may be initiated remotely. The exploit has been disclosed publicly and may be used. Upgrading to version 9.0.2612.0401 mitigates this issue. The identifier of the patch is ea893a2559a337597ac1a8cebe4f60a81dba8abe. It is recommended to upgrade the affected component."
+      "id": "CVE-2026-159720",
+      "published": "2026-12-30T13:18:10.123",
+      "severity": "HIGH (8.8)",
+      "description": "Cross-Site Request Forgery (CSRF) vulnerability in Cusmin Absolutely Glamorous Custom Admin ag-custom-admin allows Cross Site Request Forgery.This issue affects Absolutely Glamorous Custom Admin: from n/a before 7.2.9."
     },
     {
-      "id": "CVE-2026-162035",
-      "published": "2026-12-30T05:19:38.027",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was detected in CatchAdmin 1.2.0/1.2.1. This impacts the function install of the file src/Support/ComposerPackageInstaller.php of the component Plugin Installer. The manipulation of the argument Name results in os command injection. The attack may be launched remotely. The exploit is now public and may be used."
+      "id": "CVE-2026-159727",
+      "published": "2026-12-30T13:18:10.313",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Lab WP-Lister Lite for eBay wp-lister-for-ebay allows Reflected XSS.This issue affects WP-Lister Lite for eBay: from n/a before 3.8.17.5."
     },
     {
-      "id": "CVE-2026-162324",
-      "published": "2026-12-30T05:19:38.430",
-      "severity": "HIGH (8.1)",
-      "description": "musl libc before 1.2.7, when an untrusted regular expression is used with regcomp, has multiple integer overflows, possibly leading to incorrect allocation sizes and out-of-bounds heap writes. NOTE: this issue exists because of an incomplete fix for CVE-2026-107891 that did not consider a certain \"n=2048, k=512\" case."
+      "id": "CVE-2026-159729",
+      "published": "2026-12-30T13:18:10.510",
+      "severity": "HIGH (8.8)",
+      "description": "Deserialization of Untrusted Data vulnerability in Ruben Garcia GamiPress gamipress allows Object Injection.This issue affects GamiPress: from n/a through 8.2.8."
     },
     {
-      "id": "CVE-2026-162325",
-      "published": "2026-12-30T05:19:38.700",
-      "severity": "MEDIUM (6.6)",
-      "description": "musl libc before 1.2.7 accepts Netlink packets without performing nl_pid and MSG_TRUNC checks, which may (for example) allow CAP_NET_ADMIN processes to write to unintended memory locations and change a program's flow of control, when getifaddrs or if_nameindex is called."
+      "id": "CVE-2026-159730",
+      "published": "2026-12-30T13:18:10.703",
+      "severity": "CRITICAL (9.8)",
+      "description": "Deserialization of Untrusted Data vulnerability in Ruben Garcia AutomatorWP automatorwp allows Object Injection.This issue affects AutomatorWP: from n/a through 6.1.7."
+    },
+    {
+      "id": "CVE-2026-159745",
+      "published": "2026-12-30T13:18:10.890",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Epiphyt Block Control block-control allows Stored XSS.This issue affects Block Control: from n/a before 2.0.2."
+    },
+    {
+      "id": "CVE-2026-159746",
+      "published": "2026-12-30T13:18:11.097",
+      "severity": "CRITICAL (9.3)",
+      "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in WP Mailster WP Mailster wp-mailster allows SQL Injection.This issue affects WP Mailster: from n/a through 1.9.2.0."
+    },
+    {
+      "id": "CVE-2026-159750",
+      "published": "2026-12-30T13:18:11.903",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPXPO WowStore product-blocks allows Stored XSS.This issue affects WowStore: from n/a through 4.6.11."
+    },
+    {
+      "id": "CVE-2026-159755",
+      "published": "2026-12-30T13:18:12.100",
+      "severity": "CRITICAL (9.8)",
+      "description": "Incorrect Privilege Assignment vulnerability in Dimitri Grassi Salon booking system salon-booking-system allows Privilege Escalation.This issue affects Salon booking system: from n/a through 10.33.2."
+    },
+    {
+      "id": "CVE-2026-159763",
+      "published": "2026-12-30T13:18:12.293",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pluginandplay Post Slider and Carousel with Widget – A Responsive Post Slider post-slider-and-carousel allows Reflected XSS.This issue affects Post Slider and Carousel with Widget – A Responsive Post Slider: from n/a through 3.5.9."
+    },
+    {
+      "id": "CVE-2026-159783",
+      "published": "2026-12-30T13:18:12.473",
+      "severity": "HIGH (7.1)",
+      "description": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Lab WP-Lister Lite for Amazon wp-lister-for-amazon allows Reflected XSS.This issue affects WP-Lister Lite for Amazon: from n/a before 2.9.6."
+    },
+    {
+      "id": "CVE-2026-160019",
+      "published": "2026-12-30T13:18:12.663",
+      "severity": "CRITICAL (9.8)",
+      "description": "Deserialization of Untrusted Data vulnerability in Bas Elbers Invoices for WooCommerce woocommerce-pdf-invoices allows Object Injection.This issue affects Invoices for WooCommerce: from n/a through 3.2.1."
+    },
+    {
+      "id": "CVE-2026-162132",
+      "published": "2026-12-30T13:18:13.123",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability was detected in Achal Dhir Open DHCP Server 2.01. The impacted element is the function sdmess of the file OpenDHCPServer.cpp of the component BOOTP/DHCP. The manipulation results in out-of-bounds read. The attacker must have access to the local network to execute the attack. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-162133",
+      "published": "2026-12-30T13:18:13.390",
+      "severity": "HIGH (7.5)",
+      "description": "A flaw has been found in Achal Dhir Open DHCP Server 2.01. This affects the function procHTTP of the file OpenDHCPServer.cpp of the component HTTP Interface. This manipulation causes missing release of resource. The attack may be initiated remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-162134",
+      "published": "2026-12-30T13:18:13.737",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability has been found in Achal Dhir Open DHCP Server 2.01. This impacts the function sendStatus of the file OpenDHCPServer.cpp of the component HTTP Lease Status Page. Such manipulation leads to cross site scripting. The attack may be launched remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way."
+    },
+    {
+      "id": "CVE-2026-162170",
+      "published": "2026-12-30T13:18:14.030",
+      "severity": "MEDIUM (4.3)",
+      "description": "A vulnerability has been found in Unleash up to 8.3.1. The impacted element is an unknown function of the file src/lib/middleware/rbac-middleware.ts of the component RBAC Middleware. The manipulation leads to uncaught exception. The attack may be initiated remotely. The exploit has been disclosed to the public and may be used. Upgrading to version 8.4.0 is sufficient to resolve this issue. The identifier of the patch is 201545926a213d631409683bb15fd359dd9213b4. Upgrading the affected component is advised."
+    },
+    {
+      "id": "CVE-2026-162418",
+      "published": "2026-12-30T13:18:14.333",
+      "severity": "N/A",
+      "description": "This vulnerability exists in the CrelioHealth LIMS due to insufficient authorization checks in the patient report tracking API. An unauthenticated remote attacker could exploit this vulnerability by manipulating parameters in the API requests to access patient reports belonging to affected laboratory accounts on the targeted system.\nSuccessful exploitation of this vulnerability could allow the attacker to obtain protected health information of patients and diagnostic test details associated with affected laboratory accounts on the targeted application."
+    },
+    {
+      "id": "CVE-2026-89220",
+      "published": "2026-12-30T13:18:14.723",
+      "severity": "HIGH (7.5)",
+      "description": "An XML External Entity vulnerability in Convertigo Server 6.0.0 through 8.4.3 (8.3.13 and earlier on the 8.3 branch) allows remote unauthenticated attackers to read arbitrary single-line local files and perform SSRF via a crafted XML request parameter combined with __handleComplex=true on a public requestable, or via legacy XML project import by users with the PROJECTS_VIEW role."
     }
   ]
 }
