@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-31T14:14:20.274003+00:00",
+  "updated_at": "2026-12-31T21:16:53.294492+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-163523",
-      "published": "2026-12-31T13:18:06.867",
-      "severity": "MEDIUM (4.2)",
-      "description": "WebThings Gateway through 2.1.0 contains an incorrect authorization vulnerability in scopeAllowsRequest() in src/jwt-middleware.ts that matches scope paths without path-segment boundaries. Attackers holding an OAuth token scoped to one thing can read or, with readwrite scope, modify other things whose IDs share the same prefix."
+      "id": "CVE-2026-134879",
+      "published": "2026-12-31T20:19:13.377",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions from 4.80 before 4.83 for Perl leak a string copy or an overloaded object when a stringified value cannot be encoded in encode_stringify.\n\nencode_stringify writes a value in its string form, for example a scalar reference under allow_stringify or an object with a \"\" overload. It takes a copy of the string, and for an array or hash object an extra reference to the object, and releases both only after the string is encoded. Encoding croaks on a string it cannot represent, such as malformed UTF-8, and skips that release.\n\nEach failed encode retains a string as long as the value, or the object and everything it references, so repeated failures grow process memory without bound."
     },
     {
-      "id": "CVE-2026-163524",
-      "published": "2026-12-31T13:18:07.073",
-      "severity": "MEDIUM (5.4)",
-      "description": "CloudPaste through 1.9.1 contains a server-side request forgery vulnerability in FileShareService.proxyUrlContent() that allows authenticated non-admin API key holders to reach internal hosts because only the URL scheme is validated. Attackers with TEXT_SHARE or FILE_SHARE permissions can abuse the /api/paste/url/proxy or /api/share/url/proxy endpoints to request loopback, private, or metadata addresses and read responses on Cloudflare Workers."
+      "id": "CVE-2026-162945",
+      "published": "2026-12-31T20:19:13.497",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was determined in D-Link DIR-868L 2.05WWB02. Affected is an unknown function of the component HNAP1 SOAP Handler. This manipulation causes authentication bypass by capture-replay. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized."
     },
     {
-      "id": "CVE-2026-163525",
-      "published": "2026-12-31T13:18:07.280",
-      "severity": "MEDIUM (4.3)",
-      "description": "Anchr through 3.7.3 contains a server-side request forgery vulnerability that allows authenticated attackers to make the server request internal hosts via the url parameter of GET /api/remote/page. Attackers can register an account and supply loopback, private, or metadata addresses to read internal HTML page titles or infer host availability."
+      "id": "CVE-2026-162946",
+      "published": "2026-12-31T20:19:13.797",
+      "severity": "HIGH (7.3)",
+      "description": "A vulnerability was identified in radzevich ffmpeg_mcp up to 461f97a1bca52f5c0805e3ca5df7ddb0e3d5dc2a. Affected by this vulnerability is the function run_ffmpeg_command of the file main.py of the component FFmpeg Command Execution. Such manipulation of the argument command leads to os command injection. The attack may be launched remotely. The exploit is publicly available and might be used. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-163526",
-      "published": "2026-12-31T13:18:07.487",
-      "severity": "MEDIUM (4.3)",
-      "description": "WebThings Gateway through 2.1.0 contains an authorization bypass vulnerability in the GET /things/:thingId/actions/:actionName/:actionId handler, which looks up actions globally by sequential ID. Attackers holding an OAuth token scoped to one thing can request another thing's action ID to read its input, status and target thing."
+      "id": "CVE-2026-162947",
+      "published": "2026-12-31T20:19:14.103",
+      "severity": "HIGH (7.3)",
+      "description": "A security flaw has been discovered in SourceCodester Patients Waiting Area Queue Management System 1.0. Affected by this issue is some unknown functionality of the file pqms/php/api_register_staff.php of the component Staff Registration. Performing a manipulation of the argument role results in missing authentication. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet."
     },
     {
-      "id": "CVE-2026-163527",
-      "published": "2026-12-31T13:18:07.687",
+      "id": "CVE-2026-163595",
+      "published": "2026-12-31T20:19:14.403",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions from 4.43 before 4.44 for Perl hang and read out of bounds when sorting non-ASCII Latin-1 keys during canonical encoding in utf16_cmp.\n\nWith canonical, a hash with any key above U+00FF has all its keys compared as UTF-8. A decoded key in the range U+0080 to U+00FF is stored as Latin-1 bytes, which are malformed UTF-8. A malformed sequence is reported as the largest unsigned length, which the test for it does not catch, so the cursor moves backwards and the remaining length grows.\n\nA remote attacker can stall a process that decodes their JSON and encodes it again with canonical."
+    },
+    {
+      "id": "CVE-2026-163596",
+      "published": "2026-12-31T20:19:14.513",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions from 4.80 before 4.84 for Perl accept a hash or array for a field declared Str in decode_and_validate.\n\ndecode_and_validate checks the decoded structure against a schema. For a scalar field, a value that is a reference is classified as a string, so a nested object or array passes a field declared Str. Int and Bool fields reject it.\n\nExample:\n\n  my $json = Cpanel::JSON::XS->new;\n  $json->decode_and_validate(\n    '{ \"name\": { \"$ne\": \"\" } }', { name => 'Str' });\n  # returns { name => { '$ne' => '' } }, should die\n\nA remote attacker can pass a hash or array through validation into code that expects a string."
+    },
+    {
+      "id": "CVE-2026-163597",
+      "published": "2026-12-31T20:19:14.613",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl return two values in list context when decoding input with a UTF-16 or UTF-32 byte order mark in decode_bom.\n\nInput that starts with a UTF-16 or UTF-32 byte order mark is converted with Encode::decode before it is parsed. The converted text is left on the Perl stack, so in list context decode_json, decode and decode_prefix return it ahead of the decoded value. This happens with default options.\n\nExample:\n\n  my $body = Encode::encode(\"UTF-16\", '{\"role\":\"admin\"}');\n  handle(decode_json($body), $user);\n  # handle() gets three arguments, not two, and the\n  # decoded hash arrives in place of $user\n\nEvery later argument of the enclosing call shifts by one, so data from the sender takes the place of the next argument."
+    },
+    {
+      "id": "CVE-2026-163598",
+      "published": "2026-12-31T20:19:14.713",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl release attacker-chosen pointers from a forged object in DESTROY.\n\nA Cpanel::JSON::XS object is a blessed scalar holding a C struct. Methods accept any scalar blessed into the class as that struct, at most checking a magic number stored in the same bytes. DESTROY then releases pointers read from it. Storable and Sereal recreate a blessed scalar from serialized bytes, and DESTROY runs when the result goes out of scope.\n\nAn attacker whose data is deserialized with Storable or Sereal in a process that has loaded Cpanel::JSON::XS can crash it, and may corrupt memory."
+    },
+    {
+      "id": "CVE-2026-163599",
+      "published": "2026-12-31T20:19:14.810",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl allow memory exhaustion by copying keys on every sort comparison during canonical encoding in he_cmp_slow.\n\nWith canonical, a hash with a UTF-8 key, such as any decoded key above U+00FF, has both keys copied into temporary scalars on every sort comparison. The copies are freed only after the sort. A decoded 2.6 MB document of 200000 short keys and one such key takes 506 MB to encode.\n\nUntrusted JSON decoded and encoded again with canonical can exhaust memory."
+    },
+    {
+      "id": "CVE-2026-163600",
+      "published": "2026-12-31T20:19:14.910",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl leak the tag of a tagged value when decoding its value dies in decode_tag.\n\nWith allow_tags, a tag is decoded first and held only in a local C variable while its value is decoded. When decoding the value dies, for example in the THAW method of a nested tagged value, the tag is never freed. Version 4.80 added the release for a tag whose own THAW method dies.\n\nA tag can be any JSON string, so each rejected document leaks data of a size the sender chooses, and a process that catches the error and keeps running exhausts its memory."
+    },
+    {
+      "id": "CVE-2026-163601",
+      "published": "2026-12-31T20:19:15.017",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl leave a decoder in utf8 mode after a document with a byte order mark fails to decode in decode_json.\n\nA byte order mark at the start of the input turns on utf8 on the decoder for that call, and it is turned off again only when decoding succeeds. A document that fails after the mark leaves a decoder created without utf8 expecting UTF-8 octets on every later call. This happens with default options.\n\nExample:\n\n  my $json = Cpanel::JSON::XS->new;\n  eval { $json->decode(\"\\xEF\\xBB\\xBF{\") };  # fails\n  $json->decode(qq([\"Z\\x{FC}rich\"]));\n  # dies with a malformed UTF-8 error, should decode\n\nA remote attacker can send one such document to make a shared decoder reject later input with non-ASCII characters."
+    },
+    {
+      "id": "CVE-2026-163602",
+      "published": "2026-12-31T20:19:15.117",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl free a buffer twice when appending to incremental text shared with a copy in incr_parse.\n\nOn Perl 5.20 and later, copying the value of incr_text shares the parser's buffer copy-on-write. New input is appended to that buffer in place, without first taking a private copy. When the terminating NUL lands on the last byte of the buffer it overwrites the copy-on-write reference count, and the buffer is freed twice.\n\nA sender who controls the length of the appended input may corrupt the heap of a process that keeps a copy of incr_text."
+    },
+    {
+      "id": "CVE-2026-163621",
+      "published": "2026-12-31T20:19:15.220",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions from 3.0206 before 3.0223 for Perl execute text from a JSON document as Perl code under allow_bignum in decode_num.\n\nWith allow_bignum, a number with a fraction or exponent, or an integer too long for a native type, becomes a Math::BigFloat or Math::BigInt through an evaluated Perl statement. The statement takes the input from the number to the end of the document, not the number alone. A JSON string later in the document can close its string literal, and the text after that is compiled as Perl.\n\nA remote attacker can execute arbitrary Perl code in a process that decodes their JSON with allow_bignum."
+    },
+    {
+      "id": "CVE-2026-163622",
+      "published": "2026-12-31T20:19:15.330",
+      "severity": "N/A",
+      "description": "Cpanel::JSON::XS versions before 4.84 for Perl produce malformed UTF-8 from a string mixing byte escapes with non-ASCII characters under binary in _decode_str.\n\nWith binary, a \\xHH or octal escape is decoded to a single raw byte. When the same string also contains a non-ASCII character, the result is flagged as UTF-8, so an escaped byte above 0x7f becomes an invalid sequence in it.\n\nEncoding the decoded data again without binary dies with a malformed UTF-8 error."
+    },
+    {
+      "id": "CVE-2026-163661",
+      "published": "2026-12-31T20:19:15.433",
+      "severity": "N/A",
+      "description": "HDF4 through 4.4.0 contains a stack-based buffer overflow in nssdc_read_cdf() in mfhdf/src/nssdc.c, which reads each CDF record into a 1000-byte buffer using the record size from the file without checking it against the buffer. Attackers who supply a crafted CDF file to an application that opens it with SDstart() can overwrite the stack, including the return address, with data from the file, which can crash the application or potentially execute arbitrary code. The CDF reader is selected by the file's magic number, regardless of the file name. Builds compiled with _FORTIFY_SOURCE can detect the overflow and abort."
+    },
+    {
+      "id": "CVE-2026-163662",
+      "published": "2026-12-31T20:19:15.560",
+      "severity": "N/A",
+      "description": "HDF4 through 4.4.0 contains a heap-based buffer overflow in nssdc_read_cdf() in mfhdf/src/nssdc.c, which uses the entry count of a CDF variable index record (VXR) as the loop bound for filling three 10-element arrays without checking it. Attackers who supply a crafted CDF file to an application that opens it with SDstart() can write data from the file past the end of a heap allocation, which can crash the application or potentially execute arbitrary code. SDstart() can return success after the heap has been corrupted."
+    },
+    {
+      "id": "CVE-2026-163663",
+      "published": "2026-12-31T20:19:15.700",
+      "severity": "N/A",
+      "description": "HDF4 through 4.4.0 contains a stack-based buffer overflow in GRIget_image_list() in hdf/src/mfgr.c, which reads image dimension and number-type elements into fixed 64-byte and 4-byte buffers using the element length from the file without checking it. Attackers who supply a crafted HDF file to an application that opens it with GRstart(), such as the hdp dumpgr command, can overwrite the stack with data from the file, which can crash the application or potentially execute arbitrary code."
+    },
+    {
+      "id": "CVE-2026-163664",
+      "published": "2026-12-31T20:19:15.817",
+      "severity": "N/A",
+      "description": "HDF4 through 4.4.0 contains an integer overflow in the hdfimport tool in mfhdf/hdfimport/hdfimport.c, which multiplies the three input dimensions as 32-bit integers and allocates the data buffer from the wrapped result. Attackers who supply a crafted input file that a user converts with hdfimport can write data from the file past the end of the undersized heap buffer, which can crash the tool or potentially execute arbitrary code."
+    },
+    {
+      "id": "CVE-2026-163665",
+      "published": "2026-12-31T20:19:15.937",
+      "severity": "N/A",
+      "description": "HDF4 through 4.4.0 contains a heap-based buffer overflow in gscale() in mfhdf/hdfimport/hdfimport.c, which reads dimension scales of any number type into buffers sized for 32-bit floats. Attackers who supply an HDF file with 64-bit float dimension scales that a user converts with hdfimport can write data from the file past the end of a heap buffer, which can crash the tool or potentially execute arbitrary code. The input file does not need to be malformed."
+    },
+    {
+      "id": "CVE-2026-163672",
+      "published": "2026-12-31T20:19:16.047",
       "severity": "CRITICAL (9.8)",
-      "description": "MONAI Label 0.1.0 before 0.8.9 contains an insecure default initialization vulnerability that allows unauthenticated attackers to access the server because start_server binds to all interfaces while MONAI_LABEL_AUTH_ENABLE defaults to false. Attackers with network access can read and modify studies, images and labels through datastore endpoints and invoke administrative API operations."
-    },
-    {
-      "id": "CVE-2026-163528",
-      "published": "2026-12-31T13:18:07.913",
-      "severity": "HIGH (7.2)",
-      "description": "InnoShop before 1.0.3 contains a path traversal vulnerability in MediaService::moveDirectory() that allows authenticated panel users with media permission to move arbitrary directories by supplying unvalidated source and destination paths. Attackers can POST ../ sequences as source_path and dest_path to /api/panel/media/move_directories to move database or storage directories into the public media directory, exposing contents or breaking the application."
-    },
-    {
-      "id": "CVE-2026-163529",
-      "published": "2026-12-31T13:18:08.150",
-      "severity": "MEDIUM (5.3)",
-      "description": "InnoShop before 1.0.3 contains a missing authorization vulnerability in the storefront /upload/docs and /upload/files routes because UploadFileRequest authorize() always returns true. Unauthenticated attackers can upload zip, office, pdf, and mp4 files stored under the public web root to host malicious or phishing content on the shop's origin."
-    },
-    {
-      "id": "CVE-2026-163530",
-      "published": "2026-12-31T13:18:08.393",
-      "severity": "MEDIUM (5.3)",
-      "description": "InnoShop before 1.0.3 contains an authorization bypass vulnerability in the BankTransfer plugin's ReceiptController::upload() that skips order ownership checks for unauthenticated requesters. Attackers can enumerate predictable date-based order numbers and POST to the order receipt endpoint to replace other customers' bank-transfer payment receipts with forged ones."
-    },
-    {
-      "id": "CVE-2026-163531",
-      "published": "2026-12-31T13:18:08.610",
-      "severity": "MEDIUM (6.5)",
-      "description": "MONAI Label 0.4.2 before 0.8.9 contains an authorization bypass vulnerability in the PUT /datastore/label endpoint that fails to verify label ownership. Authenticated annotators can upload labels for another user's image ID and tag to overwrite their labels, corrupting annotations used for review and training."
-    },
-    {
-      "id": "CVE-2026-163532",
-      "published": "2026-12-31T13:18:08.820",
-      "severity": "HIGH (7.5)",
-      "description": "MONAI Label 0.5.2 before 0.7.0 contains a missing authentication vulnerability in api_download_dataset() that allows unauthenticated attackers to download datasets via GET /datastore/dataset. Attackers who can reach a server with authentication enabled can request this route to retrieve a ZIP archive of the dataset's images, labels and metadata."
-    },
-    {
-      "id": "CVE-2026-163533",
-      "published": "2026-12-31T13:18:09.013",
-      "severity": "MEDIUM (4.7)",
-      "description": "pH7Builder 14.3.6 before 18.6.0 contains a cache poisoning vulnerability in the /asset/gzip/ bundle endpoint that allows unauthenticated attackers to inject cached JavaScript via a forged Host header. Attackers can request an uncached bundle so Gzip::loadStaticFileWithErrorHandling() fetches attacker-hosted files, which are then served to all visitors including administrators."
-    },
-    {
-      "id": "CVE-2026-163534",
-      "published": "2026-12-31T13:18:09.240",
-      "severity": "MEDIUM (6.1)",
-      "description": "pH7Builder before 20.0.0 contains a reflected cross-site scripting vulnerability in the asset/ajax/popup/confirm endpoint that allows unauthenticated attackers to inject markup via the label parameter. Attackers can send logged-in members, affiliates, or administrators a link with a double percent-encoded label value that bypasses input filtering, executing JavaScript in the victim's session."
-    },
-    {
-      "id": "CVE-2026-163535",
-      "published": "2026-12-31T13:18:09.453",
-      "severity": "MEDIUM (6.5)",
-      "description": "pH7Builder before 18.5.1 contains a payment bypass vulnerability that allows registered members to obtain paid memberships by forging 2Checkout notifications signed with shipped sample secrets. Attackers can POST a FRAUD_STATUS_CHANGED notification to /payment/main/process/2co with an md5_hash computed from the sample vendor ID and secret word to upgrade membership without payment."
-    },
-    {
-      "id": "CVE-2026-163536",
-      "published": "2026-12-31T13:18:09.670",
-      "severity": "MEDIUM (6.1)",
-      "description": "pH7Builder 18.6.1 before 20.0.0 contains a reflected cross-site scripting vulnerability in Http::currentUrl(), which returns a rawurldecode()-decoded request URI without re-encoding it. Unauthenticated attackers can send victims links with percent-encoded quotes and angle brackets that break out of canonical, og:url, and twitter:url attributes in layout.tpl to execute JavaScript."
-    },
-    {
-      "id": "CVE-2026-163537",
-      "published": "2026-12-31T13:18:09.887",
-      "severity": "MEDIUM (6.1)",
-      "description": "pH7Builder 14.3.0 before 18.5.0 contains a stored cross-site scripting vulnerability that allows unauthenticated attackers to inject scripts through the affiliate e-mail address field. Attackers can register as an affiliate using an e-mail containing a double quote and event handler attributes, executing JavaScript in the administrator's session when browse.tpl renders the affiliate list."
-    },
-    {
-      "id": "CVE-2026-163538",
-      "published": "2026-12-31T13:18:10.097",
-      "severity": "MEDIUM (5.4)",
-      "description": "pH7Builder before 18.5.0 contains a cross-site request forgery vulnerability in the ban, unBan, delete, approve and disapprove actions of the admin123 UserController and the two-factor-auth setup action, which change state without validating a CSRF token. Attackers can lure a logged-in administrator to a page submitting a cross-site form to ban, approve, disapprove or delete members, or trick members into toggling their two-factor authentication."
-    },
-    {
-      "id": "CVE-2026-163539",
-      "published": "2026-12-31T13:18:10.303",
-      "severity": "MEDIUM (5.4)",
-      "description": "pH7Builder 14.0.0 before 18.5.0 contains a stored cross-site scripting vulnerability because Validate::url() accepts javascript: scheme URLs for affiliate website values. A self-registered affiliate can save a javascript: website link rendered in the admin browse.tpl affiliate list, executing JavaScript in the administrator's session when clicked."
-    },
-    {
-      "id": "CVE-2026-163540",
-      "published": "2026-12-31T13:18:10.510",
-      "severity": "MEDIUM (6.4)",
-      "description": "Yamtrack before 0.27.0 contains a server-side request forgery vulnerability that allows authenticated users to reach internal services by saving unrestricted Apprise notification URLs in clean_notification_urls(). Attackers can save json://, xml:// or form:// URLs targeting internal addresses and trigger test_notification to probe internal services via success or error messages."
-    },
-    {
-      "id": "CVE-2026-163541",
-      "published": "2026-12-31T13:18:10.720",
-      "severity": "LOW (3.7)",
-      "description": "Yamtrack before 0.27.0 contains an incorrect authorization vulnerability because download_calendar() embeds the same per-user token that the Jellyfin, Plex and Emby webhook handlers accept as their only authorization. Unauthenticated attackers who obtain a user's calendar subscription link can send forged webhook events as that user to modify their watched history."
-    },
-    {
-      "id": "CVE-2026-163542",
-      "published": "2026-12-31T13:18:11.203",
-      "severity": "MEDIUM (5.3)",
-      "description": "pREST before 2.8.2 contains a missing authorization vulnerability in the GET /{database}/{schema} route that allows unauthenticated attackers to list hidden tables because CatalogHandler.ListTablesByDatabaseAndSchema() bypasses AccessControl and ExposureMiddleware checks. Attackers can request /{database}/{schema} to enumerate table names hidden by expose.tables and access.restrict settings, without login in default configurations."
+      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT.\n\nThis issue affects SadernT: 4.2.27.25 and earlier."
     }
   ]
 }
