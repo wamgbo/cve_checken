@@ -1,126 +1,126 @@
 {
-  "updated_at": "2026-12-31T21:16:53.294492+00:00",
+  "updated_at": "2027-01-01T06:20:21.265571+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-134879",
-      "published": "2026-12-31T20:19:13.377",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions from 4.80 before 4.83 for Perl leak a string copy or an overloaded object when a stringified value cannot be encoded in encode_stringify.\n\nencode_stringify writes a value in its string form, for example a scalar reference under allow_stringify or an object with a \"\" overload. It takes a copy of the string, and for an array or hash object an extra reference to the object, and releases both only after the string is encoded. Encoding croaks on a string it cannot represent, such as malformed UTF-8, and skips that release.\n\nEach failed encode retains a string as long as the value, or the object and everything it references, so repeated failures grow process memory without bound."
+      "id": "CVE-2026-163772",
+      "published": "2027-01-01T03:17:44.097",
+      "severity": "LOW (3.3)",
+      "description": "Cram for Windows 1.0.0 before 2.0.2 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating Zone.Identifier streams to extracted files. Attackers can persuade users to extract crafted archives with cram x, cram-extract or self-extractors, causing contained executables or documents to open without SmartScreen or Protected View warnings."
     },
     {
-      "id": "CVE-2026-162945",
-      "published": "2026-12-31T20:19:13.497",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was determined in D-Link DIR-868L 2.05WWB02. Affected is an unknown function of the component HNAP1 SOAP Handler. This manipulation causes authentication bypass by capture-replay. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized."
+      "id": "CVE-2026-163773",
+      "published": "2027-01-01T03:17:44.290",
+      "severity": "LOW (3.3)",
+      "description": "Cram for macOS 1.0.0 before 2.0.0 contains a protection mechanism failure that fails to propagate the com.apple.quarantine extended attribute from downloaded archives to extracted files. Attackers can persuade users to extract archives with cram x, cram-extract, or a Cram self-extractor to launch contained applications or scripts without Gatekeeper checks."
     },
     {
-      "id": "CVE-2026-162946",
-      "published": "2026-12-31T20:19:13.797",
-      "severity": "HIGH (7.3)",
-      "description": "A vulnerability was identified in radzevich ffmpeg_mcp up to 461f97a1bca52f5c0805e3ca5df7ddb0e3d5dc2a. Affected by this vulnerability is the function run_ffmpeg_command of the file main.py of the component FFmpeg Command Execution. Such manipulation of the argument command leads to os command injection. The attack may be launched remotely. The exploit is publicly available and might be used. This product operates on a rolling release basis, ensuring continuous delivery. Consequently, there are no version details for either affected or updated releases. The project was informed of the problem early through an issue report but has not responded yet."
+      "id": "CVE-2026-163774",
+      "published": "2027-01-01T03:17:44.510",
+      "severity": "LOW (3.3)",
+      "description": "Files through 4.4 contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files in StorageArchiveService.cs and ZipStorageFile. Attackers can persuade users to extract a crafted archive so contained executables, scripts or Office documents open without SmartScreen, security warnings or Protected View."
     },
     {
-      "id": "CVE-2026-162947",
-      "published": "2026-12-31T20:19:14.103",
-      "severity": "HIGH (7.3)",
-      "description": "A security flaw has been discovered in SourceCodester Patients Waiting Area Queue Management System 1.0. Affected by this issue is some unknown functionality of the file pqms/php/api_register_staff.php of the component Staff Registration. Performing a manipulation of the argument role results in missing authentication. Remote exploitation of the attack is possible. The exploit has been released to the public and may be used for attacks. The project was informed of the problem early through an issue report but has not responded yet."
+      "id": "CVE-2026-163775",
+      "published": "2027-01-01T03:17:44.690",
+      "severity": "LOW (3.3)",
+      "description": "ExtractNow for Windows through 4.8.3.0 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream from downloaded archives to extracted files. Attackers can persuade users to extract crafted archives so contained executables, scripts, or Office documents open without SmartScreen, Open File warnings, or Protected View checks."
     },
     {
-      "id": "CVE-2026-163595",
-      "published": "2026-12-31T20:19:14.403",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions from 4.43 before 4.44 for Perl hang and read out of bounds when sorting non-ASCII Latin-1 keys during canonical encoding in utf16_cmp.\n\nWith canonical, a hash with any key above U+00FF has all its keys compared as UTF-8. A decoded key in the range U+0080 to U+00FF is stored as Latin-1 bytes, which are malformed UTF-8. A malformed sequence is reported as the largest unsigned length, which the test for it does not catch, so the cursor moves backwards and the remaining length grows.\n\nA remote attacker can stall a process that decodes their JSON and encodes it again with canonical."
+      "id": "CVE-2026-163776",
+      "published": "2027-01-01T03:17:44.883",
+      "severity": "LOW (3.3)",
+      "description": "TUGZip for Windows through 3.5.0.0 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating the Zone.Identifier stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View checks."
     },
     {
-      "id": "CVE-2026-163596",
-      "published": "2026-12-31T20:19:14.513",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions from 4.80 before 4.84 for Perl accept a hash or array for a field declared Str in decode_and_validate.\n\ndecode_and_validate checks the decoded structure against a schema. For a scalar field, a value that is a reference is classified as a string, so a nested object or array passes a field declared Str. Int and Bool fields reject it.\n\nExample:\n\n  my $json = Cpanel::JSON::XS->new;\n  $json->decode_and_validate(\n    '{ \"name\": { \"$ne\": \"\" } }', { name => 'Str' });\n  # returns { name => { '$ne' => '' } }, should die\n\nA remote attacker can pass a hash or array through validation into code that expects a string."
+      "id": "CVE-2026-163777",
+      "published": "2027-01-01T03:17:45.070",
+      "severity": "LOW (3.3)",
+      "description": "360 Zip for Windows through 1.0.0.1041 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View."
     },
     {
-      "id": "CVE-2026-163597",
-      "published": "2026-12-31T20:19:14.613",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl return two values in list context when decoding input with a UTF-16 or UTF-32 byte order mark in decode_bom.\n\nInput that starts with a UTF-16 or UTF-32 byte order mark is converted with Encode::decode before it is parsed. The converted text is left on the Perl stack, so in list context decode_json, decode and decode_prefix return it ahead of the decoded value. This happens with default options.\n\nExample:\n\n  my $body = Encode::encode(\"UTF-16\", '{\"role\":\"admin\"}');\n  handle(decode_json($body), $user);\n  # handle() gets three arguments, not two, and the\n  # decoded hash arrives in place of $user\n\nEvery later argument of the enclosing call shifts by one, so data from the sender takes the place of the next argument."
+      "id": "CVE-2026-163778",
+      "published": "2027-01-01T03:17:45.247",
+      "severity": "LOW (3.3)",
+      "description": "Mholt archiver (arc) through 3.5.1 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View after extraction."
     },
     {
-      "id": "CVE-2026-163598",
-      "published": "2026-12-31T20:19:14.713",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl release attacker-chosen pointers from a forged object in DESTROY.\n\nA Cpanel::JSON::XS object is a blessed scalar holding a C struct. Methods accept any scalar blessed into the class as that struct, at most checking a magic number stored in the same bytes. DESTROY then releases pointers read from it. Storable and Sereal recreate a blessed scalar from serialized bytes, and DESTROY runs when the result goes out of scope.\n\nAn attacker whose data is deserialized with Storable or Sereal in a process that has loaded Cpanel::JSON::XS can crash it, and may corrupt memory."
+      "id": "CVE-2026-163779",
+      "published": "2027-01-01T03:17:45.423",
+      "severity": "LOW (3.3)",
+      "description": "Ouch through 0.8.3 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded zip, tar, 7z or rar archives that open without SmartScreen, security warnings or Protected View."
     },
     {
-      "id": "CVE-2026-163599",
-      "published": "2026-12-31T20:19:14.810",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl allow memory exhaustion by copying keys on every sort comparison during canonical encoding in he_cmp_slow.\n\nWith canonical, a hash with a UTF-8 key, such as any decoded key above U+00FF, has both keys copied into temporary scalars on every sort comparison. The copies are freed only after the sort. A decoded 2.6 MB document of 200000 short keys and one such key takes 506 MB to encode.\n\nUntrusted JSON decoded and encoded again with canonical can exhaust memory."
+      "id": "CVE-2026-163780",
+      "published": "2027-01-01T03:17:45.610",
+      "severity": "LOW (3.3)",
+      "description": "Multi Commander through 16.6.0.3245 contains a protection mechanism failure that omits the Zone.Identifier alternate data stream when extracting files from downloaded archives. Attackers can deliver executables, scripts or Office documents inside archives that open without SmartScreen, Open File warnings or Office Protected View."
     },
     {
-      "id": "CVE-2026-163600",
-      "published": "2026-12-31T20:19:14.910",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl leak the tag of a tagged value when decoding its value dies in decode_tag.\n\nWith allow_tags, a tag is decoded first and held only in a local C variable while its value is decoded. When decoding the value dies, for example in the THAW method of a nested tagged value, the tag is never freed. Version 4.80 added the release for a tag whose own THAW method dies.\n\nA tag can be any JSON string, so each rejected document leaks data of a size the sender chooses, and a process that catches the error and keeps running exhausts its memory."
+      "id": "CVE-2026-163781",
+      "published": "2027-01-01T03:17:45.790",
+      "severity": "LOW (3.3)",
+      "description": "muCommander through 1.6.2-1 on Windows contains a protection mechanism failure that drops Mark-of-the-Web when UnpackJob.processFile() extracts archive entries without propagating Zone.Identifier streams. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View after extraction."
     },
     {
-      "id": "CVE-2026-163601",
-      "published": "2026-12-31T20:19:15.017",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl leave a decoder in utf8 mode after a document with a byte order mark fails to decode in decode_json.\n\nA byte order mark at the start of the input turns on utf8 on the decoder for that call, and it is turned off again only when decoding succeeds. A document that fails after the mark leaves a decoder created without utf8 expecting UTF-8 octets on every later call. This happens with default options.\n\nExample:\n\n  my $json = Cpanel::JSON::XS->new;\n  eval { $json->decode(\"\\xEF\\xBB\\xBF{\") };  # fails\n  $json->decode(qq([\"Z\\x{FC}rich\"]));\n  # dies with a malformed UTF-8 error, should decode\n\nA remote attacker can send one such document to make a shared decoder reject later input with non-ASCII characters."
+      "id": "CVE-2026-163782",
+      "published": "2027-01-01T03:17:45.977",
+      "severity": "LOW (3.3)",
+      "description": "PowerISO through 9.5 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View."
     },
     {
-      "id": "CVE-2026-163602",
-      "published": "2026-12-31T20:19:15.117",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl free a buffer twice when appending to incremental text shared with a copy in incr_parse.\n\nOn Perl 5.20 and later, copying the value of incr_text shares the parser's buffer copy-on-write. New input is appended to that buffer in place, without first taking a private copy. When the terminating NUL lands on the last byte of the buffer it overwrites the copy-on-write reference count, and the buffer is freed twice.\n\nA sender who controls the length of the appended input may corrupt the heap of a process that keeps a copy of incr_text."
+      "id": "CVE-2026-163783",
+      "published": "2027-01-01T03:17:46.157",
+      "severity": "LOW (3.3)",
+      "description": "UltraISO through 9.76 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream from extracted files. Attackers can deliver executables, scripts or Office documents inside a downloaded ISO image that open without SmartScreen, security warnings or Protected View."
     },
     {
-      "id": "CVE-2026-163621",
-      "published": "2026-12-31T20:19:15.220",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions from 3.0206 before 3.0223 for Perl execute text from a JSON document as Perl code under allow_bignum in decode_num.\n\nWith allow_bignum, a number with a fraction or exponent, or an integer too long for a native type, becomes a Math::BigFloat or Math::BigInt through an evaluated Perl statement. The statement takes the input from the number to the end of the document, not the number alone. A JSON string later in the document can close its string literal, and the text after that is compiled as Perl.\n\nA remote attacker can execute arbitrary Perl code in a process that decodes their JSON with allow_bignum."
+      "id": "CVE-2026-163784",
+      "published": "2027-01-01T03:17:46.370",
+      "severity": "LOW (3.3)",
+      "description": "Double Commander before 1.2.13 on Windows contains a protection mechanism failure that drops the Zone.Identifier stream when TWcxArchiveCopyOutOperation.MainExecute() extracts archive entries. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View."
     },
     {
-      "id": "CVE-2026-163622",
-      "published": "2026-12-31T20:19:15.330",
-      "severity": "N/A",
-      "description": "Cpanel::JSON::XS versions before 4.84 for Perl produce malformed UTF-8 from a string mixing byte escapes with non-ASCII characters under binary in _decode_str.\n\nWith binary, a \\xHH or octal escape is decoded to a single raw byte. When the same string also contains a non-ASCII character, the result is flagged as UTF-8, so an escaped byte above 0x7f becomes an invalid sequence in it.\n\nEncoding the decoded data again without binary dies with a malformed UTF-8 error."
+      "id": "CVE-2026-163785",
+      "published": "2027-01-01T03:17:46.573",
+      "severity": "LOW (3.3)",
+      "description": "Altap Salamander (Open Salamander) through 4.0 on Windows contains a protection mechanism failure that omits the Zone.Identifier stream when CZipUnpack::SafeCreateCFile() extracts archive files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File security warnings or Office Protected View."
     },
     {
-      "id": "CVE-2026-163661",
-      "published": "2026-12-31T20:19:15.433",
-      "severity": "N/A",
-      "description": "HDF4 through 4.4.0 contains a stack-based buffer overflow in nssdc_read_cdf() in mfhdf/src/nssdc.c, which reads each CDF record into a 1000-byte buffer using the record size from the file without checking it against the buffer. Attackers who supply a crafted CDF file to an application that opens it with SDstart() can overwrite the stack, including the return address, with data from the file, which can crash the application or potentially execute arbitrary code. The CDF reader is selected by the file's magic number, regardless of the file name. Builds compiled with _FORTIFY_SOURCE can detect the overflow and abort."
+      "id": "CVE-2026-163786",
+      "published": "2027-01-01T03:17:46.853",
+      "severity": "LOW (3.3)",
+      "description": "Power Software WinArchiver through 6.3.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
     },
     {
-      "id": "CVE-2026-163662",
-      "published": "2026-12-31T20:19:15.560",
-      "severity": "N/A",
-      "description": "HDF4 through 4.4.0 contains a heap-based buffer overflow in nssdc_read_cdf() in mfhdf/src/nssdc.c, which uses the entry count of a CDF variable index record (VXR) as the loop bound for filling three 10-element arrays without checking it. Attackers who supply a crafted CDF file to an application that opens it with SDstart() can write data from the file past the end of a heap allocation, which can crash the application or potentially execute arbitrary code. SDstart() can return success after the heap has been corrupted."
+      "id": "CVE-2026-163787",
+      "published": "2027-01-01T03:17:47.067",
+      "severity": "LOW (3.3)",
+      "description": "fman through 1.7.5 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a downloaded archive with fman or its unpack command so contained executables run without SmartScreen warnings."
     },
     {
-      "id": "CVE-2026-163663",
-      "published": "2026-12-31T20:19:15.700",
-      "severity": "N/A",
-      "description": "HDF4 through 4.4.0 contains a stack-based buffer overflow in GRIget_image_list() in hdf/src/mfgr.c, which reads image dimension and number-type elements into fixed 64-byte and 4-byte buffers using the element length from the file without checking it. Attackers who supply a crafted HDF file to an application that opens it with GRstart(), such as the hdp dumpgr command, can overwrite the stack with data from the file, which can crash the application or potentially execute arbitrary code."
+      "id": "CVE-2026-163788",
+      "published": "2027-01-01T03:17:47.280",
+      "severity": "LOW (3.3)",
+      "description": "WinNc through 11.7.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
     },
     {
-      "id": "CVE-2026-163664",
-      "published": "2026-12-31T20:19:15.817",
-      "severity": "N/A",
-      "description": "HDF4 through 4.4.0 contains an integer overflow in the hdfimport tool in mfhdf/hdfimport/hdfimport.c, which multiplies the three input dimensions as 32-bit integers and allocates the data buffer from the wrapped result. Attackers who supply a crafted input file that a user converts with hdfimport can write data from the file past the end of the undersized heap buffer, which can crash the tool or potentially execute arbitrary code."
+      "id": "CVE-2026-163789",
+      "published": "2027-01-01T03:17:47.453",
+      "severity": "LOW (3.3)",
+      "description": "Sigma File Manager 2.0.0-beta.3 before 2.4.0 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web via ZIP extraction. The extraction routine in src-tauri/src/archive/extract.rs omits Zone.Identifier streams, so extracted executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
     },
     {
-      "id": "CVE-2026-163665",
-      "published": "2026-12-31T20:19:15.937",
-      "severity": "N/A",
-      "description": "HDF4 through 4.4.0 contains a heap-based buffer overflow in gscale() in mfhdf/hdfimport/hdfimport.c, which reads dimension scales of any number type into buffers sized for 32-bit floats. Attackers who supply an HDF file with 64-bit float dimension scales that a user converts with hdfimport can write data from the file past the end of a heap buffer, which can crash the tool or potentially execute arbitrary code. The input file does not need to be malformed."
+      "id": "CVE-2026-163790",
+      "published": "2027-01-01T03:17:47.650",
+      "severity": "LOW (3.3)",
+      "description": "Unreal Commander before 4.21 build 1761 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
     },
     {
-      "id": "CVE-2026-163672",
-      "published": "2026-12-31T20:19:16.047",
-      "severity": "CRITICAL (9.8)",
-      "description": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in eanygo SadernT.\n\nThis issue affects SadernT: 4.2.27.25 and earlier."
+      "id": "CVE-2027-26554",
+      "published": "2027-01-01T03:17:47.853",
+      "severity": "MEDIUM (4.3)",
+      "description": "PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission."
     }
   ]
 }
