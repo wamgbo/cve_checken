@@ -1,126 +1,126 @@
 {
-  "updated_at": "2027-01-01T06:20:21.265571+00:00",
+  "updated_at": "2027-01-01T17:15:07.379421+00:00",
   "count": 20,
   "cves": [
     {
-      "id": "CVE-2026-163772",
-      "published": "2027-01-01T03:17:44.097",
-      "severity": "LOW (3.3)",
-      "description": "Cram for Windows 1.0.0 before 2.0.2 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating Zone.Identifier streams to extracted files. Attackers can persuade users to extract crafted archives with cram x, cram-extract or self-extractors, causing contained executables or documents to open without SmartScreen or Protected View warnings."
+      "id": "CVE-2026-163900",
+      "published": "2027-01-01T15:17:30.977",
+      "severity": "MEDIUM (5.9)",
+      "description": "horizon-server before nightly-2026-12-25 contains an allocation of resources without limits vulnerability in run() in proxy/session.rs that allows remote clients to accumulate unlimited held sessions. Attackers can repeat logins while the backing game is down or restarting, exhausting threads and memory and keeping legitimate players out."
     },
     {
-      "id": "CVE-2026-163773",
-      "published": "2027-01-01T03:17:44.290",
-      "severity": "LOW (3.3)",
-      "description": "Cram for macOS 1.0.0 before 2.0.0 contains a protection mechanism failure that fails to propagate the com.apple.quarantine extended attribute from downloaded archives to extracted files. Attackers can persuade users to extract archives with cram x, cram-extract, or a Cram self-extractor to launch contained applications or scripts without Gatekeeper checks."
+      "id": "CVE-2026-163901",
+      "published": "2027-01-01T15:17:31.157",
+      "severity": "MEDIUM (6.5)",
+      "description": "FooocusPlus before 1.1.9.02 contains a path traversal vulnerability in load_file_from_url() in modules/loader.py that allows attackers to write files outside the model folder. Attackers can supply an image whose imported metadata sets embeddings_downloads with ../ sequences or absolute paths, downloading attacker-chosen files to overwrite arbitrary files."
     },
     {
-      "id": "CVE-2026-163774",
-      "published": "2027-01-01T03:17:44.510",
-      "severity": "LOW (3.3)",
-      "description": "Files through 4.4 contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files in StorageArchiveService.cs and ZipStorageFile. Attackers can persuade users to extract a crafted archive so contained executables, scripts or Office documents open without SmartScreen, security warnings or Protected View."
+      "id": "CVE-2026-163902",
+      "published": "2027-01-01T15:17:31.340",
+      "severity": "MEDIUM (5.3)",
+      "description": "Mailauth before 8.2.4 contains an authentication bypass vulnerability in the DKIM verifier envelope sender fallback that uses the oldest Return-Path header for SPF evaluation. Attackers sending through a host authorized by a victim domain's SPF record can plant an older Return-Path header to forge SPF passes, which seal then ARC-seals."
     },
     {
-      "id": "CVE-2026-163775",
-      "published": "2027-01-01T03:17:44.690",
+      "id": "CVE-2026-163903",
+      "published": "2027-01-01T15:17:31.523",
       "severity": "LOW (3.3)",
-      "description": "ExtractNow for Windows through 4.8.3.0 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream from downloaded archives to extracted files. Attackers can persuade users to extract crafted archives so contained executables, scripts, or Office documents open without SmartScreen, Open File warnings, or Protected View checks."
+      "description": "7-Zip before 26.07 contains a use of uninitialized resource vulnerability in XzUnpacker_CodeFull() that allows attackers to leak heap memory by supplying multi-block XZ streams. Attackers can craft archives such as XZ-compressed SquashFS images so undecoded heap bytes are written into extracted file contents when users open or extract them."
     },
     {
-      "id": "CVE-2026-163776",
-      "published": "2027-01-01T03:17:44.883",
-      "severity": "LOW (3.3)",
-      "description": "TUGZip for Windows through 3.5.0.0 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by not propagating the Zone.Identifier stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View checks."
+      "id": "CVE-2026-163904",
+      "published": "2027-01-01T15:17:31.840",
+      "severity": "HIGH (8.0)",
+      "description": "PostGIS before 3.3.11, 3.4.7, 3.5.8, 3.6.5, and 3.7.1 contains a stored sql injection vulnerability in the postgis_topology extension that allows database roles to inject SQL via unescaped topology names. Attackers able to modify topology.topology can store a name containing a double quote, so SQL runs with a superuser's privileges when they call GetNodeByPoint() or similar functions."
     },
     {
-      "id": "CVE-2026-163777",
-      "published": "2027-01-01T03:17:45.070",
-      "severity": "LOW (3.3)",
-      "description": "360 Zip for Windows through 1.0.0.1041 contains a protection mechanism failure that fails to propagate the Zone.Identifier alternate data stream to extracted files. Attackers can persuade users to extract a downloaded archive so contained executables, scripts or Office documents open without SmartScreen, Open File warnings or Protected View."
+      "id": "CVE-2026-163905",
+      "published": "2027-01-01T15:17:32.033",
+      "severity": "CRITICAL (9.8)",
+      "description": "NocoBase before 2.2.59 contains an incorrect authorization vulnerability in the @nocobase/database Repository that allows authenticated users to access unauthorized collections by supplying a targetCollection or values.__collection override. Attackers with self sign-up accounts can call actions like uiSchemaTemplates:get to read other users' e-mails and roles and grant themselves the admin role."
     },
     {
-      "id": "CVE-2026-163778",
-      "published": "2027-01-01T03:17:45.247",
-      "severity": "LOW (3.3)",
-      "description": "Mholt archiver (arc) through 3.5.1 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View after extraction."
+      "id": "CVE-2026-163906",
+      "published": "2027-01-01T15:17:32.230",
+      "severity": "HIGH (7.5)",
+      "description": "NocoBase before 2.2.57 contains a path traversal vulnerability in the @nocobase/server gateway that allows unauthenticated attackers to read arbitrary files via unvalidated package names under /static/plugins/. Attackers can supply a .. package segment with backslash-separated paths to read /etc/passwd, the AES key, or JWT secret and forge root tokens."
     },
     {
-      "id": "CVE-2026-163779",
-      "published": "2027-01-01T03:17:45.423",
-      "severity": "LOW (3.3)",
-      "description": "Ouch through 0.8.3 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting Zone.Identifier streams on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded zip, tar, 7z or rar archives that open without SmartScreen, security warnings or Protected View."
+      "id": "CVE-2026-163907",
+      "published": "2027-01-01T15:17:32.433",
+      "severity": "HIGH (7.5)",
+      "description": "HyScribe before 0.2.13 contains an inefficient algorithmic complexity vulnerability in parse_slug_list() that allows unauthenticated remote attackers to exhaust CPU through quadratic duplicate slug removal. Attackers can send requests with tens of thousands of distinct slugs in the subtype parameter of /wp-json/wp/v2/search or the status parameter of /wp-json/wp/v2/posts. The work keeps running on blocking threads after the connections close, denying uncached pages, search and REST responses to other clients."
     },
     {
-      "id": "CVE-2026-163780",
-      "published": "2027-01-01T03:17:45.610",
-      "severity": "LOW (3.3)",
-      "description": "Multi Commander through 16.6.0.3245 contains a protection mechanism failure that omits the Zone.Identifier alternate data stream when extracting files from downloaded archives. Attackers can deliver executables, scripts or Office documents inside archives that open without SmartScreen, Open File warnings or Office Protected View."
+      "id": "CVE-2026-163908",
+      "published": "2027-01-01T15:17:32.633",
+      "severity": "LOW (3.8)",
+      "description": "Modoboa 2.14.0 before 2.14.2 contains an authorization bypass vulnerability in WritableAccountSerializer.validate_aliases() that lets domain administrators modify inaccessible aliases by altering letter case. On PostgreSQL or SQLite deployments, attackers can submit /api/v2/accounts/ requests with case-varied alias entries to add their mailbox as a recipient and receive copies of mail."
     },
     {
-      "id": "CVE-2026-163781",
-      "published": "2027-01-01T03:17:45.790",
-      "severity": "LOW (3.3)",
-      "description": "muCommander through 1.6.2-1 on Windows contains a protection mechanism failure that drops Mark-of-the-Web when UnpackJob.processFile() extracts archive entries without propagating Zone.Identifier streams. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View after extraction."
+      "id": "CVE-2027-26731",
+      "published": "2027-01-01T15:17:32.983",
+      "severity": "HIGH (7.5)",
+      "description": "Phpscript-sgh through 1.5.0 contains an unauthenticated sql injection vulnerability in src/admin/transactions-ajax.php, which omits the admin session check and interpolates the member_id POST parameter into a query. Attackers can send a UNION SELECT payload in member_id with op=atloan_id to read database contents, including administrator usernames and password hashes from sgh_admins."
     },
     {
-      "id": "CVE-2026-163782",
-      "published": "2027-01-01T03:17:45.977",
-      "severity": "LOW (3.3)",
-      "description": "PowerISO through 9.5 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream on extracted files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, security warnings or Office Protected View."
+      "id": "CVE-2027-26732",
+      "published": "2027-01-01T15:17:33.167",
+      "severity": "HIGH (8.1)",
+      "description": "DVC through 3.68.0 contains an improper link resolution vulnerability in the Output.is_in_repo check that allows attackers to write files outside the workspace by committing symlinked directories. Attackers can publish a crafted repository declaring outputs beneath a symlink so dvc checkout or dvc pull overwrites arbitrary user-writable files."
     },
     {
-      "id": "CVE-2026-163783",
-      "published": "2027-01-01T03:17:46.157",
-      "severity": "LOW (3.3)",
-      "description": "UltraISO through 9.76 contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web by omitting the Zone.Identifier stream from extracted files. Attackers can deliver executables, scripts or Office documents inside a downloaded ISO image that open without SmartScreen, security warnings or Protected View."
-    },
-    {
-      "id": "CVE-2026-163784",
-      "published": "2027-01-01T03:17:46.370",
-      "severity": "LOW (3.3)",
-      "description": "Double Commander before 1.2.13 on Windows contains a protection mechanism failure that drops the Zone.Identifier stream when TWcxArchiveCopyOutOperation.MainExecute() extracts archive entries. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File warnings or Office Protected View."
-    },
-    {
-      "id": "CVE-2026-163785",
-      "published": "2027-01-01T03:17:46.573",
-      "severity": "LOW (3.3)",
-      "description": "Altap Salamander (Open Salamander) through 4.0 on Windows contains a protection mechanism failure that omits the Zone.Identifier stream when CZipUnpack::SafeCreateCFile() extracts archive files. Attackers can deliver executables, scripts or Office documents inside downloaded archives that open without SmartScreen, Open File security warnings or Office Protected View."
-    },
-    {
-      "id": "CVE-2026-163786",
-      "published": "2027-01-01T03:17:46.853",
-      "severity": "LOW (3.3)",
-      "description": "Power Software WinArchiver through 6.3.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
-    },
-    {
-      "id": "CVE-2026-163787",
-      "published": "2027-01-01T03:17:47.067",
-      "severity": "LOW (3.3)",
-      "description": "fman through 1.7.5 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a downloaded archive with fman or its unpack command so contained executables run without SmartScreen warnings."
-    },
-    {
-      "id": "CVE-2026-163788",
-      "published": "2027-01-01T03:17:47.280",
-      "severity": "LOW (3.3)",
-      "description": "WinNc through 11.7.0.0 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
-    },
-    {
-      "id": "CVE-2026-163789",
-      "published": "2027-01-01T03:17:47.453",
-      "severity": "LOW (3.3)",
-      "description": "Sigma File Manager 2.0.0-beta.3 before 2.4.0 on Windows contains a protection mechanism failure that allows attackers to bypass Mark-of-the-Web via ZIP extraction. The extraction routine in src-tauri/src/archive/extract.rs omits Zone.Identifier streams, so extracted executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
-    },
-    {
-      "id": "CVE-2026-163790",
-      "published": "2027-01-01T03:17:47.650",
-      "severity": "LOW (3.3)",
-      "description": "Unreal Commander before 4.21 build 1761 on Windows contains a protection mechanism failure that fails to propagate the Zone.Identifier stream from downloaded archives to extracted files. Attackers can persuade victims to extract a crafted downloaded archive so contained executables or scripts run without SmartScreen or Mark-of-the-Web warnings."
-    },
-    {
-      "id": "CVE-2027-26554",
-      "published": "2027-01-01T03:17:47.853",
+      "id": "CVE-2027-26733",
+      "published": "2027-01-01T15:17:33.350",
       "severity": "MEDIUM (4.3)",
-      "description": "PyScada through 0.8.3 contains a missing authorization vulnerability in form_read_all_task that allows authenticated low-privileged users to bypass group display permissions. Attackers can send POST requests to /form/read_all_task/ to queue DeviceReadTask entries against every configured SCADA/PLC device without read permission."
+      "description": "Nautobot through 3.3.2 contains a server-side request forgery vulnerability that allows authenticated users to reach internal hosts by setting an unrestricted GitRepository remote_url. Attackers with the extras.add_gitrepository or extras.change_gitrepository permission can force worker clone requests to internal hosts and ports, mapping services via JobResult error messages."
+    },
+    {
+      "id": "CVE-2027-26734",
+      "published": "2027-01-01T15:17:33.540",
+      "severity": "HIGH (7.8)",
+      "description": "BEIR through 2.2.0 contains an insecure deserialization vulnerability in pickle_load() that passes caller-supplied files to pickle.load() without integrity checks or a restricted unpickler. Attackers can supply crafted precomputed embeddings files loaded by DenseRetrievalExactSearch.search_from_files() to execute Python code with the privileges of the process."
+    },
+    {
+      "id": "CVE-2027-26735",
+      "published": "2027-01-01T15:17:33.740",
+      "severity": "HIGH (7.8)",
+      "description": "Sniffles 2.0.1 through 2.8.1 contains an insecure deserialization vulnerability in SNFileBase.unserialize_block() that passes .snf block data to pickle.loads() without a restricted unpickler. Attackers can supply a crafted .snf file that a user loads, such as for multi-sample calling, to execute Python code with Sniffles process privileges."
+    },
+    {
+      "id": "CVE-2027-26736",
+      "published": "2027-01-01T15:17:34.647",
+      "severity": "HIGH (7.8)",
+      "description": "DeepKE through 2.2.7 contains an insecure deserialization vulnerability in load_pkl() within ioUtils.py that calls pickle.load() on caller-supplied paths without a restricted unpickler. Attackers can supply a crafted vocab.pkl or preprocessed data .pkl file loaded by extraction predict or run scripts to execute Python code with process privileges."
+    },
+    {
+      "id": "CVE-2027-26737",
+      "published": "2027-01-01T15:17:34.977",
+      "severity": "HIGH (7.8)",
+      "description": "GluonCV through 0.10.5.post0 contains an insecure deserialization vulnerability in load_pickle() that passes caller-supplied files to pickle.load() without a restricted unpickler. Attackers can supply a crafted motion dataset with a malicious annotation pickle, which _load_pickle() prefers over the annotation file, to execute Python code with the loading process's privileges."
+    },
+    {
+      "id": "CVE-2027-26738",
+      "published": "2027-01-01T15:17:35.260",
+      "severity": "HIGH (7.8)",
+      "description": "Spektral through 1.3.1 contains an insecure deserialization vulnerability in load_binary() that passes dataset files to joblib.load() and pickle.load() without integrity checks. Attackers can supply crafted ind.<name>.<suffix> files loaded by the citation dataset loader's _read_file() to execute Python code with the process's privileges."
+    },
+    {
+      "id": "CVE-2027-26739",
+      "published": "2027-01-01T15:17:35.440",
+      "severity": "HIGH (8.8)",
+      "description": "DeskDuet 9.0.0 before 9.1.0 contains an authentication bypass vulnerability in vncd that allows agents with limited tokens to gain full scopes through an unauthenticated loopback health-check listener on port 6079. Attackers holding browser:observe and browser:act scoped tokens can open the loopback listener in the desktop Chromium and script exec, read_file and write_file calls to run commands and access files as the desktop user."
+    },
+    {
+      "id": "CVE-2027-26740",
+      "published": "2027-01-01T15:17:35.620",
+      "severity": "MEDIUM (4.6)",
+      "description": "hostapd 2.12 through 2.12.2 contains a stack-based buffer overflow vulnerability in wpa_auth_8021x_mic() that lets nearby stations overwrite stack memory when a SHA384-based AKM is used with 802.1X Authentication frames. A station in radio range authenticating to the AP causes hmac_sha384() to write 48 octets into a 32-octet MIC buffer, corrupting stack memory or crashing hostapd."
+    },
+    {
+      "id": "CVE-2027-26741",
+      "published": "2027-01-01T15:17:35.813",
+      "severity": "MEDIUM (5.9)",
+      "description": "wpa_supplicant through 2.12.2 contains an authentication bypass vulnerability in the EAP-FAST peer that allows rogue servers to be accepted by switching the inner method to EAP-TNC. Attackers can relay the inner EAP-MSCHAPv2 exchange, start keyless EAP-TNC, and forge the Compound MAC to complete connections and store attacker-issued Tunnel PACs."
     }
   ]
 }
